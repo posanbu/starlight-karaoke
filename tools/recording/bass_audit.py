@@ -105,6 +105,10 @@ def audit(i):
         for r in csv.DictReader(f):
             if int(r["曲号"]) == i and not (i == 2 and int(r["谱表"]) == 30):
                 inst[int(r["小节"])].append(r)
+    recorded = {}
+    if i == 2:
+        with (P / "config/绝交即兴.csv").open(encoding="utf8") as f:
+            recorded = {int(r["小节"]): r["说明"] for r in csv.DictReader(f) if r["谱表"]=="30"}
     ts, freq, level, contrast = scan(i)
     # Audition decisions are deliberately separate from spectral detection.
     decisions = {}
@@ -147,8 +151,8 @@ def audit(i):
         added = [p for p in new.get(m, []) if p.get("bass")]
         if low and after[0] > LIMIT:
             raise ValueError((i, m, "Missing written low line"))
-        if i == 2 and m in (77, 85):
-            outcome = "录音补录前三拍"
+        if m in recorded and not low:
+            outcome = "据录音补入贝斯"
         elif added:
             outcome = "恢复低音区" if before[0] > LIMIT else "补入独立低声部"
         elif low:
@@ -173,13 +177,16 @@ def audit(i):
                 1,
             )
         note = ""
-        if not low and m in decisions:
+        if m in recorded:
+            assert any(p['staff'] == 30 for p in new[m]), m
+            note = '连续贝斯见绝交即兴起音表。' + recorded[m]
+            if recorded[m] and '待核' in recorded[m]:
+                groups["贝斯细节待核"].append(m)
+        elif not low and m in decisions:
             note = decisions[m]
             groups["复听保留空白"].append(m)
         elif not low:
             note = "待听，混音有低频峰" if hz else "待听，未检出稳定低峰"
-            if i == 2 and m in (77, 85):
-                note = "补录及播放器有前三拍 E♭1，第四拍滑奏待核"
             groups["待听"].append(m)
         groups[outcome].append(m)
         activities.append(

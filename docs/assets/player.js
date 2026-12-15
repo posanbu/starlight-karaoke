@@ -20,6 +20,7 @@ const bookmarks={
  u74:[5,162300,172650],
  u209:[5,470200,485090],
  sss108:[6,238800,264150],
+ sss104:[6,231400,237970],
  sss105:[6,234420,237970],
  sss133:[6,281150,290400],
  sss193:[6,385440,390110],
@@ -28,10 +29,14 @@ const bookmarks={
  j186:[2,394020,403020],
  j190:[2,402770,414000],
  j197:[2,418100,434500],
- j77:[2,163300,166030],
+ j69:[2,145020,163410],
+ j77:[2,163300,204462],
  j85:[2,182450,185200],
+ j110:[2,243150,254730],
  j115:[2,252530,255460],
- j94:[2,205950,209500],
+ j94:[2,204235,223881],
+ j133:[2,287550,303040],
+ j213:[2,455020,472880],
  j145:[2,310150,319350],
  j156:[2,330780,334050],
  j128:[2,277350,280600],
@@ -41,6 +46,7 @@ const bookmarks={
  m60:[3,97500,101960],
  m136:[3,192650,196730],
  m73:[3,116230,121680],
+ m199:[3,285200,291020],
  m204:[3,297160,303610],
  u254:[5,521930,526600],
  m43:[5,88480,92260],
@@ -302,6 +308,7 @@ function bridgeHeader(info,t){
   const keyNameShort=key=>keyName(key).replace(' min','m').replace(' maj','').replace(' center','')
   const key=keyNameShort(q.key)
   const label=node('nextKey',(flipped?'✓ New ':'Next ')+key+' · 1='+q.key[2])
+  label.dataset.key=key+' · 1='+q.key[2]
   header.append(label)
  }
  if(lead){
@@ -340,18 +347,23 @@ function rowKeys(q){
  tags.append(node('prior','Old '+q.old[2].slice(0,-1)),node('incoming','New '+q.key[2].slice(0,-1)))
  return tags
 }
+// 同列两个固定锚点。只切换跨界长音、各声部首个新音与随后唱到的音。
+// 每个节点的交接时刻在排版时算好，回拖可直接还原，音头之间不触发布局。
 function exchange(q,t){
- if(!q)return
  const box=$('lyrics'),now=t>=q.at
- // 用音频时间驱动升降，暂停、回拖及跳入同一时间都还原同一帧；不改变任何音头或横坐标。
- // 两行只在拍点越过彼此，跳过两串数字重叠的中间帧。
- const elapsed=t-q.at
- const phase=!now?0:quiet.matches?1:elapsed<36
-  ? .18*smooth(elapsed/36)
-  : .82+.18*smooth((elapsed-36)/96)
- box.style.setProperty('--old-y',(phase*100)+'%')
- box.style.setProperty('--new-y',((1-phase)*100)+'%')
- box.classList.toggle('switched',now)
+ if(box.classList.contains('switched')!==now){
+  box.classList.toggle('switched',now)
+  const status=box.querySelector('.nextKey')
+  if(status)status.firstChild.data=(now?'✓ New ':'Next ')+status.dataset.key
+ }
+ for(const v of cells){
+  if(v.switchAt==null)continue
+  const useNew=t>=v.switchAt
+  if(useNew!==v.useNew){
+   v.elem.classList.toggle('newMain',useNew)
+   v.useNew=useNew
+  }
+ }
 }
 
 function planSong(){
@@ -637,6 +649,7 @@ function paint(visible,t){
  const box=$('lyrics');box.replaceChildren();box.classList.remove('compact');cells=[];box.style.transform='';box.style.marginBlock=''
  const q=bridge?.change
  box.classList.toggle('dual',!!q)
+ box.classList.toggle('switched',!!q&&t>=q.at)
  if(!visible.length){
   let r=node('interlude')
   const ensemble=node('ensemble');ensemble.id='ensemble';r.append(ensemble)
@@ -661,6 +674,11 @@ function paint(visible,t){
   slot.min=Math.max(slot.min,colWidth(n)-(prefs.numbers?.14:0))
   if(/^\s/.test(n.display))slot.break=true
   marks.set(slot.at,slot)
+ }
+ const firstNew=new Map()
+ if(q)for(const v of visible){
+  const n=each(v).find(n=>n.midi!=null&&n.start_ms>=q.at)
+  if(n)firstNew.set(v.l,n.start_ms)
  }
  const timeline=[...marks.values()].sort((a,b)=>a.at-b.at)
  // 每个屏宽和模式使用固定字号。先收紧空白，再按小节折行，最后才适配超长组。
@@ -771,7 +789,7 @@ function paint(visible,t){
      const pair=degreePair(n,q)
      elem.querySelector('.number').replaceWith(pair)
      elem.title+='　'+pair.title
-     elem.classList.toggle('futureKey',n.start_ms>=q.at)
+     elem.classList.toggle('altered',pair.children[0].textContent.length>1||pair.children[1].textContent.length>1)
     }
    }
    else{
@@ -794,6 +812,9 @@ function paint(visible,t){
    elem.style.gridColumnStart=col;elem.dataset.time=n.start_ms
    holder.append(elem)
    const cell={elem,s:n.start_ms,e:singEnd.get(n),wordEnd:n.word_end_ms,cut:n.tail?.start_ms,cue,l,first:j===0}
+  if(q&&n.midi!=null&&cell.e>q.at){
+   cell.switchAt=n.start_ms===firstNew.get(l)?q.at:Math.max(n.start_ms,q.at)
+  }
   if(!prefs.numbers&&prefs.changes&&pivots.has(n)){
    cell.pivot=pivots.get(n);cell.hint=pivotHint(n);title.append(cell.hint)
   }
@@ -847,10 +868,7 @@ function show(t){
  const key=(bridge?[q?.at,bridge.lead?.at,t>=bridge.lead?.second].join('/')+'|':'')+visible.map(v=>v.l.id+v.name+(v.pair?.l.id||'')).join('-')+'-'+(!visible.length?next?.id:'')
  const changed=key!==sig
  if(changed){sig=key;paint(visible,t)}
- if(q){
-  if(!changed&&($('lyrics').classList.contains('switched')!==(t>=q.at)))$('lyrics').querySelector('.bridge')?.replaceWith(bridgeHeader(bridge,t))
-  exchange(q,t)
- }
+ if(q)exchange(q,t)
  const ensemble=$('ensemble')
  showPivot(entry,t,changed)
  if(changed)fitScene()
@@ -1145,7 +1163,7 @@ function byHash(){
   choose(Number(track[1]))
   return
  }
- const aliases={medal72:'m73',medal204:'m204',sss72:'sss71',sss75:'sss77',sss78:'sss77',sss104:'sss105',sss194:'sss193',sss247:'sss248'}
+ const aliases={medal72:'m73',medal204:'m204',sss72:'sss71',sss75:'sss77',sss78:'sss77',sss194:'sss193',sss247:'sss248'}
  const name=Object.hasOwn(aliases,key)?aliases[key]:key
  if(!Object.hasOwn(bookmarks,name)){choose(6);return}
  const [id,start,end]=bookmarks[name]

@@ -40,14 +40,14 @@ const ev=async (id,at,curve=true)=>{
  return p.evaluate(()=>({text:document.querySelector('.bridge')?.textContent,tonic:$('tonicName').textContent,
   labels:[...document.querySelectorAll('.now .degreePair')].map(e=>e.title),
   xy:[...document.querySelectorAll('.degreePair')].map(e=>[e.getBoundingClientRect().x+e.offsetWidth/2,e.closest('.cell').querySelector('.kana').getBoundingClientRect().y]),
-  after:$('after').textContent,phase:$('lyrics').style.getPropertyValue('--old-y')}))
+  after:$('after').textContent,newMain:document.querySelectorAll('.newMain').length}))
 }
 for(const curve of [true,false]){
  const a=await ev(6,233450,curve), b=await ev(6,234058,curve), c=await ev(6,235130,curve)
- assert(a.text.startsWith('Next Gm'));assert(a.tonic.includes('G3'));assert(b.tonic.includes('B♭3'));assert(parseFloat(b.phase)>0&&parseFloat(b.phase)<100);assert(b.text.startsWith('✓ New'))
+ assert(a.text.startsWith('Next Gm'));assert(a.tonic.includes('G3'));assert(b.tonic.includes('B♭3'));assert(a.newMain===0&&b.newMain>0&&b.newMain<a.xy.length);assert(b.text.startsWith('✓ New'))
  assert.equal(a.xy.length,22)
  for(const arr of [b.xy,c.xy])for(let k=0;k<22;k++)for(let j=0;j<2;j++)assert(Math.abs(a.xy[k][j]-arr[k][j])<=.6)
- console.log('SSS',curve,a.labels,c.labels,a.xy.length,a.phase,b.phase,c.phase)
+ console.log('SSS',curve,a.labels,c.labels,a.xy.length,a.newMain,b.newMain,c.newMain)
  assert(a.labels.join(' ').includes('C4 · Old 4 / New 2')&&c.labels.join(' ').includes('Old ♭3'))
  assert(a.after.startsWith('Next'))
  const x=await ev(3,377650,curve)
@@ -59,12 +59,12 @@ for(const curve of [true,false]){
  assert(!(await ev(6,62410,curve)).text.includes('New'))
 }
 await p.emulateMedia({reducedMotion:'reduce'})
-assert.equal((await ev(6,234019)).phase,'0%')
-assert.equal((await ev(6,234020)).phase,'100%')
+assert.equal((await ev(6,234019)).newMain,0)
+assert((await ev(6,234020)).newMain>0)
 await p.emulateMedia({reducedMotion:'no-preference'})
 for(let [id,start,at,end] of [[6,231450,234020,235220],[3,376940,379120,381400]]){
  await ev(id,start)
- await p.evaluate(()=>{window.reads=[];let f=()=>{if(!el.paused)reads.push([time,$('tonicName').textContent,document.querySelector('.bridge')?.textContent,$('lyrics').classList.contains('switched'),document.querySelectorAll('.now .degreePair').length,parseFloat($('lyrics').style.getPropertyValue('--old-y'))]);if(reads.length<640)window.watch=requestAnimationFrame(f)};f()})
+ await p.evaluate(()=>{window.reads=[];let f=()=>{if(!el.paused)reads.push([time,$('tonicName').textContent,document.querySelector('.bridge')?.textContent,$('lyrics').classList.contains('switched'),document.querySelectorAll('.now .degreePair').length]);if(reads.length<640)window.watch=requestAnimationFrame(f)};f()})
  await p.click('#go')
  await p.waitForFunction(end=>time>end,end,{timeout:12000})
  const frames=await p.evaluate(()=>{stop();cancelAnimationFrame(watch);return reads})
@@ -72,7 +72,7 @@ for(let [id,start,at,end] of [[6,231450,234020,235220],[3,376940,379120,381400]]
  const around=frames.filter(f=>f[0]>=at-500&&f[0]<at+1500)
  assert(around.every(([t,,text,sw])=>sw===(t>=at)&&text.startsWith(sw?'✓ New':'Next')))
  assert(frames.at(-1)[4]>0)
- // Slow hosts can skip animation frames. Check the intermediate position separately.
+
  assert(around.some(f=>!f[3])&&around.some(f=>f[3]))
  console.log('replay',id,frames.length,'frames, before/after',around.findLast(f=>f[0]<at)?.[0],around.find(f=>f[0]>=at)?.[0])
 }

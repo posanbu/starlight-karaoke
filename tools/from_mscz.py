@@ -66,13 +66,11 @@ def config(name):
     if name == "器乐选句":
         # Preview the candidate piano and saxophone alongside the current reduction.
         for row in rows:
-            if row["曲号"] == "2" and row["首小节"] == "94":
-                row["首小节"] = "96"
             if options.variants and row["曲号"] == "3" and row["首小节"] == "248":
                 row["末小节"] = "251"
             if options.variants and row["曲号"] == "3" and row["首小节"] == "254":
                 row["谱表顺序"] = "29,24,25"
-        for i, a, b, staff in [(2, 94, 95, 20), (3, 239, 244, 19), (3, 252, 253, 29)]:
+        for i, a, b, staff in [(3, 239, 244, 19), (3, 252, 253, 29)]:
             if i == 3 and not options.variants:
                 continue
             rows.append(dict(曲号=str(i), 首小节=str(a), 末小节=str(b), 谱表顺序=str(staff)))
@@ -266,6 +264,8 @@ def build_notes(i, d, extra):
                     kind = tech
             if d.grp[s] == "打击" and not (kind == "定音" or kind.startswith("pitched-percussion.")):
                 continue
+            if i == 2:
+                a, b = highway.synced(d, s, m, t, h, ticks)
             instruments.append(
                 [i, m, t, h, a, b, s, v + 1, d.grp[s], part, pitch(tpc, p), p, hz(p), tie]
             )
@@ -611,7 +611,7 @@ def snare_track(i, d, extra):
         )
         if name == "Drums":
             # A single unpitched line. Do not report the kit as a snare drum.
-            a,b = ticks(d,m,t), ticks(d,m,t+h)
+            a,b = highway.synced(d, s, m, t, h, ticks)
             drums.setdefault(m,dict(m=m, staff=s, name="鼓组", hits=[]))["hits"].append([t,h,a,b,0,0,0])
             continue
         if name != "Snare Drum":
@@ -654,6 +654,9 @@ def background(i, d, pages, bybar, names):
         available = {s for s in range(1, len(d.names)) if bybar.get((m, s))}
         if not available:
             continue
+        if i == 2 and len(available)>1:
+            # Add the recorded bass after selecting the written accompaniment.
+            available.discard(30)
 
         def rank(s):
             n = bybar[m, s][0][9]
@@ -697,7 +700,9 @@ def background(i, d, pages, bybar, names):
             chosen.add(rows[0][9])
             if len(parts) == 2:
                 break
-        last = [p["staff"] for p in parts]
+        if i != 2 or available != {30}:
+            # A bass-only interlude must not displace the returning string voices.
+            last = [p["staff"] for p in parts]
         if parts:
             f = next(v for a, v, _, _ in reversed(d.regions) if a <= m)
             result.append(
@@ -707,7 +712,7 @@ def background(i, d, pages, bybar, names):
                     b=ticks(d, m, d.length[m - 1]),
                     len=d.length[m - 1],
                     fifths=f,
-                    staff=last[0],
+                    staff=parts[0]["staff"],
                     parts=parts,
                     back=True,
                     phrase=-((m - 1) // 4 + 1),
@@ -907,7 +912,9 @@ def orchestration(i, d, singing):
                 seg.append([a, b, name])
             pages.append(page)
     accompaniment = background(i, d, pages, bybar, names)
-    support(pages + accompaniment, singing, bybar, read_lane, names)
+    # Keep the written low lines separate when the album also supplies a bass cue.
+    written = {k: v for k, v in bybar.items() if k[1] != 30} if i == 2 else bybar
+    support(pages + accompaniment, singing, written, read_lane, names)
     if i == 2:
         highway.restore(pages + accompaniment, bybar, config("绝交配器"), read_lane, names)
     mark_entrances(i, pages, bybar)
