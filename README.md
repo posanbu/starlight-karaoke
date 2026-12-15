@@ -11,7 +11,7 @@
   · <a href="https://posanbu.github.io/starlight-karaoke/#u7">木管的两次接话</a>
 </p>
 
-[![華恋与ひかり的双声部跟唱，随录音显示首调、转调和音高曲线](docs/duet.png)](https://posanbu.github.io/starlight-karaoke/#sss105)
+[![華恋与ひかり的双声部跟唱，随录音显示首调、转调和音高曲线](guide/duet.png)](https://posanbu.github.io/starlight-karaoke/#sss105)
 
 ## 选一首开始
 
@@ -33,7 +33,7 @@
 - **看下一句**　音高曲线默认开启。关掉曲线，`Next` 仍在原位预告下一句的角色与歌词。
 - **跟器乐**　独奏从合奏中亮起，同音延音线与符头一同高亮。下图中，小提琴和钢琴走三连音，中提琴与木管在下一行走八分音符。
 
-[![スーパー スタァ スペクタクル 第 171 小节的合奏缩谱](docs/ensemble.png)](https://posanbu.github.io/starlight-karaoke/#sss163)
+[![スーパー スタァ スペクタクル 第 171 小节的合奏缩谱](guide/ensemble.png)](https://posanbu.github.io/starlight-karaoke/#sss163)
 
 <details>
 <summary>离线使用与文件结构</summary>
