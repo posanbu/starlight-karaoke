@@ -212,6 +212,139 @@ function pivotHint(n){
  if(jump)hint.append(node('shift',jump))
  return hint
 }
+// 每个入唱点只记原轨中能确认的一个参照音。时间在录音轴上，单位 ms。
+// 无稳定音高或录音中没有前奏时只给首唱音。不得将鼓声、刮奏或静默配成和弦。
+const leadIns={
+ 1:{48:[71300,'C3'],75:[118090,'F3'],105:[181100,'C4'],128:[220380,'A♭2']},
+ 2:{44:[95262,'F4'],77:[161858,'E♭3'],101:[221622],120:[262006,'B♭3'],133:[286905,'B♭3'],
+    161:[341150,'C♭3'],204:[433734,'B♭2'],221:[471770,'G3']},
+ 3:{60:[96830],118:[163350],140:[198670,'B♭2'],144:[205030,'B♭2'],148:[211470,'B♭2'],
+    152:[217830,'B♭2'],156:[224070,'B♭2'],160:[230320,'B♭2'],191:[269060],214:[321240],
+    262:[377295,'F4',380195,'D♭3']},
+ 4:{54:[128870,'A4'],137:[325980],186:[432788,'D3'],236:[549066,'D4']},
+ 5:{31:[69100,'E♭4'],42:[86455,'D4'],93:[216380],126:[263430],175:[410140,'G2'],246:[515190,'F♯4'],286:[559260,'A4']},
+ 6:{22:[61387,'F♯3',62030,'G4'],51:[130930,'F♯4'],67:[162050,'E4'],86:[198170],
+    99:[223031,'F4'],139:[292470],154:[318450,'G2',320130,'G4'],179:[362063,'G4'],
+    223:[436150,'G2'],247:[477432,'B4']}
+}
+let modulations=[],entrances=[],bridge=null
+function planCues(){
+ const pitched=d.notes.filter(n=>n.midi!=null&&!continued(n)).sort((a,b)=>a.start_ms-b.start_ms)
+ const byTime=t=>keyChanges.findLast(([at])=>at<=t)
+ entrances=[]
+ for(const [bar,[start,anchor,second,reply]] of Object.entries(leadIns[d.id])){
+  const n=pitched.find(p=>p.bar===+bar&&p.start_ms>start)
+  if(!n)continue
+  const at=n.start_ms,voices=pitched.filter(p=>p.start_ms===at)
+  const entry=byTime(at),previous=keyChanges[keyChanges.indexOf(entry)-1]
+  const pivot=previous&&entry[0]>=start-1700&&entry[1][3]!==previous[1][3]?entry:null
+  entrances.push({start,at,voices,anchor,second,reply,pivot,key:entry[1],old:pivot?previous[1]:null})
+ }
+ modulations=[]
+ for(const [i,entry] of keyChanges.entries()){
+  if(!i)continue
+  const [at,key]=entry,old=keyChanges[i-1][1]
+  if(key[3]===old[3])continue
+  const first=pitched.find(n=>n.start_ms>=at),last=pitched.findLast(n=>n.start_ms<at)
+  const bar=d.bars.find(b=>b[0]===key[0]-1),next=keyChanges[i+1]?.[0]??Infinity
+  const input=entrances.find(v=>v.pivot===entry)
+  const end=last?(singEnd.get(last)??last.end_ms):0
+  const direct=!input&&first&&first.start_ms<Math.min(at+2500,next)&&end>=at-3000
+  // 连唱从上一小节提示，过慢时限长。密集处为前一个切换留出确认时间。
+  const preparation=input&&input.start<at?input.start:Math.max(at-3100,bar?.[1]??at-1600)
+  let from=Math.max(keyChanges[i-1][0]+500,preparation)
+  let until=Math.min(next,input?input.at+1650:Math.max(at+1900,(direct?first.start_ms:at)+1160))
+  if(direct){
+   const linked=pages.find(l=>l.start_ms<=from&&l.end_ms>=until)
+   if(linked&&from-linked.start_ms<500)from=linked.start_ms
+   if(linked&&linked.end_ms-until<1550)until=Math.min(next,linked.end_ms)
+  }
+  const q={at,key,old,from,until,direct,input,entry}
+  if(direct){
+   // 直接跨句时也保留切换两侧的音。每个时间点仍只有原来的一个音符节点。
+   q.parts=tracks.map((tr,k)=>{
+    const ev=tr.ev.filter(n=>!continued(n)&&(singEnd.get(n)??n.end_ms)>from&&n.start_ms<until)
+    if(!ev.length)return null
+    const section=tr.ln.find(l=>l.start_ms<=from&&l.end_ms>=until)
+    const fragment=section||{id:'bridge'+i+'-'+k,staff:tr.staff,role:tr.name,first_bar:ev[0].bar,
+     notes:ev.map(n=>n.id),start_ms:ev[0].start_ms,end_ms:singEnd.get(ev.at(-1))??ev.at(-1).end_ms}
+    return {l:fragment,k,name:tr.name}
+   }).filter(Boolean)
+  }
+  modulations.push(q)
+ }
+ for(let j=1;j<modulations.length;j++)modulations[j-1].until=Math.min(modulations[j-1].until,modulations[j].from)
+}
+function guideAt(t){
+ if(!prefs.numbers||!prefs.changes)return null
+ const lead=entrances.find(a=>t>=a.start&&t<a.at)
+ const change=modulations.find(q=>q.from<=t&&t<q.until&&(q.direct||q.input))
+ return lead||change?{lead,change}:null
+}
+function midiOf(p){
+ return 12*(1+Number(p.at(-1)))+[0,2,4,5,7,9,11]['CDEFGAB'.indexOf(p[0])]+Number(p.includes('♯'))-Number(p.includes('♭'))
+}
+// 此行属于首调谱，与曲线、音名读数、右上角当前调号的开关独立。
+function bridgeHeader(info,t){
+ const {lead,change:q}=info,header=node('bridge')
+ const flipped=q&&t>=q.at
+ if(q?.input?.anchor)header.classList.add('withReference')
+ if(q){
+  const keyNameShort=key=>keyName(key).replace(' min','m').replace(' maj','').replace(' center','')
+  const key=keyNameShort(q.key)
+  const label=node('nextKey',(flipped?'✓ New ':'Next ')+key+' · 1='+q.key[2])
+  header.append(label)
+ }
+ if(lead){
+  const ref=t>=lead.second?lead.reply:lead.anchor
+  if(ref){
+   const degree=k=>oldDegree(k,ref,midiOf(ref)).degree
+   const relation=lead.old?'Old '+degree(lead.old)+' → New '+degree(lead.key):degree(lead.key)
+   const mark=node('reference',ref+' = '+relation)
+   mark.title='Reference · '+ref+' · '+fmt(t>=lead.second?lead.second:lead.start,true)
+   header.append(mark)
+  }
+  const voices=node('singIn',ref?'→  In ':'In  ')
+  for(const [j,n] of lead.voices.entries()){
+   if(j)voices.append(' / ')
+   const part=node('startPitch',n.pitch+' = '+n.degree)
+   part.style.color=d.colors[n.role].text;part.title=stageName[n.role]+' · '+fmt(n.start_ms,true)
+   voices.append(part)
+  }
+  header.append(voices)
+ }
+ return header
+}
+function degreePair(n,q){
+ const pair=node('degreePair')
+ const a=oldDegree(q.old,n.pitch,n.midi),b=oldDegree(q.key,n.pitch,n.midi)
+ const old=degreeNode(a),fresh=degreeNode(b)
+ old.classList.add('prior');fresh.classList.add('incoming')
+ pair.append(old,fresh)
+ pair.dataset.pitch=n.pitch
+ pair.title=n.pitch+' · Old '+degreeLabel(a)+' / New '+degreeLabel(b)
+ pair.setAttribute('aria-label',pair.title)
+ return pair
+}
+function rowKeys(q){
+ const tags=node('rowKeys')
+ tags.append(node('prior','Old '+q.old[2].slice(0,-1)),node('incoming','New '+q.key[2].slice(0,-1)))
+ return tags
+}
+function exchange(q,t){
+ if(!q)return
+ const box=$('lyrics'),now=t>=q.at
+ // 用音频时间驱动升降，暂停、回拖及跳入同一时间都还原同一帧；不改变任何音头或横坐标。
+ // 两行只在拍点越过彼此，跳过两串数字重叠的中间帧。
+ const elapsed=t-q.at
+ const phase=!now?0:quiet.matches?1:elapsed<36
+  ? .18*smooth(elapsed/36)
+  : .82+.18*smooth((elapsed-36)/96)
+ box.style.setProperty('--old-y',(phase*100)+'%')
+ box.style.setProperty('--new-y',((1-phase)*100)+'%')
+ box.classList.toggle('switched',now)
+}
+
 function planSong(){
  planTies()
  // 两人先后进入同一组时，一开始就留好上下行，避免唱到一半重排。
@@ -264,7 +397,7 @@ function fitScene(){
  box.style.transform=scale<1?'scale('+scale+')':''
 }
 // 只保存一套显示偏好。file:// 禁用存储时，本次打开期间仍可换曲沿用。
-const defaults={lyrics:true,numbers:true,next:true,key:true,staff:true,backing:true,curve:true,degrees:true,names:false,intervals:false,changes:true}
+const defaults={lyrics:true,numbers:true,next:true,key:true,staff:true,backing:true,curve:true,degrees:true,names:true,intervals:true,changes:true}
 const prefKey='seisho.player.layers.v1',prefs={...defaults}
 const controls=[...$('options').querySelectorAll('input')]
 const primary=['lyrics','numbers','staff','curve','names','intervals']
@@ -324,7 +457,8 @@ function pitchLabels(w,h,span){
   const {keys,formula,step,kept,until,detail}=entry.cue
   const compact=guideWidth<245?keys.replaceAll(' min','m').replaceAll(' maj','').replaceAll(' center','').replaceAll(' color',''):keys
   const label=guideWidth>=390?detail:compact+'   '+formula+(kept?'':'   '+step)
-  return {at:entry[0],label,until}
+  const cue=modulations.find(q=>q.entry===entry)
+  return {at:entry[0],label,until,from:cue?.from??entry[0]-1600,old:cue?.old,key:entry[1]}
  })
  const altered=tracks.map(()=>[])
  const candidates=[],all=[],labels=[]
@@ -365,7 +499,7 @@ function pitchLabels(w,h,span){
 // 变音提示按声部保留至收音后 1.6 秒。转调时清掉旧调的变音，跳播不带入上个位置的提示。
 function pitchGuide(plan,t){
  const entry=plan.changes.findLast(c=>c.at<=t)
- const change=prefs.changes&&plan.changes.findLast(c=>t>=c.at-1600&&t<c.until)
+ const change=prefs.changes&&plan.changes.findLast(c=>t>=c.from&&t<c.until)
  const held=prefs.degrees?plan.altered.map(events=>{
   const a=events.findLast(n=>n.start<=t)
   return a&&a.start>=(entry?.at??0)&&t<a.end+1600?a:null
@@ -387,9 +521,14 @@ function drawLabels(ctx,plan,t,x,w,h){
  }
  if(change){
   ctx.textAlign='left';ctx.font='650 '+(size+1)+'px system-ui,sans-serif'
-  ctx.globalAlpha=(t<change.at?.74:1)*smooth((change.until-t)/360)*smooth((t-change.at+1600)/230)
+  ctx.globalAlpha=(t<change.at?.74:1)*smooth((change.until-t)/360)*(.72+.28*smooth((t-change.from)/160))
   ctx.fillStyle='#ffdb94'
-  ctx.fillText(change.label,2,guide/2,plan.guideWidth)
+  const split=x(change.at),room=Math.min(split,plan.guideWidth-split)
+  if(change.old&&room>size*5.5){
+   ctx.textAlign='right';ctx.fillText('Old 1='+change.old[2],split-6,guide/2)
+   ctx.textAlign='left';ctx.fillText('New 1='+change.key[2],split+6,guide/2)
+   ctx.fillRect(split,2,1,guide-2)
+  }else ctx.fillText(change.label,2,guide/2,plan.guideWidth)
  }
  ctx.font='700 '+(size+1)+'px system-ui,sans-serif'
  ctx.textAlign='right'
@@ -485,22 +624,27 @@ function noteCell(n,last){
  t.onclick=()=>{if(n.start_ms<range[0]||n.start_ms>=range[1])$('loop').checked=false;jump(Math.max(0,n.start_ms-50));if(el.paused)play()}
  return t
 }
-function paint(visible){
+function paint(visible,t){
  const box=$('lyrics');box.replaceChildren();box.classList.remove('compact');cells=[];box.style.transform='';box.style.marginBlock=''
+ const q=bridge?.change
+ box.classList.toggle('dual',!!q)
  if(!visible.length){
   let r=node('interlude')
   const ensemble=node('ensemble');ensemble.id='ensemble';r.append(ensemble)
+  if(bridge){r.classList.add('preparing');r.append(bridgeHeader(bridge,t))}
   if(prefs.staff){const sheet=node('staff');sheet.id='staff-slot';r.append(sheet)}
   box.append(r);return
  }
+ if(bridge)box.append(bridgeHeader(bridge,t))
  const duet=visible.length===2
  if(d.id===6 && duet && visible.some(v=>[117,119,121,139,143,154,156,159,223,227,231,235,247,251,255].includes(v.l.first_bar)))visible.sort((a,b)=>b.k-a.k)
  const each=v=>v.l.notes.map(id=>notes[id]).filter(n=>prefs.numbers?!continued(n):n.display)
  // 两条轨共用时刻列。窄屏把两行一起折到下一组，唱词只占自己发音的位置。
  const marks=new Map(),colWidth=n=>{
   const label=n.display.trim()
+  const digits=q&&n.midi!=null?Math.max(...[q.key,q.old].map(k=>oldDegree(k,n.pitch,n.midi).degree.length)):n.degree?.length
   const w=Array.from(prefs.lyrics?label:'').reduce((a,c)=>a+(c.charCodeAt(0)<128?.68:1.03),0)
-  return Math.max(prefs.numbers?(n.degree?.length>2?1.92:n.degree?.length>1?1.41:1.24):1.04,w+(prefs.numbers?.12:.06))
+  return Math.max(prefs.numbers?(digits>2?2.05:digits>1?1.48:1.24):1.04,w+(prefs.numbers?.12:.06))
  }
  for(const v of visible)for(const n of each(v)){
   let slot=marks.get(n.start_ms)||{at:n.start_ms,w:0,min:0,space:0,tick:barTick[n.bar]+n.tick,bar:n.bar}
@@ -548,6 +692,7 @@ function paint(visible){
    if(paired.l.exchange||halves.every(a=>length(a)<=limit))blocks=halves
   }
  }
+ if(q&&fit(timeline))blocks=[timeline]
  if(!blocks){
   if(length(timeline)<limit*1.30&&fit(timeline))blocks=[timeline]
   else{
@@ -570,6 +715,7 @@ function paint(visible){
  box.classList.toggle('compact',blocks.length>1)
  const widest=Math.max(...blocks.map(length))+.1
  const actualSize=Math.min(size,width/widest)
+ if(q)box.style.setProperty('--row-size',actualSize+'px')
  // 普通句仍居中。长句先用右侧余白，再折行。所有行共用同一余白。
  box.style.setProperty('--balance',Math.max(0,Math.min(side,width-actualSize*widest))+'px')
  for(let block of blocks){
@@ -591,6 +737,7 @@ function paint(visible){
    row.classList.add('both');row.style.setProperty('--first',inks[0]);row.style.setProperty('--second',inks[1])
    title.append(roleLabel(l.role,k),roleLabel(pair.name,pair.k))
   }else title.append(roleLabel(name,k))
+  if(q){title.classList.add('dualKeys');title.prepend(rowKeys(q))}
   const cue=title;row.append(title)
   let holder=node((prefs.numbers?'degrees':'words')+' aligned')
   holder.lang='ja'
@@ -598,8 +745,9 @@ function paint(visible){
   holder.style.fontSize=actualSize+'px'
   if(prefs.numbers)for(let j=1;j<block.length;j++){
    const slot=block[j]
-   if(slot.bar===block[j-1].bar)continue
-   const mark=node('measure-mark')
+   const split=q&&slot.at>=q.at&&block[j-1].at<q.at
+   if(slot.bar===block[j-1].bar&&!split)continue
+   const mark=node('measure-mark'+(split?' modBar':''))
    mark.setAttribute('aria-hidden','true')
    mark.style.gridColumnStart=positions.get(slot.at)
    mark.style.transform='translateX('+(-slot.space/2)+'em)'
@@ -608,7 +756,15 @@ function paint(visible){
   for(let j=0;j<sg.length;j++){
    const n=sg[j];let elem
    const col=positions.get(n.start_ms)
-   if(prefs.numbers)elem=noteCell(n,notes[l.notes[l.notes.indexOf(n.id)-1]])
+   if(prefs.numbers){
+    elem=noteCell(n,notes[l.notes[l.notes.indexOf(n.id)-1]])
+    if(q&&n.midi!=null){
+     const pair=degreePair(n,q)
+     elem.querySelector('.number').replaceWith(pair)
+     elem.title+='　'+pair.title
+     elem.classList.toggle('futureKey',n.start_ms>=q.at)
+    }
+   }
    else{
     // 空格独立为文本节点，不继承当前字的下划线。
     const label=n.display
@@ -629,7 +785,7 @@ function paint(visible){
    elem.style.gridColumnStart=col;elem.dataset.time=n.start_ms
    holder.append(elem)
    const cell={elem,s:n.start_ms,e:singEnd.get(n),wordEnd:n.word_end_ms,cut:n.tail?.start_ms,cue,l,first:j===0}
-  if(prefs.changes&&pivots.has(n)){
+  if(!prefs.numbers&&prefs.changes&&pivots.has(n)){
    cell.pivot=pivots.get(n);cell.hint=pivotHint(n);title.append(cell.hint)
   }
   cells.push(cell)
@@ -674,11 +830,18 @@ function show(t){
    a.pair=b;visible.pop()
   }
  }
+ bridge=guideAt(t)
+ const q=bridge?.change
+ if(q?.parts?.length)visible=q.parts.map(v=>({...v,color:inks[v.k]}))
  // 预告只占底部的固定一行。合唱并为一行时，两位歌手的本句都要跳过。
- const next=vocalText()&&pages.find(q=>q.start_ms>t&&!visible.some(v=>v.l.id===q.id||v.pair?.l.id===q.id))
- const key=visible.map(v=>v.l.id+v.name+(v.pair?.l.id||'')).join('-')+'-'+(!visible.length?next?.id:'')
+ const next=vocalText()&&pages.find(q=>q.start_ms>t&&!visible.some(v=>v.l.id===q.id||v.pair?.l.id===q.id||v.l.notes.includes(q.notes[0])))
+ const key=(bridge?[q?.at,bridge.lead?.at,t>=bridge.lead?.second].join('/')+'|':'')+visible.map(v=>v.l.id+v.name+(v.pair?.l.id||'')).join('-')+'-'+(!visible.length?next?.id:'')
  const changed=key!==sig
- if(changed){sig=key;paint(visible)}
+ if(changed){sig=key;paint(visible,t)}
+ if(q){
+  if(!changed&&($('lyrics').classList.contains('switched')!==(t>=q.at)))$('lyrics').querySelector('.bridge')?.replaceWith(bridgeHeader(bridge,t))
+  exchange(q,t)
+ }
  const ensemble=$('ensemble')
  showPivot(entry,t,changed)
  if(changed)fitScene()
@@ -948,7 +1111,7 @@ function choose(i,span){
   pages=pageLines(lines);barTick=[0,0]
   for(const len of d.barLengths)barTick.push(barTick.at(-1)+len)
   tracks=Object.entries(d.roles).map(([s,name])=>({name,staff:+s,ev:d.notes.filter(n=>n.staff==s),ln:pages.filter(l=>l.staff==s)}))
-  planSong();planForeground();planPivots();preparePaper()
+  planSong();planForeground();planPivots();planCues();preparePaper()
   colors.splice(0,colors.length,...tracks.map(tr=>d.colors[tr.name].base))
   inks.splice(0,inks.length,...tracks.map(tr=>d.colors[tr.name].text))
   let nn=d.notes.flatMap(n=>n.midi===null?[]:[n.midi]);high=Math.max(...nn);low=Math.min(...nn)

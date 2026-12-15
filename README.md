@@ -29,24 +29,32 @@
 ## 跟唱与合奏
 
 - **找自己的声部**　两条色带对应两位角色。点色带选择乐段，拖动细线微调，按空格播放或暂停。
-- **听转调**　小调和蓝调的主音唱 6。在[第 104 小节](https://posanbu.github.io/starlight-karaoke/#sss105)，G 大调转 G 小调，`New 1 = Old ♭3` 表示新调的 1 就是原调的降 3。
-- **看下一句**　音高曲线默认开启。关掉曲线，`Next` 仍在原位预告下一句的角色与歌词。
+- **听转调**　小调和指定蓝调段以 6 为主音。同一列的上下两个数字对应同一实音，换调时新调升到主行。在[第 104 小节](https://posanbu.github.io/starlight-karaoke/#sss105)，G 大调转 G 小调，`New 1 = Old ♭3` 表示新调的 1 就是原调的降 3。
+- **看下一句**　首次打开时十一项显示全部开启。关掉曲线，`Next` 仍在原位预告下一句的角色与歌词。
 - **跟器乐**　独奏从合奏中亮起，同音延音线与符头一同高亮。下图中，小提琴和钢琴走三连音，中提琴与木管在下一行走八分音符。
 
 [![スーパー スタァ スペクタクル 第 171 小节的合奏缩谱](guide/ensemble.png)](https://posanbu.github.io/starlight-karaoke/#sss163)
 
-<details>
-<summary>离线使用与文件结构</summary>
+## 换机与编辑
 
-下载并解压仓库，保留目录结构，直接打开 [index.html](index.html)。浏览器若拦截自动播放，点一次播放键即可。
+从 `main` 克隆，打开 [docs/index.html](docs/index.html) 即可离线使用。六首音轨随站点提供。浏览器拦截自动播放时，按空格或点播放。
 
-| 文件 | 内容 |
-|---|---|
-| `audio/` | 六首整轨音频 |
-| `assets/songs.js` | 分声部音符、歌词、和声和录音时间轴 |
-| `assets/player.js` · `assets/player.css` | 跟唱、导唱、选段与布局 |
-| `assets/score.js` | 器乐缩谱、谱行与跟谱动画 |
+[完整交接说明](guide/WORKFLOW.md) · [六份可编辑跟唱谱](scores/) · [播放器](player/) · [选编和校时](config/) · [原生谱导入](tools/from_mscz.py)
 
-</details>
+| 曲目 | 改谱入口 | 曲目 | 改谱入口 |
+|---|---|---|---|
+| Baroque | [01](scores/01_wild-screen-baroque.json) | ペン：力：刀 | [04](scores/04_pen-chikara-katana.json) |
+| わがままハイウェイ | [02](scores/02_wagamama-highway.json) | 美しき人 | [05](scores/05_utsukushiki-hito.json) |
+| MEDAL | [03](scores/03_medal-suzdal-panic.json) | スーパー スタァ スペクタクル | [06](scores/06_super-star-spectacle.json) |
 
-<sub>非官方同人练习项目。分唱与配字参考录音，器乐谱按乐句选编。原作、录音、歌词及图案归各自权利人所有。制谱使用 [VexFlow](https://www.vexflow.com/) 和 Bravura，许可随[制谱库](assets/vendor/vexflow-bravura.js)保留。图案来源见[角色卡](https://revuestarlight.bushiroad.com/assets/images/common/index/img_character_aijo.png)与[皇冠](https://revuestarlight.bushimo.jp/wp-content/themes/revuestarlight/assets/images/common/footer_icn-crown.png)。</sub>
+用 Python 3.9 以上的标准库构建。修改 `scores/` 或 `player/` 后，在仓库根目录执行以下命令，打开 [本机播放器](http://127.0.0.1:8000/) 检查。
+
+```sh
+python3 -B tools/build.py
+python3 -B tools/build.py --check
+python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
+```
+
+完整配器需自备六份 MuseScore 总谱，放入 `private/scores/` 后执行 `python3 -B tools/from_mscz.py`。先看 `build/index.html`，再择曲更新跟唱谱。两份补录副本和待核项目见[私有补录版](guide/WORKFLOW.md#私有补录版)。GitHub Pages 只发布 `main` 的 `/docs`。
+
+<sub>非官方同人练习项目。分唱与配字参考录音，器乐谱按乐句选编。原作、录音、歌词及图案归各自权利人所有。制谱使用 [VexFlow](https://www.vexflow.com/) 和 Bravura，许可随[制谱库](docs/assets/vendor/vexflow-bravura.js)保留。图案来源见[角色卡](https://revuestarlight.bushiroad.com/assets/images/common/index/img_character_aijo.png)与[皇冠](https://revuestarlight.bushimo.jp/wp-content/themes/revuestarlight/assets/images/common/footer_icn-crown.png)。</sub>

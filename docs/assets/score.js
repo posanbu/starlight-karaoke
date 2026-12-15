@@ -169,7 +169,7 @@ const partInks={
  '第一小提琴':'#79cdfa','第二小提琴':'#54d3be','中提琴':'#699ef1','大提琴':'#a495ed','低音提琴':'#8784d6',
  '短笛':'#dcf796','长笛':'#bde995','双簧管':'#f392a8','英国管':'#dc8893','单簧管':'#65cf90','低音单簧管':'#57b17b','巴松':'#d87e74',
  '高音小号':'#ffdc75','小号':'#ffc149','柔音号':'#e8b073','圆号':'#f49d65','长号':'#f47d50','低音长号':'#d96d49','大号':'#c3885d',
- '钢琴':'#ece0c4','竖琴':'#e6a4e8','电吉他':'#ed74ad',
+ '钢琴':'#ece0c4','Electric Piano':'#ecdba9','A. Sax.':'#f2ac73','竖琴':'#e6a4e8','电吉他':'#ed74ad',
  '颤音琴':'#9bded7','木琴':'#e6ad7f','小军鼓':'#c6d1dc','定音鼓':'#cc819b','钟琴':'#f6f0a6','管钟':'#e8c885'
 }
 // 同种乐器的高低声部按整首的谱表编号分配相邻色。中途只剩一行时不换色。
@@ -188,7 +188,7 @@ const partNames={
  '第一小提琴':'Vln. I','第二小提琴':'Vln. II','小提琴':'Vln.','中提琴':'Vla.','大提琴':'Vc.','低音提琴':'Cb.',
  '短笛':'Picc.','长笛':'Fl.','双簧管':'Ob.','英国管':'E.H.','单簧管':'Cl.','低音单簧管':'B. Cl.','巴松':'Bsn.',
  '高音小号':'Picc. Tpt.','小号':'Tpt.','柔音号':'Flgh.','圆号':'Hn.','长号':'Tbn.','低音长号':'B. Tbn.','大号':'Tba.',
- '钢琴':'Pno.','竖琴':'Hp.','电吉他':'E. Gtr.','颤音琴':'Vib.','木琴':'Xyl.','钟琴':'Glock.','管钟':'Chimes',
+ '钢琴':'Pno.','Electric Piano':'E. Pno.','竖琴':'Hp.','电吉他':'E. Gtr.','颤音琴':'Vib.','木琴':'Xyl.','钟琴':'Glock.','管钟':'Chimes',
  '小军鼓':'S.D.','小鼓':'S.D.','定音鼓':'Timp.','鼓组':'Dr.','低音提琴与鼓':'Cb. + Dr.','钢琴即兴':'Pno. ad lib.'
 }
 const nick=name=>name.split('＋').map(n=>partNames[n]||n).join(' + ')
@@ -293,7 +293,7 @@ function measureEvents(bar){
  for(const e of out){
   e.tuplet=({320:3,160:3,80:3,40:3,96:5,69:7,34:7})[e.h]
   e.flags=({360:1,240:1,160:1,120:2,96:2,80:2,69:2,60:3,40:3,34:3})[e.h]||0
-  e.dot=[2880,1440,720,360].includes(e.h)
+  e.dots=e.h===1680?2:Number([2880,1440,720,360].includes(e.h))
  }
  return out
 }
@@ -412,7 +412,7 @@ function planLines(groups){
  }
 }
 // 480 ticks 为一拍。四舍五入的七连音用原来的比例还原。
-const durations={2880:'1d',1920:'1',1440:'2d',960:'2',720:'4d',480:'4',360:'8d',320:'4',240:'8',160:'8',120:'16',96:'16',80:'16',69:'16',60:'32',40:'32',34:'32'}
+const durations={2880:'1d',1920:'1',1680:'2dd',1440:'2d',960:'2',720:'4d',480:'4',360:'8d',320:'4',240:'8',160:'8',120:'16',96:'16',80:'16',69:'16',60:'32',40:'32',34:'32'}
 function toVoice(events,staff,tr,dir,clef){
  const fg=tr?.ink||'#9db2bf',beams=[],tuplets=[],groups=[]
  for(const e of events){
@@ -431,7 +431,7 @@ function toVoice(events,staff,tr,dir,clef){
   heads.forEach((h,k)=>{
    if(h.accidental)n.addModifier(new VF.Accidental(h.accidental.replaceAll('♯','#').replaceAll('♭','b').replace('♮','n')),k)
   })
-  if(e.dot)VF.Dot.buildAndAttach([n],{all:true})
+  for(let dot=0;dot<e.dots;dot++)VF.Dot.buildAndAttach([n],{all:true})
   e.vf=n
   const last=groups.at(-1),prev=last?.at(-1)
   if(!e.rest&&e.flags&&prev?.flags&&!prev.rest&&prev.tuplet===e.tuplet&&Math.floor(prev.t/480)===Math.floor(e.t/480))last.push(e)
