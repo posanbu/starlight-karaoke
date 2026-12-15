@@ -16,7 +16,7 @@ function planSpreads(music=[...d.staffMusic,...d.backing].sort((a,b)=>a.a-b.a)){
   if(drum){
    bar.drum=drum
    const notes=drum.hits.map(([t,h,a,b])=>[t,h,'B4',null,0,a,b])
-   bar.drumPart={staff:drum.staff,name:'小军鼓',ink:partInks['小军鼓'],notes,doubling:[],cues:[]}
+   bar.drumPart={staff:drum.staff,name:drum.name||'小军鼓',ink:partInks['小军鼓'],notes,doubling:[],cues:[]}
   }
   if(!bar.parts.length&&!drum)continue
   const prev=group.at(-1)
@@ -169,7 +169,7 @@ const partInks={
  '第一小提琴':'#79cdfa','第二小提琴':'#54d3be','中提琴':'#699ef1','大提琴':'#a495ed','低音提琴':'#8784d6',
  '短笛':'#dcf796','长笛':'#bde995','双簧管':'#f392a8','英国管':'#dc8893','单簧管':'#65cf90','低音单簧管':'#57b17b','巴松':'#d87e74',
  '高音小号':'#ffdc75','小号':'#ffc149','柔音号':'#e8b073','圆号':'#f49d65','长号':'#f47d50','低音长号':'#d96d49','大号':'#c3885d',
- '钢琴':'#ece0c4','Electric Piano':'#ecdba9','A. Sax.':'#f2ac73','竖琴':'#e6a4e8','电吉他':'#ed74ad',
+ '钢琴':'#ece0c4','Electric Piano':'#ecdba9','A. Sax.':'#f2ac73','竖琴':'#e6a4e8','电吉他':'#ed74ad','Bass':'#b997e3',
  '颤音琴':'#9bded7','木琴':'#e6ad7f','小军鼓':'#c6d1dc','定音鼓':'#cc819b','钟琴':'#f6f0a6','管钟':'#e8c885'
 }
 // 同种乐器的高低声部按整首的谱表编号分配相邻色。中途只剩一行时不换色。
@@ -956,7 +956,7 @@ function makeScore(host,spread){
  const vf=new VF.Renderer(host,VF.Renderer.Backends.SVG),ctx=vf.getContext()
  const svg=host.querySelector('svg')
  svg.setAttribute('role','img')
- svg.setAttribute('aria-label',[...new Set(spread.flatMap(b=>b.parts.map(t=>nick(t.caption||t.name))))].join('、')+(rows.at(-1).drum?' S.D.':'')+'　Bars '+spread[0].m+'–'+spread.at(-1).m)
+ svg.setAttribute('aria-label',[...new Set(spread.flatMap(b=>b.parts.map(t=>nick(t.caption||t.name))))].join('、')+(rows.at(-1).drum?' '+nick(spread.find(b=>b.drumPart).drumPart.name):'')+'　Bars '+spread[0].m+'–'+spread.at(-1).m)
  const ink='#d9e6ef',rules={strokeStyle:'#718b9d',fillStyle:'#718b9d'}
  ctx.setFillStyle(ink);ctx.setStrokeStyle(ink)
  const defs=svgEl('defs');svg.append(defs)
@@ -1059,9 +1059,9 @@ function makeScore(host,spread){
      tt.textContent=[nick(e.tr.name),...orig.doubling.map(nick),...(orig.octaves||[]).map(([name,oct])=>nick(name)+(oct>0?'↑':'↓').repeat(Math.abs(oct)))].join('、')+'　'+(e.lower?e.lower.pitch+' ＋ ':'')+e.pitch+' · '+fmt(instrumentTime(e.start,0),true)
      if(row.drum){
       const [,,,,grace,roll,accent]=e.drum
-      tt.textContent=['S.D.',grace?'Double grace':'',roll?'Roll':'',accent?'Accent':'',fmt(instrumentTime(e.start,0),true)].filter(Boolean).join(' · ')
+      tt.textContent=[nick(orig.name),grace?'Double grace':'',roll?'Roll':'',accent?'Accent':'',fmt(instrumentTime(e.start,0),true)].filter(Boolean).join(' · ')
       Object.assign(group.dataset,{ms:e.start,tick:e.t,bar:m.bar.m,staff:e.tr.staff,grace,roll,accent,x})
-      group.append(tt);group.classList.add('snare-hit')
+      group.append(tt);group.classList.add(orig.name==='鼓组'?'kit-hit':'snare-hit')
       e.g=group;notes.push(e);row.events.push(e);continue
      }
      group.append(tt);group.classList.add('score-note')

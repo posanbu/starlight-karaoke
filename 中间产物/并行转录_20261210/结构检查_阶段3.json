@@ -1,0 +1,41 @@
+[
+  {
+    "file": "05_第1至254小节_并行转录预览.musicxml",
+    "parts": 32,
+    "measures": 254,
+    "all_parts_same_length": true,
+    "pitched_noteheads": 11235,
+    "playback_only_notes": 0,
+    "source_pitched_noteheads": 11235,
+    "rest_events": 7220,
+    "forward_spans": 16,
+    "structure_issues": [],
+    "tie_audit_flags": []
+  },
+  {
+    "file": "06_SSS_full_m132_preview.musicxml",
+    "parts": 27,
+    "measures": 132,
+    "all_parts_same_length": true,
+    "pitched_noteheads": 6451,
+    "playback_only_notes": 0,
+    "source_pitched_noteheads": 6451,
+    "rest_events": 3003,
+    "forward_spans": 13,
+    "structure_issues": [],
+    "tie_audit_flags": []
+  },
+  {
+    "file": "06_SSS_piano_m272_preview.musicxml",
+    "parts": 1,
+    "measures": 272,
+    "all_parts_same_length": true,
+    "pitched_noteheads": 2617,
+    "playback_only_notes": 0,
+    "source_pitched_noteheads": 2617,
+    "rest_events": 268,
+    "forward_spans": 2,
+    "structure_issues": [],
+    "tie_audit_flags": []
+  }
+]

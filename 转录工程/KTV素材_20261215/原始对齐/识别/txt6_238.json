@@ -1,0 +1,185 @@
+{
+
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "ggml-large-v3-turbo.bin",
+		"language": "ja",
+		"translate": false
+	},
+	"result": {
+		"language": "ja"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:05,220"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 5220
+			},
+			"text": "君は君を愛してくれ",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50365,
+					"p": 1,
+					"t_dtw": -1
+				},
+				{
+					"text": "君",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,740"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 740
+					},
+					"id": 24168,
+					"p": 0.564896,
+					"t_dtw": 518
+				},
+				{
+					"text": "は",
+					"timestamps": {
+						"from": "00:00:00,740",
+						"to": "00:00:01,480"
+					},
+					"offsets": {
+						"from": 740,
+						"to": 1480
+					},
+					"id": 3065,
+					"p": 0.596977,
+					"t_dtw": 518
+				},
+				{
+					"text": "君",
+					"timestamps": {
+						"from": "00:00:01,480",
+						"to": "00:00:02,220"
+					},
+					"offsets": {
+						"from": 1480,
+						"to": 2220
+					},
+					"id": 24168,
+					"p": 0.94252,
+					"t_dtw": 518
+				},
+				{
+					"text": "を",
+					"timestamps": {
+						"from": "00:00:02,220",
+						"to": "00:00:02,960"
+					},
+					"offsets": {
+						"from": 2220,
+						"to": 2960
+					},
+					"id": 5998,
+					"p": 0.853683,
+					"t_dtw": 518
+				},
+				{
+					"text": "愛",
+					"timestamps": {
+						"from": "00:00:02,960",
+						"to": "00:00:03,700"
+					},
+					"offsets": {
+						"from": 2960,
+						"to": 3700
+					},
+					"id": 15157,
+					"p": 0.998593,
+					"t_dtw": 518
+				},
+				{
+					"text": "して",
+					"timestamps": {
+						"from": "00:00:03,700",
+						"to": "00:00:05,200"
+					},
+					"offsets": {
+						"from": 3700,
+						"to": 5200
+					},
+					"id": 8822,
+					"p": 0.927311,
+					"t_dtw": 518
+				},
+				{
+					"text": "く",
+					"timestamps": {
+						"from": "00:00:05,200",
+						"to": "00:00:05,200"
+					},
+					"offsets": {
+						"from": 5200,
+						"to": 5200
+					},
+					"id": 6134,
+					"p": 0.494424,
+					"t_dtw": 518
+				},
+				{
+					"text": "れ",
+					"timestamps": {
+						"from": "00:00:05,200",
+						"to": "00:00:05,200"
+					},
+					"offsets": {
+						"from": 5200,
+						"to": 5200
+					},
+					"id": 4132,
+					"p": 0.884394,
+					"t_dtw": 518
+				},
+				{
+					"text": "[_TT_261]",
+					"timestamps": {
+						"from": "00:00:05,220",
+						"to": "00:00:05,220"
+					},
+					"offsets": {
+						"from": 5220,
+						"to": 5220
+					},
+					"id": 50626,
+					"p": 0.988033,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}

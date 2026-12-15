@@ -1,0 +1,511 @@
+{
+  "status": "visual_reproof_and_file_validation_passed",
+  "native_start_sha256": "4ec9acfd4f1309f78b26f02401bf8ffc9ae4509df9c775655a977b94cc7cf92f",
+  "visual_coverage_measures": [
+    1,
+    223
+  ],
+  "confirmed_corrections": [
+    {
+      "part": "bs",
+      "measures": [
+        25
+      ],
+      "staff": 1,
+      "replace": {
+        "C4": "Cb4"
+      },
+      "reason": "PDF33、35–36：C未标还原号，受六降调号影响。"
+    },
+    {
+      "part": "v2",
+      "measures": [
+        27
+      ],
+      "staff": 1,
+      "replace": {
+        "C5": "Cb5"
+      },
+      "reason": "PDF33、35–36：C未标还原号，受六降调号影响。"
+    },
+    {
+      "part": "vc",
+      "measures": [
+        41
+      ],
+      "staff": 1,
+      "replace": {
+        "C3": "Cb3"
+      },
+      "reason": "PDF33、35–36：C未标还原号，受六降调号影响。"
+    },
+    {
+      "part": "vc",
+      "measures": [
+        43
+      ],
+      "staff": 1,
+      "replace": {
+        "C4": "Cb4"
+      },
+      "reason": "PDF33、35–36：C未标还原号，受六降调号影响。"
+    },
+    {
+      "part": "hn12",
+      "measures": [
+        56,
+        60
+      ],
+      "staff": 1,
+      "replace": {
+        "G4": "Gb4"
+      },
+      "reason": "PDF37–38放大复核：内声部音符未标还原号，按调号降音。"
+    },
+    {
+      "part": "hn34",
+      "measures": [
+        56,
+        60
+      ],
+      "staff": 1,
+      "replace": {
+        "G4": "Gb4"
+      },
+      "reason": "PDF37–38放大复核：内声部音符未标还原号，按调号降音。"
+    },
+    {
+      "part": "ob",
+      "measures": [
+        60
+      ],
+      "staff": 1,
+      "replace": {
+        "C5": "Cb5"
+      },
+      "reason": "PDF37–38放大复核：内声部音符未标还原号，按调号降音。"
+    },
+    {
+      "part": "cl",
+      "measures": [
+        60
+      ],
+      "staff": 1,
+      "replace": {
+        "D4": "Db4"
+      },
+      "reason": "PDF37–38放大复核：内声部音符未标还原号，按调号降音。"
+    },
+    {
+      "part": "tr23",
+      "measures": [
+        60
+      ],
+      "staff": 1,
+      "replace": {
+        "D4": "Db4"
+      },
+      "reason": "PDF37–38放大复核：内声部音符未标还原号，按调号降音。"
+    },
+    {
+      "part": "cl",
+      "measures": [
+        113
+      ],
+      "staff": 1,
+      "replace": {
+        "D5": "Db5"
+      },
+      "reason": "PDF42放大核对：末和弦下音D5未还原。"
+    },
+    {
+      "part": "hn12",
+      "measures": [
+        150
+      ],
+      "staff": 1,
+      "replace": {
+        "G4": "Gb4"
+      },
+      "reason": "PDF47放大核对：第二个十六分音符无还原号。"
+    },
+    {
+      "part": "hn34",
+      "measures": [
+        150
+      ],
+      "staff": 1,
+      "replace": {
+        "G4": "Gb4"
+      },
+      "reason": "同上。"
+    },
+    {
+      "part": "tr23",
+      "measures": [
+        154
+      ],
+      "staff": 1,
+      "replace": {
+        "D5": "Db5"
+      },
+      "reason": "PDF48：三处D5无还原号。"
+    },
+    {
+      "part": "bt",
+      "measures": [
+        154
+      ],
+      "staff": 1,
+      "replace": {
+        "C4": "Cb4"
+      },
+      "reason": "PDF48：三处C4无还原号。"
+    },
+    {
+      "part": "tr1",
+      "measures": [
+        218,
+        219,
+        220
+      ],
+      "staff": 1,
+      "replace": {
+        "Cb5": "C5"
+      },
+      "reason": "PDF56：C5无降号，B♭小号调号为四降。"
+    },
+    {
+      "part": "tr23",
+      "measures": [
+        218
+      ],
+      "staff": 1,
+      "replace": {
+        "Gb4": "G4"
+      },
+      "reason": "PDF56：和弦上音G4无降号。"
+    }
+  ],
+  "pending_checks": [],
+  "glissando_corrections": [
+    "竖琴16下谱D4→本小节上谱Eb6，原误接18小节",
+    "补齐竖琴18下谱Cb4→本小节上谱D6起点",
+    "补齐竖琴44下谱Ab3→45上谱Eb6滑音",
+    "MusicXML竖琴五条滑音使用独立编号，避免跨谱表交错串线"
+  ],
+  "native_pitch_changes": 32,
+  "native_changes": [
+    {
+      "part": "bs",
+      "measure": 25,
+      "staff": 1,
+      "eid": "Q2CWMPGc/RL_WoMcd8fwCDF",
+      "old_pitch": 60,
+      "new_pitch": 59,
+      "new_written": "Cb4"
+    },
+    {
+      "part": "v2",
+      "measure": 27,
+      "staff": 1,
+      "eid": "mklllmcK/NH_iJAQC+Dlg2M",
+      "old_pitch": 72,
+      "new_pitch": 71,
+      "new_written": "Cb5"
+    },
+    {
+      "part": "vc",
+      "measure": 41,
+      "staff": 1,
+      "eid": "t5e2o4EdyFK_pl6p3Qpto2E",
+      "old_pitch": 48,
+      "new_pitch": 47,
+      "new_written": "Cb3"
+    },
+    {
+      "part": "vc",
+      "measure": 41,
+      "staff": 1,
+      "eid": "a6dDKFcNpMP_CSMEAwSfc1M",
+      "old_pitch": 48,
+      "new_pitch": 47,
+      "new_written": "Cb3"
+    },
+    {
+      "part": "vc",
+      "measure": 43,
+      "staff": 1,
+      "eid": "TshhK5LFE1E_1njziZ6Er5P",
+      "old_pitch": 60,
+      "new_pitch": 59,
+      "new_written": "Cb4"
+    },
+    {
+      "part": "hn12",
+      "measure": 56,
+      "staff": 1,
+      "eid": "hXqX/GKeMTC_s2Fgvffi3xG",
+      "old_pitch": 60,
+      "new_pitch": 59,
+      "new_written": "Gb4"
+    },
+    {
+      "part": "hn12",
+      "measure": 60,
+      "staff": 1,
+      "eid": "ATlVnSujJRO_LsKiwf+yI+B",
+      "old_pitch": 60,
+      "new_pitch": 59,
+      "new_written": "Gb4"
+    },
+    {
+      "part": "hn12",
+      "measure": 60,
+      "staff": 1,
+      "eid": "wQyIOn/8x4P_jDBk/p/t94J",
+      "old_pitch": 60,
+      "new_pitch": 59,
+      "new_written": "Gb4"
+    },
+    {
+      "part": "hn34",
+      "measure": 56,
+      "staff": 1,
+      "eid": "238JR+IPTJM_erQT7LrxT+C",
+      "old_pitch": 60,
+      "new_pitch": 59,
+      "new_written": "Gb4"
+    },
+    {
+      "part": "hn34",
+      "measure": 60,
+      "staff": 1,
+      "eid": "EK161tNoNrE_+DW0asCIErF",
+      "old_pitch": 60,
+      "new_pitch": 59,
+      "new_written": "Gb4"
+    },
+    {
+      "part": "hn34",
+      "measure": 60,
+      "staff": 1,
+      "eid": "eIjk8y9MFgO_bRv2OlHRNiG",
+      "old_pitch": 60,
+      "new_pitch": 59,
+      "new_written": "Gb4"
+    },
+    {
+      "part": "ob",
+      "measure": 60,
+      "staff": 1,
+      "eid": "oUoW/u/haDC_mlwweMycXd",
+      "old_pitch": 72,
+      "new_pitch": 71,
+      "new_written": "Cb5"
+    },
+    {
+      "part": "ob",
+      "measure": 60,
+      "staff": 1,
+      "eid": "cezl6m6IB7B_5biR76y87cM",
+      "old_pitch": 72,
+      "new_pitch": 71,
+      "new_written": "Cb5"
+    },
+    {
+      "part": "cl",
+      "measure": 60,
+      "staff": 1,
+      "eid": "+8Qjhhu/UlL_SacCQbu01OB",
+      "old_pitch": 60,
+      "new_pitch": 59,
+      "new_written": "Db4"
+    },
+    {
+      "part": "cl",
+      "measure": 60,
+      "staff": 1,
+      "eid": "r7art8NjBTG_j/ZN/zyVFOH",
+      "old_pitch": 60,
+      "new_pitch": 59,
+      "new_written": "Db4"
+    },
+    {
+      "part": "tr23",
+      "measure": 60,
+      "staff": 1,
+      "eid": "Pgth2tIZzHC_ZXbFh4Lpr5G",
+      "old_pitch": 60,
+      "new_pitch": 59,
+      "new_written": "Db4"
+    },
+    {
+      "part": "tr23",
+      "measure": 60,
+      "staff": 1,
+      "eid": "IrGiDCeUnF_BpRwPimheVI",
+      "old_pitch": 60,
+      "new_pitch": 59,
+      "new_written": "Db4"
+    },
+    {
+      "part": "cl",
+      "measure": 113,
+      "staff": 1,
+      "eid": "unXpdBwymYI_kvFy1wCrGFM",
+      "old_pitch": 72,
+      "new_pitch": 71,
+      "new_written": "Db5"
+    },
+    {
+      "part": "hn12",
+      "measure": 150,
+      "staff": 1,
+      "eid": "1BYOWYrk8vK_mM2qkyBMWzE",
+      "old_pitch": 60,
+      "new_pitch": 59,
+      "new_written": "Gb4"
+    },
+    {
+      "part": "hn34",
+      "measure": 150,
+      "staff": 1,
+      "eid": "XAUprAzNZkD_r7T+6wUkvWC",
+      "old_pitch": 60,
+      "new_pitch": 59,
+      "new_written": "Gb4"
+    },
+    {
+      "part": "tr23",
+      "measure": 154,
+      "staff": 1,
+      "eid": "dvL4d2k21mK_/Q3TFm/OGrC",
+      "old_pitch": 72,
+      "new_pitch": 71,
+      "new_written": "Db5"
+    },
+    {
+      "part": "tr23",
+      "measure": 154,
+      "staff": 1,
+      "eid": "ykw3sMlkm3D_eNMirpB38sC",
+      "old_pitch": 72,
+      "new_pitch": 71,
+      "new_written": "Db5"
+    },
+    {
+      "part": "tr23",
+      "measure": 154,
+      "staff": 1,
+      "eid": "i1wv964I8uK_BweLlBoa9rB",
+      "old_pitch": 72,
+      "new_pitch": 71,
+      "new_written": "Db5"
+    },
+    {
+      "part": "bt",
+      "measure": 154,
+      "staff": 1,
+      "eid": "JjgjkJAxv5N_R5lW8Rfr2+E",
+      "old_pitch": 60,
+      "new_pitch": 59,
+      "new_written": "Cb4"
+    },
+    {
+      "part": "bt",
+      "measure": 154,
+      "staff": 1,
+      "eid": "bcl5sl42GWP_Lo5UXUJgLmE",
+      "old_pitch": 60,
+      "new_pitch": 59,
+      "new_written": "Cb4"
+    },
+    {
+      "part": "bt",
+      "measure": 154,
+      "staff": 1,
+      "eid": "+6WdKioBR4H_unwRu70L0tF",
+      "old_pitch": 60,
+      "new_pitch": 59,
+      "new_written": "Cb4"
+    },
+    {
+      "part": "tr1",
+      "measure": 218,
+      "staff": 1,
+      "eid": "YJAFj2YjX8P_2OfIgWhY1W",
+      "old_pitch": 69,
+      "new_pitch": 70,
+      "new_written": "C5"
+    },
+    {
+      "part": "tr1",
+      "measure": 219,
+      "staff": 1,
+      "eid": "zojK/JRu6SB_NPsPTowXVVB",
+      "old_pitch": 69,
+      "new_pitch": 70,
+      "new_written": "C5"
+    },
+    {
+      "part": "tr1",
+      "measure": 219,
+      "staff": 1,
+      "eid": "xQC/ChGCgYC_mPlrBIv9GO",
+      "old_pitch": 69,
+      "new_pitch": 70,
+      "new_written": "C5"
+    },
+    {
+      "part": "tr1",
+      "measure": 219,
+      "staff": 1,
+      "eid": "YoqpayV+P/_Y9nJwmElOFF",
+      "old_pitch": 69,
+      "new_pitch": 70,
+      "new_written": "C5"
+    },
+    {
+      "part": "tr1",
+      "measure": 220,
+      "staff": 1,
+      "eid": "SZ5i3+r2DCD_//lf54k+VbF",
+      "old_pitch": 69,
+      "new_pitch": 70,
+      "new_written": "C5"
+    },
+    {
+      "part": "tr23",
+      "measure": 218,
+      "staff": 1,
+      "eid": "5XeTz07KumB_omXvB6xEr3O",
+      "old_pitch": 64,
+      "new_pitch": 65,
+      "new_written": "G4"
+    }
+  ],
+  "native_after_sha256": "41d9dd37318dbd4ef1c3e8cbde55179cbc21f06e0c8e6204e34dd6988436982b",
+  "preserved_note_count": 8743,
+  "preserved_audio_settings": true,
+  "preserved_user_beam_modes": true,
+  "confirmed_unchanged": [
+    "小号2/3 m160：600dpi复查五线位置，原录入Ab4、G4、Ab4、Ab4正确，保留。"
+  ],
+  "visual_coverage_pdf_pages": [
+    31,
+    56
+  ],
+  "live_playback_verified": false,
+  "final_native_layout_verified": false,
+  "validation": {
+    "musicxml_structure": "pass",
+    "ties": "pass",
+    "native_pitch_staff_counts": "pass",
+    "native_notes": 8743,
+    "pitched_notes_compared": 7317,
+    "musesounds_tracks": 31,
+    "source_association": "pass",
+    "corrected_glissando_bidirectional_endpoints": "pass"
+  }
+}

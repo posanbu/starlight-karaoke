@@ -1,0 +1,63 @@
+{
+  "01_wild-screen-baroque.mscz": {
+    "voice_chords_sha256": {
+      "vo": "2d2a4ee62648d5a796a435fef222d1326890aa7b449cccbac2109f76ffd964f5"
+    },
+    "audio_sha256": "76d357fdb1d1ba9d89b2444c0481e331acb56c0aa0364157a9e5d35fef58cd22",
+    "before_mscz_sha256": "edc37d196e27ff6bb56c3d4fe1ee3ff3f001acec6d1c7e43ad05654d52003f6d",
+    "before_xml_sha256": "0c6d89554ce5615582ca5b6e16c7a6ab43704ee373fdd5122c7e0b8449f24e37"
+  },
+  "02_wagamama-highway.mscz": {
+    "voice_chords_sha256": {
+      "vo1": "d898a8bb1cf91fc1cb8d951873e20f7c6d454af7d920d814510d741c9b22b636",
+      "vo2": "769c17ae211a2bd3b4aa125e3286adba7835c3e7e5b5bb66562a76c4d5fd9048"
+    },
+    "audio_sha256": "f54fa01c84c30cc27cf7ec2822ce78ed443f2ddb0abeb8eed161641604f6ee90",
+    "before_mscz_sha256": "07350fa6d248b2e8d7f22b69794ab205c1eb3d2248ab469a3acfdf17e2b3a9ff",
+    "before_xml_sha256": "7d0fd82712271eca9539b4a0a6d04d4d7bfefc90e55ef0533d8193a85e9d4494"
+  },
+  "03_medal-suzdal-panic.mscz": {
+    "voice_chords_sha256": {
+      "vo": "ce0bab3597fbe573cc89423e998b02b577cf8f9b7f39f146714fc6a82448b997"
+    },
+    "audio_sha256": "a4131b4bbb3b2b520f14a7f9f0f8acf0c131c7d1c3bff382b731bd8b5e69b819",
+    "before_mscz_sha256": "e0e4f62b0e59ffb44352e177f6de0e9bc5e9a1d827041fbbe5926933b2db7c13",
+    "before_xml_sha256": "8cdeaa4ab31eb1db1f7b560d7253b2b33b1fdc5e63bd415f0affff0f5f9b232b"
+  },
+  "04_pen-chikara-katana.mscz": {
+    "voice_chords_sha256": {
+      "vo1": "f8e91c0e0ad78131bdff142e5f4cb65bf5ea06b4dfb4a0b0edc64e9e26cbefc3",
+      "vo2": "e7c4f260a8819c7b9dd1031c99d184a7746fecdf4f932a31735d17c9acc7af03"
+    },
+    "audio_sha256": "a71537fc033067390f78bcbc5ae020c407e75abfd7670c52261e631cfa5693c1",
+    "before_mscz_sha256": "12e185837e738204eec37b8b7a0c93528833b52da34292703624538caabcf86d",
+    "before_xml_sha256": "757d037ed9c50709676dbf171edc870dcea99b452b9b569dfd4f4b5c90a398d2"
+  },
+  "05_utsukushiki-hito_管弦总谱.mscz": {
+    "voice_chords_sha256": {
+      "vo1": "ae0d1485d0158c702ab2ff335ac7bc83ad159d09bd67c1c778ca22a91de7b35e",
+      "vo2": "96f29b0e4f797c15867c9f19e638e2d3063c7f6f4f604be2d4aab90bf9ce61f1"
+    },
+    "audio_sha256": "9decca843ed73177b97ebded9df17f39e5625a6af422ed2a3009784c2d57fddf",
+    "before_mscz_sha256": "a6444992c5b0571b109b8d3f3d09e1933e4357c80288c703f52e1c3515fd3a3d",
+    "before_xml_sha256": "b23077f8c9c4a22b832bd71859d0f2a5230e3cadb5db8548eea9add5d407dd07"
+  },
+  "06_super-star-spectacle_双人声.mscz": {
+    "voice_chords_sha256": {
+      "vo1": "2333c491699c9ede1a7a5720e44f5c8aeb55d172a1ca7b01d81cf3a203c18e6a",
+      "vo2": "944df7826e1e69a2f61ce5a6187e3aa8e9021311b6746d0c6655a80e80421ffc"
+    },
+    "audio_sha256": "fcfcf6298462596828c87d85f782de4a5391c22568f36af5a5450c6b2ef834f7",
+    "before_mscz_sha256": "5d01611cebd6490efd85827bfb2868dc93ccf2e03ca53437da3e7fbe60dd2f09",
+    "before_xml_sha256": "77bd3991a449dba129384689247c98981c3893dc649607cf62817d724cfff739"
+  },
+  "06_super-star-spectacle_管弦总谱.mscz": {
+    "voice_chords_sha256": {
+      "vo1": "2f482cce3f5f7007bc70ef21c83f75d9b432c45d4a30071fba74728a55e25803",
+      "vo2": "216d29eca312212e22c76cdeb49a2bc56b7466984ef62ca514fa1bfb174e6d72"
+    },
+    "audio_sha256": "b2a61a669fab1465f4b733e194f8194c525669f63784dbe356a77e0c8f85069b",
+    "before_mscz_sha256": "854e6635b6b76c7a9a384b029c5e3fce12c82243d8c95e71fcbe12309dd508b8",
+    "before_xml_sha256": "50615c013c30535f4690b5e6f7148f4ad2ec648ca6ef07bcfbce7816fb41bbd2"
+  }
+}

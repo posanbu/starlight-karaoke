@@ -1,0 +1,362 @@
+[
+  {
+    "part": "tb",
+    "measure": 224,
+    "old_written": "C3+G3",
+    "source_written": "D3+G3",
+    "pdf_page": 190,
+    "note": "",
+    "applied": false
+  },
+  {
+    "part": "tb",
+    "measure": 225,
+    "old_written": "C3+G3",
+    "source_written": "D3+G3",
+    "pdf_page": 190,
+    "note": "",
+    "applied": false
+  },
+  {
+    "part": "hn12",
+    "measure": 228,
+    "old_written": "G4+A5",
+    "source_written": "A4+A5",
+    "pdf_page": 191,
+    "note": "",
+    "applied": false
+  },
+  {
+    "part": "hn34",
+    "measure": 228,
+    "old_written": "G4+A5",
+    "source_written": "A4+A5",
+    "pdf_page": 191,
+    "note": "",
+    "applied": false
+  },
+  {
+    "part": "tr1",
+    "measure": 236,
+    "old_written": "F#5",
+    "source_written": "E5",
+    "pdf_page": 192,
+    "note": "",
+    "applied": false
+  },
+  {
+    "part": "tr1",
+    "measure": 237,
+    "old_written": "F#5",
+    "source_written": "E5",
+    "pdf_page": 192,
+    "note": "",
+    "applied": false
+  },
+  {
+    "part": "tr23",
+    "measure": 238,
+    "old_written": "F#4+G#4",
+    "source_written": "G#4+A4",
+    "pdf_page": 193,
+    "note": "",
+    "applied": false
+  },
+  {
+    "part": "tr23",
+    "measure": 239,
+    "old_written": "F#4+G#4",
+    "source_written": "G#4+A4",
+    "pdf_page": 193,
+    "note": "",
+    "applied": false
+  },
+  {
+    "part": "tb",
+    "measure": 238,
+    "old_written": "G3+C4",
+    "source_written": "A3+D4",
+    "pdf_page": 193,
+    "note": "",
+    "applied": false
+  },
+  {
+    "part": "tb",
+    "measure": 239,
+    "old_written": "G3+C4",
+    "source_written": "A3+D4",
+    "pdf_page": 193,
+    "note": "",
+    "applied": false
+  },
+  {
+    "part": "tb",
+    "measure": 248,
+    "old_written": "G3+D4",
+    "source_written": "A3+D4",
+    "pdf_page": 195,
+    "note": "",
+    "applied": false
+  },
+  {
+    "part": "tb",
+    "measure": 249,
+    "old_written": "G3+D4",
+    "source_written": "A3+D4",
+    "pdf_page": 195,
+    "note": "",
+    "applied": false
+  },
+  {
+    "part": "tb",
+    "measure": 250,
+    "old_written": "A3+E4",
+    "source_written": "B3+F#4",
+    "pdf_page": 195,
+    "note": "Lower head is B3 above the bass top line; upper F is sharpened by key signature.",
+    "applied": false
+  },
+  {
+    "part": "tb",
+    "measure": 251,
+    "old_written": "A3+E4",
+    "source_written": "B3+F#4",
+    "pdf_page": 195,
+    "note": "Lower head is B3 above the bass top line; upper F is sharpened by key signature.",
+    "applied": false
+  },
+  {
+    "part": "tb",
+    "measure": 252,
+    "old_written": "G3+C4",
+    "source_written": "G3+D4",
+    "pdf_page": 195,
+    "note": "m253 continues on PDF196.",
+    "applied": false
+  },
+  {
+    "part": "tb",
+    "measure": 253,
+    "old_written": "G3+C4",
+    "source_written": "G3+D4",
+    "pdf_page": 195,
+    "note": "m253 continues on PDF196.",
+    "applied": false
+  },
+  {
+    "part": "tb",
+    "measure": 254,
+    "old_written": "B3+E4",
+    "source_written": "B3+F#4",
+    "pdf_page": 196,
+    "note": "",
+    "applied": false
+  },
+  {
+    "part": "tb",
+    "measure": 255,
+    "old_written": "B3+E4",
+    "source_written": "B3+F#4",
+    "pdf_page": 196,
+    "note": "",
+    "applied": false
+  },
+  {
+    "part": "tb",
+    "measure": 256,
+    "old_written": "G3+D4",
+    "source_written": "A3+D4",
+    "pdf_page": 196,
+    "note": "m258–259 continue on PDF197.",
+    "applied": false
+  },
+  {
+    "part": "tb",
+    "measure": 257,
+    "old_written": "G3+D4",
+    "source_written": "A3+D4",
+    "pdf_page": 196,
+    "note": "m258–259 continue on PDF197.",
+    "applied": false
+  },
+  {
+    "part": "tb",
+    "measure": 258,
+    "old_written": "G3+D4",
+    "source_written": "A3+D4",
+    "pdf_page": 196,
+    "note": "m258–259 continue on PDF197.",
+    "applied": false
+  },
+  {
+    "part": "tb",
+    "measure": 259,
+    "old_written": "G3+D4",
+    "source_written": "A3+D4",
+    "pdf_page": 196,
+    "note": "m258–259 continue on PDF197.",
+    "applied": false
+  },
+  {
+    "part": "tr23",
+    "measure": 254,
+    "old_written": "A4+E5",
+    "source_written": "B4+E5",
+    "pdf_page": 196,
+    "note": "",
+    "applied": false
+  },
+  {
+    "part": "tr23",
+    "measure": 255,
+    "old_written": "A4+E5",
+    "source_written": "B4+E5",
+    "pdf_page": 196,
+    "note": "",
+    "applied": false
+  },
+  {
+    "part": "tr23",
+    "measure": 256,
+    "old_written": "F#4+G#4",
+    "source_written": "G#4+A4",
+    "pdf_page": 196,
+    "note": "m258–259 continue on PDF197.",
+    "applied": false
+  },
+  {
+    "part": "tr23",
+    "measure": 257,
+    "old_written": "F#4+G#4",
+    "source_written": "G#4+A4",
+    "pdf_page": 196,
+    "note": "m258–259 continue on PDF197.",
+    "applied": false
+  },
+  {
+    "part": "tr23",
+    "measure": 258,
+    "old_written": "F#4+G#4",
+    "source_written": "G#4+A4",
+    "pdf_page": 196,
+    "note": "m258–259 continue on PDF197.",
+    "applied": false
+  },
+  {
+    "part": "tr23",
+    "measure": 259,
+    "old_written": "F#4+G#4",
+    "source_written": "G#4+A4",
+    "pdf_page": 196,
+    "note": "m258–259 continue on PDF197.",
+    "applied": false
+  },
+  {
+    "part": "tr1",
+    "measure": 256,
+    "old_written": "C#5",
+    "source_written": "E5",
+    "pdf_page": 196,
+    "note": "m258–259 continue on PDF197.",
+    "applied": false
+  },
+  {
+    "part": "tr1",
+    "measure": 257,
+    "old_written": "C#5",
+    "source_written": "E5",
+    "pdf_page": 196,
+    "note": "m258–259 continue on PDF197.",
+    "applied": false
+  },
+  {
+    "part": "tr1",
+    "measure": 258,
+    "old_written": "C#5",
+    "source_written": "E5",
+    "pdf_page": 196,
+    "note": "m258–259 continue on PDF197.",
+    "applied": false
+  },
+  {
+    "part": "tr1",
+    "measure": 259,
+    "old_written": "C#5",
+    "source_written": "E5",
+    "pdf_page": 196,
+    "note": "m258–259 continue on PDF197.",
+    "applied": false
+  },
+  {
+    "part": "bt",
+    "measure": 256,
+    "old_written": "C3",
+    "source_written": "D3",
+    "pdf_page": 196,
+    "note": "m258–259 continue on PDF197.",
+    "applied": false
+  },
+  {
+    "part": "bt",
+    "measure": 257,
+    "old_written": "C3",
+    "source_written": "D3",
+    "pdf_page": 196,
+    "note": "m258–259 continue on PDF197.",
+    "applied": false
+  },
+  {
+    "part": "bt",
+    "measure": 258,
+    "old_written": "C3",
+    "source_written": "D3",
+    "pdf_page": 196,
+    "note": "m258–259 continue on PDF197.",
+    "applied": false
+  },
+  {
+    "part": "bt",
+    "measure": 259,
+    "old_written": "C3",
+    "source_written": "D3",
+    "pdf_page": 196,
+    "note": "m258–259 continue on PDF197.",
+    "applied": false
+  },
+  {
+    "part": "hn12",
+    "measure": 264,
+    "old_written": "C#5+E5",
+    "source_written": "D5+F#5",
+    "pdf_page": 198,
+    "note": "",
+    "applied": false
+  },
+  {
+    "part": "hn12",
+    "measure": 265,
+    "old_written": "C#5+E5",
+    "source_written": "D5+F#5",
+    "pdf_page": 198,
+    "note": "",
+    "applied": false
+  },
+  {
+    "part": "hn12",
+    "measure": 266,
+    "old_written": "C#5+E5",
+    "source_written": "D5+F#5",
+    "pdf_page": 198,
+    "note": "",
+    "applied": false
+  },
+  {
+    "part": "hn12",
+    "measure": 267,
+    "old_written": "C#5+E5",
+    "source_written": "D5+F#5",
+    "pdf_page": 198,
+    "note": "",
+    "applied": false
+  }
+]

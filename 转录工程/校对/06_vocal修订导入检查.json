@@ -1,0 +1,6618 @@
+{
+  "source": "转录工程/依据/06_SSS_vocal_用户修订.md",
+  "snapshot_sha256": "8a6647644a6e2ec4d3a75d652324621668184e8decb18fd8f55dfdd2f45f9950",
+  "sections": [
+    {
+      "start": 22,
+      "end": 35,
+      "part": "vo2",
+      "notes_for_lyrics": 46,
+      "syllables": 46,
+      "lyrics_match": true,
+      "key": 2
+    },
+    {
+      "start": 51,
+      "end": 58,
+      "part": "vo1",
+      "notes_for_lyrics": 16,
+      "syllables": 16,
+      "lyrics_match": true,
+      "key": 3
+    },
+    {
+      "start": 51,
+      "end": 58,
+      "part": "vo2",
+      "notes_for_lyrics": 16,
+      "syllables": 16,
+      "lyrics_match": true,
+      "key": 3
+    },
+    {
+      "start": 63,
+      "end": 81,
+      "part": "vo1",
+      "notes_for_lyrics": 42,
+      "syllables": 42,
+      "lyrics_match": true,
+      "key": 0
+    },
+    {
+      "start": 86,
+      "end": 93,
+      "part": "vo1",
+      "notes_for_lyrics": 16,
+      "syllables": 16,
+      "lyrics_match": true,
+      "key": 3
+    },
+    {
+      "start": 86,
+      "end": 93,
+      "part": "vo2",
+      "notes_for_lyrics": 16,
+      "syllables": 16,
+      "lyrics_match": true,
+      "key": 3
+    },
+    {
+      "start": 96,
+      "end": 108,
+      "part": "vo1",
+      "notes_for_lyrics": 25,
+      "syllables": 25,
+      "lyrics_match": true,
+      "key": 1
+    },
+    {
+      "start": 96,
+      "end": 108,
+      "part": "vo2",
+      "notes_for_lyrics": 25,
+      "syllables": 25,
+      "lyrics_match": true,
+      "key": 1
+    },
+    {
+      "start": 109,
+      "end": 122,
+      "part": "vo1",
+      "notes_for_lyrics": 64,
+      "syllables": 64,
+      "lyrics_match": true,
+      "key": -2
+    },
+    {
+      "start": 109,
+      "end": 122,
+      "part": "vo2",
+      "notes_for_lyrics": 52,
+      "syllables": 52,
+      "lyrics_match": true,
+      "key": -2
+    },
+    {
+      "start": 139,
+      "end": 146,
+      "part": "vo1",
+      "notes_for_lyrics": 8,
+      "syllables": 8,
+      "lyrics_match": true,
+      "key": -2
+    },
+    {
+      "start": 139,
+      "end": 146,
+      "part": "vo2",
+      "notes_for_lyrics": 8,
+      "syllables": 8,
+      "lyrics_match": true,
+      "key": -2
+    },
+    {
+      "start": 151,
+      "end": 162,
+      "part": "vo1",
+      "notes_for_lyrics": 25,
+      "syllables": 25,
+      "lyrics_match": true,
+      "key": -2
+    },
+    {
+      "start": 151,
+      "end": 162,
+      "part": "vo2",
+      "notes_for_lyrics": 25,
+      "syllables": 25,
+      "lyrics_match": true,
+      "key": -2
+    },
+    {
+      "start": 179,
+      "end": 194,
+      "part": "vo1",
+      "notes_for_lyrics": 34,
+      "syllables": 34,
+      "lyrics_match": true,
+      "key": 1
+    },
+    {
+      "start": 179,
+      "end": 194,
+      "part": "vo2",
+      "notes_for_lyrics": 36,
+      "syllables": 36,
+      "lyrics_match": true,
+      "key": 1
+    },
+    {
+      "start": 223,
+      "end": 257,
+      "part": "vo1",
+      "notes_for_lyrics": 39,
+      "syllables": 39,
+      "lyrics_match": true,
+      "key": 1
+    },
+    {
+      "start": 223,
+      "end": 257,
+      "part": "vo2",
+      "notes_for_lyrics": 39,
+      "syllables": 39,
+      "lyrics_match": true,
+      "key": 1
+    }
+  ],
+  "voices": {
+    "vo1": {
+      "51": [
+        {
+          "pitch": "C#5",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ホ"
+        },
+        {
+          "pitch": "D5",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "シ"
+        }
+      ],
+      "52": [
+        {
+          "pitch": "C5",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ク"
+        },
+        {
+          "pitch": "C#5",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "バ"
+        }
+      ],
+      "53": [
+        {
+          "pitch": "A4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ホ"
+        },
+        {
+          "pitch": "B4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "シ"
+        }
+      ],
+      "54": [
+        {
+          "pitch": "G#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ツ"
+        },
+        {
+          "pitch": "A4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "メ"
+        }
+      ],
+      "55": [
+        {
+          "pitch": "C#5",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ホ"
+        },
+        {
+          "pitch": "D5",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "シ"
+        }
+      ],
+      "56": [
+        {
+          "pitch": "C5",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ク"
+        },
+        {
+          "pitch": "C#5",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "バ"
+        }
+      ],
+      "57": [
+        {
+          "pitch": "A4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ホ"
+        },
+        {
+          "pitch": "B4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "シ"
+        }
+      ],
+      "58": [
+        {
+          "pitch": "G#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "タ"
+        },
+        {
+          "pitch": "F#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "レ"
+        }
+      ],
+      "63": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "64": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "65": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "66": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "67": [
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "r",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false
+        },
+        {
+          "pitch": "E4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "あ"
+        },
+        {
+          "pitch": "E4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "な"
+        },
+        {
+          "pitch": "F4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "た"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "は"
+        }
+      ],
+      "68": [
+        {
+          "pitch": "A4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "わ"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "lyric": "た"
+        },
+        {
+          "pitch": "E4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "lyric": "し"
+        }
+      ],
+      "69": [
+        {
+          "pitch": "G4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "わ"
+        },
+        {
+          "pitch": "F4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "たし"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "は"
+        },
+        {
+          "pitch": "F4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "あ"
+        }
+      ],
+      "70": [
+        {
+          "pitch": "F4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "な"
+        },
+        {
+          "pitch": "E4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "た"
+        }
+      ],
+      "71": [
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "r",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false
+        },
+        {
+          "pitch": "E4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "か"
+        },
+        {
+          "pitch": "D4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "こ"
+        },
+        {
+          "pitch": "D4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "は"
+        },
+        {
+          "pitch": "E4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "み"
+        }
+      ],
+      "72": [
+        {
+          "pitch": "F4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "らい"
+        },
+        {
+          "pitch": "E4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "み"
+        }
+      ],
+      "73": [
+        {
+          "pitch": "A4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ら"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "6",
+          "dot": true,
+          "lyric": "い"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "は"
+        }
+      ],
+      "74": [
+        {
+          "pitch": "G4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "い"
+        },
+        {
+          "pitch": "F4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ま"
+        }
+      ],
+      "75": [
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "r",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false
+        },
+        {
+          "pitch": "D4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "も"
+        },
+        {
+          "pitch": "D5",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "や"
+        },
+        {
+          "pitch": "D5",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "せ"
+        },
+        {
+          "pitch": "D5",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "も"
+        }
+      ],
+      "76": [
+        {
+          "pitch": "D5",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "lyric": "や"
+        },
+        {
+          "pitch": "C#5",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "せ"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "lyric": "も"
+        }
+      ],
+      "77": [
+        {
+          "pitch": "C5",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "や"
+        },
+        {
+          "pitch": "B4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "しつ"
+        }
+      ],
+      "78": [
+        {
+          "pitch": "F#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "く"
+        },
+        {
+          "pitch": "G#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "して"
+        }
+      ],
+      "79": [
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "r",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false
+        },
+        {
+          "pitch": "D4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "つ"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "lyric": "ぎ"
+        },
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "の"
+        }
+      ],
+      "80": [
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "lyric": "ぶ"
+        },
+        {
+          "pitch": "C5",
+          "type": "quarter",
+          "dur": "6",
+          "dot": true,
+          "lyric": "たい"
+        },
+        {
+          "pitch": "C5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "へ"
+        }
+      ],
+      "81": [
+        {
+          "pitch": "C#5",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "lyric": "と"
+        }
+      ],
+      "86": [
+        {
+          "pitch": "C#5",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ホ"
+        },
+        {
+          "pitch": "D5",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "シ"
+        }
+      ],
+      "87": [
+        {
+          "pitch": "C5",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ク"
+        },
+        {
+          "pitch": "C#5",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "バ"
+        }
+      ],
+      "88": [
+        {
+          "pitch": "A4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ホ"
+        },
+        {
+          "pitch": "B4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "シ"
+        }
+      ],
+      "89": [
+        {
+          "pitch": "G#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ツ"
+        },
+        {
+          "pitch": "A4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "メ"
+        }
+      ],
+      "90": [
+        {
+          "pitch": "C#5",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ホ"
+        },
+        {
+          "pitch": "D5",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "シ"
+        }
+      ],
+      "91": [
+        {
+          "pitch": "C5",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ク"
+        },
+        {
+          "pitch": "C#5",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "バ"
+        }
+      ],
+      "92": [
+        {
+          "pitch": "A4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ホ"
+        },
+        {
+          "pitch": "B4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "シ"
+        }
+      ],
+      "93": [
+        {
+          "pitch": "G#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "タ"
+        },
+        {
+          "pitch": "F#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "レ"
+        }
+      ],
+      "96": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "97": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "98": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "99": [
+        {
+          "pitch": "r",
+          "type": "half",
+          "dur": "8",
+          "dot": false
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "ふ"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "た"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "り"
+        }
+      ],
+      "100": [
+        {
+          "pitch": "B4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "の"
+        }
+      ],
+      "101": [
+        {
+          "pitch": "B4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "ス"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "タ"
+        },
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "ア"
+        }
+      ],
+      "102": [
+        {
+          "pitch": "C5",
+          "type": "half",
+          "dur": "12",
+          "dot": true,
+          "tie_start": true,
+          "lyric": "ライト"
+        },
+        {
+          "pitch": "C5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "B4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "た"
+        },
+        {
+          "pitch": "A4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "ど"
+        }
+      ],
+      "103": [
+        {
+          "pitch": "G4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "れ"
+        },
+        {
+          "pitch": "A4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ば"
+        }
+      ],
+      "104": [
+        {
+          "pitch": "r",
+          "type": "half",
+          "dur": "8",
+          "dot": false
+        },
+        {
+          "pitch": "Bb4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "ア"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "タ"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "シは"
+        }
+      ],
+      "105": [
+        {
+          "pitch": "Bb4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "ア"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "タ"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "シ"
+        },
+        {
+          "pitch": "D5",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "に"
+        },
+        {
+          "pitch": "C5",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "う"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "ま"
+        }
+      ],
+      "106": [
+        {
+          "pitch": "A4",
+          "type": "half",
+          "dur": "12",
+          "dot": true,
+          "tie_start": true,
+          "lyric": "れ"
+        },
+        {
+          "pitch": "A4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "A4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "か"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "わ"
+        }
+      ],
+      "107": [
+        {
+          "pitch": "C5",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "lyric": "る"
+        }
+      ],
+      "108": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "109": [
+        {
+          "pitch": "r",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "た"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "か"
+        },
+        {
+          "pitch": "F4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "な"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "る"
+        },
+        {
+          "pitch": "F4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "む"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "ね"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "な"
+        }
+      ],
+      "110": [
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "A4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "に"
+        },
+        {
+          "pitch": "G4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "が"
+        },
+        {
+          "pitch": "F4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "あ"
+        },
+        {
+          "pitch": "G4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "る"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "r",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false
+        },
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        }
+      ],
+      "111": [
+        {
+          "pitch": "r",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false
+        },
+        {
+          "pitch": "C5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "そ"
+        },
+        {
+          "pitch": "C5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "し"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "て"
+        },
+        {
+          "pitch": "C5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "ほ"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "し"
+        },
+        {
+          "pitch": "C5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "に"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "て"
+        }
+      ],
+      "112": [
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "D5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "を"
+        },
+        {
+          "pitch": "C5",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "の"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "ば"
+        },
+        {
+          "pitch": "G4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "す"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        }
+      ],
+      "113": [
+        {
+          "pitch": "r",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "ま"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "わ"
+        },
+        {
+          "pitch": "F4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "る"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "ま"
+        },
+        {
+          "pitch": "F4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "わ"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "る"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "ス"
+        }
+      ],
+      "114": [
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "C5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "テ"
+        },
+        {
+          "pitch": "D5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "ー"
+        },
+        {
+          "pitch": "C5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "ジ"
+        },
+        {
+          "pitch": "C5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "Bb4",
+          "type": "quarter",
+          "dur": "6",
+          "dot": true,
+          "lyric": "で"
+        }
+      ],
+      "115": [
+        {
+          "pitch": "r",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false
+        },
+        {
+          "pitch": "C5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "わ"
+        },
+        {
+          "pitch": "C5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "た"
+        },
+        {
+          "pitch": "D5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "し"
+        },
+        {
+          "pitch": "C5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "た"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "ち"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "は"
+        },
+        {
+          "pitch": "C5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "つ"
+        }
+      ],
+      "116": [
+        {
+          "pitch": "C5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "よ"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "く"
+        },
+        {
+          "pitch": "G4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "な"
+        },
+        {
+          "pitch": "G4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "る"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        }
+      ],
+      "117": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "118": [
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "r",
+          "type": "eighth",
+          "dur": "3",
+          "dot": true
+        },
+        {
+          "pitch": "Bb4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "ほ"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "A4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "し"
+        },
+        {
+          "pitch": "G4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "と"
+        },
+        {
+          "pitch": "F4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "ほ"
+        },
+        {
+          "pitch": "E4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "しに"
+        }
+      ],
+      "119": [
+        {
+          "pitch": "E4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "r",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false
+        },
+        {
+          "pitch": "Eb5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "し"
+        }
+      ],
+      "120": [
+        {
+          "pitch": "Eb5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "Eb5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "ん"
+        },
+        {
+          "pitch": "Eb5",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "じ"
+        },
+        {
+          "pitch": "Eb5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "て"
+        },
+        {
+          "pitch": "Eb5",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "る"
+        },
+        {
+          "pitch": "Eb5",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        }
+      ],
+      "121": [
+        {
+          "pitch": "r",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "そ"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "し"
+        },
+        {
+          "pitch": "F4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "て"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "や"
+        },
+        {
+          "pitch": "F4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "く"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "そ"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "く"
+        }
+      ],
+      "122": [
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "A4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "の"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "ば"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "しょ"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "tie_stop": true
+        }
+      ],
+      "139": [
+        {
+          "pitch": "B4",
+          "type": "half",
+          "dur": "12",
+          "dot": true,
+          "tie_start": true,
+          "lyric": "スタァ  ー"
+        },
+        {
+          "pitch": "B4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "ライト  ー"
+        }
+      ],
+      "140": [
+        {
+          "pitch": "Bb4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true
+        }
+      ],
+      "141": [
+        {
+          "pitch": "G4",
+          "type": "half",
+          "dur": "12",
+          "dot": true,
+          "tie_start": true,
+          "lyric": "スタァ  ー"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "ライト  ー"
+        }
+      ],
+      "142": [
+        {
+          "pitch": "G4",
+          "type": "half",
+          "dur": "12",
+          "dot": true,
+          "tie_stop": true
+        },
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        }
+      ],
+      "143": [
+        {
+          "pitch": "B4",
+          "type": "half",
+          "dur": "12",
+          "dot": true,
+          "tie_start": true,
+          "lyric": "スタァ  ー"
+        },
+        {
+          "pitch": "B4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "ライト  ー"
+        }
+      ],
+      "144": [
+        {
+          "pitch": "Bb4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true
+        }
+      ],
+      "145": [
+        {
+          "pitch": "G4",
+          "type": "half",
+          "dur": "12",
+          "dot": true,
+          "tie_start": true,
+          "lyric": "スタァ  ー"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "ライト  ー"
+        }
+      ],
+      "146": [
+        {
+          "pitch": "G4",
+          "type": "half",
+          "dur": "12",
+          "dot": true,
+          "tie_stop": true
+        },
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        }
+      ],
+      "151": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "152": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "153": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "154": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "155": [
+        {
+          "pitch": "r",
+          "type": "half",
+          "dur": "8",
+          "dot": false
+        },
+        {
+          "pitch": "D4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "そ"
+        },
+        {
+          "pitch": "E4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "の"
+        },
+        {
+          "pitch": "F#4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "ほ"
+        }
+      ],
+      "156": [
+        {
+          "pitch": "G4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "し"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "と"
+        },
+        {
+          "pitch": "F#4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "う"
+        },
+        {
+          "pitch": "E4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "の"
+        }
+      ],
+      "157": [
+        {
+          "pitch": "F4",
+          "type": "half",
+          "dur": "12",
+          "dot": true,
+          "tie_start": true,
+          "lyric": "ちょ"
+        },
+        {
+          "pitch": "F4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "G4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "う"
+        },
+        {
+          "pitch": "F4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "じょ"
+        }
+      ],
+      "158": [
+        {
+          "pitch": "E4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "う"
+        },
+        {
+          "pitch": "C4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "で"
+        }
+      ],
+      "159": [
+        {
+          "pitch": "r",
+          "type": "half",
+          "dur": "8",
+          "dot": false
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "あ"
+        },
+        {
+          "pitch": "F4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "な"
+        },
+        {
+          "pitch": "Eb4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "た"
+        }
+      ],
+      "160": [
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "の"
+        },
+        {
+          "pitch": "F4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "め"
+        },
+        {
+          "pitch": "Eb4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "を"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "や"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "く"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "の"
+        }
+      ],
+      "161": [
+        {
+          "pitch": "F4",
+          "type": "half",
+          "dur": "12",
+          "dot": true,
+          "tie_start": true,
+          "lyric": "は"
+        },
+        {
+          "pitch": "F4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "F4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "ひ"
+        },
+        {
+          "pitch": "G4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "か"
+        }
+      ],
+      "162": [
+        {
+          "pitch": "A4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "lyric": "り"
+        }
+      ],
+      "179": [
+        {
+          "pitch": "r",
+          "type": "half",
+          "dur": "8",
+          "dot": false
+        },
+        {
+          "pitch": "F#4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "き"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "れ"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "い"
+        }
+      ],
+      "180": [
+        {
+          "pitch": "B4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "lyric": "で"
+        }
+      ],
+      "181": [
+        {
+          "pitch": "r",
+          "type": "half",
+          "dur": "8",
+          "dot": false
+        },
+        {
+          "pitch": "F#4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "い"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "た"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "く"
+        }
+      ],
+      "182": [
+        {
+          "pitch": "B4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "lyric": "て"
+        }
+      ],
+      "183": [
+        {
+          "pitch": "r",
+          "type": "half",
+          "dur": "8",
+          "dot": false
+        },
+        {
+          "pitch": "F#4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "う"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "ば"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "っ"
+        }
+      ],
+      "184": [
+        {
+          "pitch": "B4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "lyric": "て"
+        }
+      ],
+      "185": [
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true
+        },
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ]
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "せ"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "つ"
+        },
+        {
+          "pitch": "D5",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "な"
+        },
+        {
+          "pitch": "C5",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "い"
+        }
+      ],
+      "186": [
+        {
+          "pitch": "B4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "lyric": "よ"
+        }
+      ],
+      "187": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "188": [
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "r",
+          "type": "16th",
+          "dur": "1",
+          "dot": false
+        },
+        {
+          "pitch": "D4",
+          "type": "eighth",
+          "dur": "3",
+          "dot": true,
+          "lyric": "ち"
+        },
+        {
+          "pitch": "D4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "か"
+        },
+        {
+          "pitch": "E4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "づ"
+        },
+        {
+          "pitch": "F#4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "い"
+        }
+      ],
+      "189": [
+        {
+          "pitch": "G4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "て"
+        },
+        {
+          "pitch": "r",
+          "type": "half",
+          "dur": "8",
+          "dot": false
+        }
+      ],
+      "190": [
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "r",
+          "type": "16th",
+          "dur": "1",
+          "dot": false
+        },
+        {
+          "pitch": "F#4",
+          "type": "eighth",
+          "dur": "3",
+          "dot": true,
+          "lyric": "は"
+        },
+        {
+          "pitch": "F#4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "な"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "さ"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "れ"
+        }
+      ],
+      "191": [
+        {
+          "pitch": "G4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "て"
+        },
+        {
+          "pitch": "r",
+          "type": "half",
+          "dur": "8",
+          "dot": false
+        }
+      ],
+      "192": [
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "r",
+          "type": "16th",
+          "dur": "1",
+          "dot": false
+        },
+        {
+          "pitch": "F#4",
+          "type": "eighth",
+          "dur": "3",
+          "dot": true,
+          "lyric": "む"
+        },
+        {
+          "pitch": "F#4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "ちゅ"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "う"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "に"
+        }
+      ],
+      "193": [
+        {
+          "pitch": "B4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "な"
+        },
+        {
+          "pitch": "A4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "る"
+        }
+      ],
+      "194": [
+        {
+          "pitch": "D5",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "lyric": "の"
+        }
+      ],
+      "223": [
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "6",
+          "dot": true,
+          "lyric": "ほ"
+        },
+        {
+          "pitch": "D4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "し"
+        },
+        {
+          "pitch": "D4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "F#4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "は"
+        }
+      ],
+      "224": [
+        {
+          "pitch": "F#4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true
+        }
+      ],
+      "225": [
+        {
+          "pitch": "F#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "な"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "lyric": "ん"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "ど"
+        }
+      ],
+      "226": [
+        {
+          "pitch": "G4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true
+        }
+      ],
+      "227": [
+        {
+          "pitch": "G4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "はじ"
+        },
+        {
+          "pitch": "A4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "け"
+        }
+      ],
+      "228": [
+        {
+          "pitch": "B4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "lyric": "る"
+        }
+      ],
+      "229": [
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "6",
+          "dot": true,
+          "lyric": "だ"
+        },
+        {
+          "pitch": "A4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "ろ"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "う"
+        }
+      ],
+      "230": [
+        {
+          "pitch": "G4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true
+        }
+      ],
+      "231": [
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "6",
+          "dot": true,
+          "lyric": "よう"
+        },
+        {
+          "pitch": "D4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "こ"
+        },
+        {
+          "pitch": "D4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "F#4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "そ"
+        }
+      ],
+      "232": [
+        {
+          "pitch": "F#4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true
+        }
+      ],
+      "233": [
+        {
+          "pitch": "F#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "わ"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "lyric": "た"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "し"
+        }
+      ],
+      "234": [
+        {
+          "pitch": "G4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true
+        }
+      ],
+      "235": [
+        {
+          "pitch": "G4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ポ"
+        },
+        {
+          "pitch": "A4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ジ"
+        }
+      ],
+      "236": [
+        {
+          "pitch": "B4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "lyric": "ション"
+        }
+      ],
+      "237": [
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "6",
+          "dot": true,
+          "lyric": "ゼ"
+        },
+        {
+          "pitch": "A4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "ロ"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "へ"
+        }
+      ],
+      "238": [
+        {
+          "pitch": "G4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true,
+          "tie_start": true
+        }
+      ],
+      "239": [
+        {
+          "pitch": "G4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "r",
+          "type": "half",
+          "dur": "8",
+          "dot": false
+        }
+      ],
+      "240": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "241": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "242": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "243": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "244": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "245": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "246": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "247": [
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "6",
+          "dot": true,
+          "lyric": "い"
+        },
+        {
+          "pitch": "D4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "つ"
+        },
+        {
+          "pitch": "D4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "F#4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "か"
+        }
+      ],
+      "248": [
+        {
+          "pitch": "F#4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true
+        }
+      ],
+      "249": [
+        {
+          "pitch": "F#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "い"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "lyric": "つ"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "か"
+        }
+      ],
+      "250": [
+        {
+          "pitch": "G4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true
+        }
+      ],
+      "251": [
+        {
+          "pitch": "G4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "と"
+        },
+        {
+          "pitch": "A4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ど"
+        }
+      ],
+      "252": [
+        {
+          "pitch": "B4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "lyric": "き"
+        }
+      ],
+      "253": [
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "6",
+          "dot": true,
+          "lyric": "ます"
+        },
+        {
+          "pitch": "A4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "よう"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "に"
+        }
+      ],
+      "254": [
+        {
+          "pitch": "G4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true
+        }
+      ],
+      "255": [
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "6",
+          "dot": true,
+          "lyric": "そ"
+        },
+        {
+          "pitch": "D4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "ら"
+        },
+        {
+          "pitch": "D4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "F#4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "へ"
+        }
+      ],
+      "256": [
+        {
+          "pitch": "F#4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true,
+          "tie_start": true
+        }
+      ],
+      "257": [
+        {
+          "pitch": "F#4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true
+        }
+      ]
+    },
+    "vo2": {
+      "22": [
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "お"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "ね"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "が"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "い"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "よ"
+        }
+      ],
+      "23": [
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "lyric": "かれん"
+        },
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "r",
+          "type": "half",
+          "dur": "8",
+          "dot": false
+        }
+      ],
+      "24": [
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "F#4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "め"
+        },
+        {
+          "pitch": "F#4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "を"
+        },
+        {
+          "pitch": "F#4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "さ"
+        },
+        {
+          "pitch": "E4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "ま"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "し"
+        }
+      ],
+      "25": [
+        {
+          "pitch": "F#4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "lyric": "て"
+        }
+      ],
+      "26": [
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "E4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "ふ"
+        },
+        {
+          "pitch": "E4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "た"
+        },
+        {
+          "pitch": "E4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "り"
+        },
+        {
+          "pitch": "F#4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "の"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "や"
+        }
+      ],
+      "27": [
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "lyric": "く"
+        },
+        {
+          "pitch": "F#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "そ"
+        },
+        {
+          "pitch": "E4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "lyric": "く"
+        }
+      ],
+      "28": [
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "F#4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "お"
+        },
+        {
+          "pitch": "F#4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "も"
+        },
+        {
+          "pitch": "F#4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "い"
+        },
+        {
+          "pitch": "C#5",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "だし"
+        },
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "て"
+        }
+      ],
+      "29": [
+        {
+          "pitch": "B4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "ね"
+        },
+        {
+          "pitch": "A#4",
+          "type": "quarter",
+          "dur": "6",
+          "dot": true,
+          "tie_start": true,
+          "lyric": "ーー"
+        },
+        {
+          "pitch": "A#4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        }
+      ],
+      "30": [
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "B4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "し"
+        },
+        {
+          "pitch": "B4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "ん"
+        },
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "じ"
+        },
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "て"
+        },
+        {
+          "pitch": "C#5",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "る"
+        }
+      ],
+      "31": [
+        {
+          "pitch": "D5",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "lyric": "の"
+        },
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "r",
+          "type": "half",
+          "dur": "8",
+          "dot": false
+        }
+      ],
+      "32": [
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "B4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "こ"
+        },
+        {
+          "pitch": "B4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "こ"
+        },
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "で"
+        },
+        {
+          "pitch": "D5",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "さよ"
+        },
+        {
+          "pitch": "C#5",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "なら"
+        }
+      ],
+      "33": [
+        {
+          "pitch": "B4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "lyric": "の"
+        }
+      ],
+      "34": [
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "A4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "う"
+        },
+        {
+          "pitch": "A4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "ん"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "め"
+        },
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "い"
+        },
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "じゃ"
+        }
+      ],
+      "35": [
+        {
+          "pitch": "C#5",
+          "type": "eighth",
+          "dur": "3",
+          "dot": true,
+          "lyric": "ない"
+        },
+        {
+          "pitch": "F#4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "わ"
+        },
+        {
+          "pitch": "F#4",
+          "type": "half",
+          "dur": "12",
+          "dot": true,
+          "tie_stop": true
+        }
+      ],
+      "51": [
+        {
+          "pitch": "F#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ホ"
+        },
+        {
+          "pitch": "G4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "シ"
+        }
+      ],
+      "52": [
+        {
+          "pitch": "E#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ク"
+        },
+        {
+          "pitch": "F#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "バ"
+        }
+      ],
+      "53": [
+        {
+          "pitch": "C#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ホ"
+        },
+        {
+          "pitch": "D4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "シ"
+        }
+      ],
+      "54": [
+        {
+          "pitch": "E#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ツ"
+        },
+        {
+          "pitch": "F#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "メ"
+        }
+      ],
+      "55": [
+        {
+          "pitch": "F#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ホ"
+        },
+        {
+          "pitch": "G4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "シ"
+        }
+      ],
+      "56": [
+        {
+          "pitch": "E#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ク"
+        },
+        {
+          "pitch": "F#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "バ"
+        }
+      ],
+      "57": [
+        {
+          "pitch": "C#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ホ"
+        },
+        {
+          "pitch": "D4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "シ"
+        }
+      ],
+      "58": [
+        {
+          "pitch": "E#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "タ"
+        },
+        {
+          "pitch": "F#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "レ"
+        }
+      ],
+      "86": [
+        {
+          "pitch": "F#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ホ"
+        },
+        {
+          "pitch": "G4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "シ"
+        }
+      ],
+      "87": [
+        {
+          "pitch": "E#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ク"
+        },
+        {
+          "pitch": "F#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "バ"
+        }
+      ],
+      "88": [
+        {
+          "pitch": "C#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ホ"
+        },
+        {
+          "pitch": "D4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "シ"
+        }
+      ],
+      "89": [
+        {
+          "pitch": "E#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ツ"
+        },
+        {
+          "pitch": "F#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "メ"
+        }
+      ],
+      "90": [
+        {
+          "pitch": "F#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ホ"
+        },
+        {
+          "pitch": "G4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "シ"
+        }
+      ],
+      "91": [
+        {
+          "pitch": "E#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ク"
+        },
+        {
+          "pitch": "F#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "バ"
+        }
+      ],
+      "92": [
+        {
+          "pitch": "C#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ホ"
+        },
+        {
+          "pitch": "D4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "シ"
+        }
+      ],
+      "93": [
+        {
+          "pitch": "E#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "タ"
+        },
+        {
+          "pitch": "F#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "レ"
+        }
+      ],
+      "96": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "97": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "98": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "99": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "100": [
+        {
+          "pitch": "r",
+          "type": "half",
+          "dur": "8",
+          "dot": false
+        },
+        {
+          "pitch": "E4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "ふ"
+        },
+        {
+          "pitch": "F#4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "た"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "り"
+        }
+      ],
+      "101": [
+        {
+          "pitch": "G4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "の"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "ス"
+        },
+        {
+          "pitch": "F#4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "タ"
+        },
+        {
+          "pitch": "E4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "ア"
+        }
+      ],
+      "102": [
+        {
+          "pitch": "F4",
+          "type": "half",
+          "dur": "12",
+          "dot": true,
+          "tie_start": true,
+          "lyric": "ライト"
+        },
+        {
+          "pitch": "F4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "G4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "た"
+        },
+        {
+          "pitch": "F4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "ど"
+        }
+      ],
+      "103": [
+        {
+          "pitch": "E4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "れ"
+        },
+        {
+          "pitch": "C4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ば"
+        }
+      ],
+      "104": [
+        {
+          "pitch": "r",
+          "type": "half",
+          "dur": "8",
+          "dot": false
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "ア"
+        },
+        {
+          "pitch": "F4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "タ"
+        },
+        {
+          "pitch": "Eb4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "シは"
+        }
+      ],
+      "105": [
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "ア"
+        },
+        {
+          "pitch": "F4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "タ"
+        },
+        {
+          "pitch": "Eb4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "シ"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "に"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "う"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "ま"
+        }
+      ],
+      "106": [
+        {
+          "pitch": "F4",
+          "type": "half",
+          "dur": "12",
+          "dot": true,
+          "tie_start": true,
+          "lyric": "れ"
+        },
+        {
+          "pitch": "F4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "F4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "か"
+        },
+        {
+          "pitch": "G4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "わ"
+        }
+      ],
+      "107": [
+        {
+          "pitch": "A4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "lyric": "る"
+        }
+      ],
+      "108": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "109": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "110": [
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "r",
+          "type": "eighth",
+          "dur": "3",
+          "dot": true
+        },
+        {
+          "pitch": "Bb4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "み"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "A4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "ち"
+        },
+        {
+          "pitch": "G4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "び"
+        },
+        {
+          "pitch": "F4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "い"
+        },
+        {
+          "pitch": "E4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "て"
+        }
+      ],
+      "111": [
+        {
+          "pitch": "E4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "r",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false
+        },
+        {
+          "pitch": "Eb5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "な"
+        }
+      ],
+      "112": [
+        {
+          "pitch": "Eb5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "Eb5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "ん"
+        },
+        {
+          "pitch": "Eb5",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "ど"
+        },
+        {
+          "pitch": "Eb5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "で"
+        },
+        {
+          "pitch": "Eb5",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "も"
+        },
+        {
+          "pitch": "Eb5",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        }
+      ],
+      "113": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "114": [
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "r",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false
+        },
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "あ"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "き"
+        },
+        {
+          "pitch": "F4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "ら"
+        },
+        {
+          "pitch": "E4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "め"
+        }
+      ],
+      "115": [
+        {
+          "pitch": "E4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "E4",
+          "type": "quarter",
+          "dur": "6",
+          "dot": true,
+          "lyric": "ない"
+        },
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "r",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false
+        },
+        {
+          "pitch": "F4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "め"
+        }
+      ],
+      "116": [
+        {
+          "pitch": "F4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "ざ"
+        },
+        {
+          "pitch": "D5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "め"
+        },
+        {
+          "pitch": "C5",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "た"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "の"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        }
+      ],
+      "117": [
+        {
+          "pitch": "r",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "あ"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "い"
+        },
+        {
+          "pitch": "F4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "た"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "か"
+        },
+        {
+          "pitch": "F4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "っ"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "た"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "キ"
+        }
+      ],
+      "118": [
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "A4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "ミ"
+        },
+        {
+          "pitch": "G4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "に"
+        },
+        {
+          "pitch": "F4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "ず"
+        },
+        {
+          "pitch": "G4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "っと"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "r",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false
+        },
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        }
+      ],
+      "119": [
+        {
+          "pitch": "r",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false
+        },
+        {
+          "pitch": "C5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "む"
+        },
+        {
+          "pitch": "C5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "か"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "い"
+        },
+        {
+          "pitch": "C5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "か"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "ぜ"
+        },
+        {
+          "pitch": "C5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "に"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "あお"
+        }
+      ],
+      "120": [
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "D5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "ら"
+        },
+        {
+          "pitch": "C5",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "れ"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "て"
+        },
+        {
+          "pitch": "G4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "も"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        }
+      ],
+      "121": [
+        {
+          "pitch": "r",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "そ"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "し"
+        },
+        {
+          "pitch": "F4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "て"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "や"
+        },
+        {
+          "pitch": "F4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "く"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "そ"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "く"
+        }
+      ],
+      "122": [
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "C5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "の"
+        },
+        {
+          "pitch": "D5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "lyric": "ば"
+        },
+        {
+          "pitch": "D5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "しょ"
+        },
+        {
+          "pitch": "D5",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "tie_stop": true
+        }
+      ],
+      "139": [
+        {
+          "pitch": "D5",
+          "type": "half",
+          "dur": "12",
+          "dot": true,
+          "tie_start": true,
+          "lyric": "スタァ  ー"
+        },
+        {
+          "pitch": "D5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "D5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "ライト  ー"
+        }
+      ],
+      "140": [
+        {
+          "pitch": "D5",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true
+        }
+      ],
+      "141": [
+        {
+          "pitch": "C5",
+          "type": "half",
+          "dur": "12",
+          "dot": true,
+          "tie_start": true,
+          "lyric": "スタァ  ー"
+        },
+        {
+          "pitch": "C5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "ライト  ー"
+        }
+      ],
+      "142": [
+        {
+          "pitch": "Bb4",
+          "type": "half",
+          "dur": "12",
+          "dot": true,
+          "tie_stop": true
+        },
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        }
+      ],
+      "143": [
+        {
+          "pitch": "D5",
+          "type": "half",
+          "dur": "12",
+          "dot": true,
+          "tie_start": true,
+          "lyric": "スタァ  ー"
+        },
+        {
+          "pitch": "D5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "D5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "ライト  ー"
+        }
+      ],
+      "144": [
+        {
+          "pitch": "D5",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true
+        }
+      ],
+      "145": [
+        {
+          "pitch": "C5",
+          "type": "half",
+          "dur": "12",
+          "dot": true,
+          "tie_start": true,
+          "lyric": "スタァ  ー"
+        },
+        {
+          "pitch": "C5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "Bb4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "ライト  ー"
+        }
+      ],
+      "146": [
+        {
+          "pitch": "Bb4",
+          "type": "half",
+          "dur": "12",
+          "dot": true,
+          "tie_stop": true
+        },
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        }
+      ],
+      "151": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "152": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "153": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "154": [
+        {
+          "pitch": "r",
+          "type": "half",
+          "dur": "8",
+          "dot": false
+        },
+        {
+          "pitch": "F#4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "の"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "ぞ"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "ん"
+        }
+      ],
+      "155": [
+        {
+          "pitch": "B4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "だ"
+        }
+      ],
+      "156": [
+        {
+          "pitch": "B4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "と"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "う"
+        },
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "の"
+        }
+      ],
+      "157": [
+        {
+          "pitch": "C5",
+          "type": "half",
+          "dur": "12",
+          "dot": true,
+          "tie_start": true,
+          "lyric": "ちょ"
+        },
+        {
+          "pitch": "C5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "B4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "う"
+        },
+        {
+          "pitch": "A4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "じょ"
+        }
+      ],
+      "158": [
+        {
+          "pitch": "G4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "う"
+        },
+        {
+          "pitch": "A4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "で"
+        }
+      ],
+      "159": [
+        {
+          "pitch": "r",
+          "type": "half",
+          "dur": "8",
+          "dot": false
+        },
+        {
+          "pitch": "Bb4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "あ"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "な"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "た"
+        }
+      ],
+      "160": [
+        {
+          "pitch": "Bb4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "の"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "め"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "を"
+        },
+        {
+          "pitch": "D5",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "や"
+        },
+        {
+          "pitch": "C5",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "く"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "の"
+        }
+      ],
+      "161": [
+        {
+          "pitch": "A4",
+          "type": "half",
+          "dur": "12",
+          "dot": true,
+          "tie_start": true,
+          "lyric": "は"
+        },
+        {
+          "pitch": "A4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "A4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "ひ"
+        },
+        {
+          "pitch": "Bb4",
+          "type": "16th",
+          "dur": "1",
+          "dot": false,
+          "lyric": "か"
+        }
+      ],
+      "162": [
+        {
+          "pitch": "C5",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "lyric": "り"
+        }
+      ],
+      "179": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "180": [
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "r",
+          "type": "16th",
+          "dur": "1",
+          "dot": false
+        },
+        {
+          "pitch": "D4",
+          "type": "eighth",
+          "dur": "3",
+          "dot": true,
+          "lyric": "ま"
+        },
+        {
+          "pitch": "D4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "ぶ"
+        },
+        {
+          "pitch": "E4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "し"
+        },
+        {
+          "pitch": "F#4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "く"
+        }
+      ],
+      "181": [
+        {
+          "pitch": "G4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "て"
+        },
+        {
+          "pitch": "r",
+          "type": "half",
+          "dur": "8",
+          "dot": false
+        }
+      ],
+      "182": [
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "r",
+          "type": "16th",
+          "dur": "1",
+          "dot": false
+        },
+        {
+          "pitch": "F#4",
+          "type": "eighth",
+          "dur": "3",
+          "dot": true,
+          "lyric": "く"
+        },
+        {
+          "pitch": "F#4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "や"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "し"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "く"
+        }
+      ],
+      "183": [
+        {
+          "pitch": "G4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "て"
+        },
+        {
+          "pitch": "r",
+          "type": "half",
+          "dur": "8",
+          "dot": false
+        }
+      ],
+      "184": [
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false
+        },
+        {
+          "pitch": "r",
+          "type": "16th",
+          "dur": "1",
+          "dot": false
+        },
+        {
+          "pitch": "F#4",
+          "type": "eighth",
+          "dur": "3",
+          "dot": true,
+          "lyric": "う"
+        },
+        {
+          "pitch": "F#4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "ば"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "わ"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "れ"
+        }
+      ],
+      "185": [
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "て"
+        },
+        {
+          "pitch": "r",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ]
+        },
+        {
+          "pitch": "D4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "せ"
+        },
+        {
+          "pitch": "F#4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "つ"
+        },
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "な"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "い"
+        }
+      ],
+      "186": [
+        {
+          "pitch": "G4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "よ"
+        },
+        {
+          "pitch": "F#4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ー"
+        }
+      ],
+      "187": [
+        {
+          "pitch": "r",
+          "type": "half",
+          "dur": "8",
+          "dot": false
+        },
+        {
+          "pitch": "F#4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "み"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "ほ"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "れ"
+        }
+      ],
+      "188": [
+        {
+          "pitch": "B4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "lyric": "て"
+        }
+      ],
+      "189": [
+        {
+          "pitch": "r",
+          "type": "half",
+          "dur": "8",
+          "dot": false
+        },
+        {
+          "pitch": "F#4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "ひ"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "か"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "れ"
+        }
+      ],
+      "190": [
+        {
+          "pitch": "B4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "lyric": "て"
+        }
+      ],
+      "191": [
+        {
+          "pitch": "r",
+          "type": "half",
+          "dur": "8",
+          "dot": false
+        },
+        {
+          "pitch": "F#4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_start": true,
+          "lyric": "あ"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "lyric": "な"
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "8/3",
+          "dot": false,
+          "tuplet": [
+            3,
+            2
+          ],
+          "tuplet_stop": true,
+          "lyric": "た"
+        }
+      ],
+      "192": [
+        {
+          "pitch": "B4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "lyric": "に"
+        }
+      ],
+      "193": [
+        {
+          "pitch": "B4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "な"
+        },
+        {
+          "pitch": "A4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "る"
+        }
+      ],
+      "194": [
+        {
+          "pitch": "D5",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "lyric": "の"
+        }
+      ],
+      "223": [
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "6",
+          "dot": true,
+          "lyric": "ほ"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "し"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "は"
+        }
+      ],
+      "224": [
+        {
+          "pitch": "A4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true
+        }
+      ],
+      "225": [
+        {
+          "pitch": "A4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "な"
+        },
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "lyric": "ん"
+        },
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "ど"
+        }
+      ],
+      "226": [
+        {
+          "pitch": "B4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true
+        }
+      ],
+      "227": [
+        {
+          "pitch": "B4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "はじ"
+        },
+        {
+          "pitch": "C5",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "け"
+        }
+      ],
+      "228": [
+        {
+          "pitch": "D5",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "lyric": "る"
+        }
+      ],
+      "229": [
+        {
+          "pitch": "D5",
+          "type": "quarter",
+          "dur": "6",
+          "dot": true,
+          "lyric": "だ"
+        },
+        {
+          "pitch": "C5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "ろ"
+        },
+        {
+          "pitch": "C5",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "う"
+        }
+      ],
+      "230": [
+        {
+          "pitch": "B4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true
+        }
+      ],
+      "231": [
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "6",
+          "dot": true,
+          "lyric": "よう"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "こ"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "そ"
+        }
+      ],
+      "232": [
+        {
+          "pitch": "A4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true
+        }
+      ],
+      "233": [
+        {
+          "pitch": "A4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "わ"
+        },
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "lyric": "た"
+        },
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "し"
+        }
+      ],
+      "234": [
+        {
+          "pitch": "B4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true
+        }
+      ],
+      "235": [
+        {
+          "pitch": "B4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ポ"
+        },
+        {
+          "pitch": "C5",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ジ"
+        }
+      ],
+      "236": [
+        {
+          "pitch": "D5",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "lyric": "ション"
+        }
+      ],
+      "237": [
+        {
+          "pitch": "D5",
+          "type": "quarter",
+          "dur": "6",
+          "dot": true,
+          "lyric": "ゼ"
+        },
+        {
+          "pitch": "C5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "ロ"
+        },
+        {
+          "pitch": "C5",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "へ"
+        }
+      ],
+      "238": [
+        {
+          "pitch": "B4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true,
+          "tie_start": true
+        }
+      ],
+      "239": [
+        {
+          "pitch": "B4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "r",
+          "type": "half",
+          "dur": "8",
+          "dot": false
+        }
+      ],
+      "240": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "241": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "242": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "243": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "244": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "245": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "246": [
+        {
+          "pitch": "r",
+          "type": "whole",
+          "dur": "16",
+          "dot": false
+        }
+      ],
+      "247": [
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "6",
+          "dot": true,
+          "lyric": "い"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "つ"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "か"
+        }
+      ],
+      "248": [
+        {
+          "pitch": "A4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true
+        }
+      ],
+      "249": [
+        {
+          "pitch": "A4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "い"
+        },
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "lyric": "つ"
+        },
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "か"
+        }
+      ],
+      "250": [
+        {
+          "pitch": "B4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true
+        }
+      ],
+      "251": [
+        {
+          "pitch": "B4",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "と"
+        },
+        {
+          "pitch": "C5",
+          "type": "half",
+          "dur": "8",
+          "dot": false,
+          "lyric": "ど"
+        }
+      ],
+      "252": [
+        {
+          "pitch": "D5",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "lyric": "き"
+        }
+      ],
+      "253": [
+        {
+          "pitch": "D5",
+          "type": "quarter",
+          "dur": "6",
+          "dot": true,
+          "lyric": "ます"
+        },
+        {
+          "pitch": "C5",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "よう"
+        },
+        {
+          "pitch": "C5",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "に"
+        }
+      ],
+      "254": [
+        {
+          "pitch": "B4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true
+        }
+      ],
+      "255": [
+        {
+          "pitch": "B4",
+          "type": "quarter",
+          "dur": "6",
+          "dot": true,
+          "lyric": "そ"
+        },
+        {
+          "pitch": "G4",
+          "type": "eighth",
+          "dur": "2",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "ら"
+        },
+        {
+          "pitch": "G4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_stop": true
+        },
+        {
+          "pitch": "A4",
+          "type": "quarter",
+          "dur": "4",
+          "dot": false,
+          "tie_start": true,
+          "lyric": "へ"
+        }
+      ],
+      "256": [
+        {
+          "pitch": "A4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true,
+          "tie_start": true
+        }
+      ],
+      "257": [
+        {
+          "pitch": "A4",
+          "type": "whole",
+          "dur": "16",
+          "dot": false,
+          "tie_stop": true
+        }
+      ]
+    }
+  }
+}

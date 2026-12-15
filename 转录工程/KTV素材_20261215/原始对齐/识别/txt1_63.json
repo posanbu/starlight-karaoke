@@ -1,0 +1,143 @@
+{
+
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "ggml-large-v3-turbo.bin",
+		"language": "ja",
+		"translate": false
+	},
+	"result": {
+		"language": "ja"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,460"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3460
+			},
+			"text": "歌はどこへ",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50365,
+					"p": 0.888254,
+					"t_dtw": -1
+				},
+				{
+					"text": "歌",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,690"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 690
+					},
+					"id": 29582,
+					"p": 0.114435,
+					"t_dtw": 24
+				},
+				{
+					"text": "は",
+					"timestamps": {
+						"from": "00:00:00,690",
+						"to": "00:00:01,380"
+					},
+					"offsets": {
+						"from": 690,
+						"to": 1380
+					},
+					"id": 3065,
+					"p": 0.965779,
+					"t_dtw": 62
+				},
+				{
+					"text": "ど",
+					"timestamps": {
+						"from": "00:00:01,380",
+						"to": "00:00:02,070"
+					},
+					"offsets": {
+						"from": 1380,
+						"to": 2070
+					},
+					"id": 7594,
+					"p": 0.884718,
+					"t_dtw": 72
+				},
+				{
+					"text": "こ",
+					"timestamps": {
+						"from": "00:00:02,070",
+						"to": "00:00:02,760"
+					},
+					"offsets": {
+						"from": 2070,
+						"to": 2760
+					},
+					"id": 3503,
+					"p": 0.998277,
+					"t_dtw": 88
+				},
+				{
+					"text": "へ",
+					"timestamps": {
+						"from": "00:00:02,760",
+						"to": "00:00:03,450"
+					},
+					"offsets": {
+						"from": 2760,
+						"to": 3450
+					},
+					"id": 29440,
+					"p": 0.994154,
+					"t_dtw": 120
+				},
+				{
+					"text": "[_TT_173]",
+					"timestamps": {
+						"from": "00:00:03,460",
+						"to": "00:00:03,460"
+					},
+					"offsets": {
+						"from": 3460,
+						"to": 3460
+					},
+					"id": 50538,
+					"p": 0.374424,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}

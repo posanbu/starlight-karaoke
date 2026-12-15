@@ -1,0 +1,8 @@
+{
+  "ordinary_fixes": 88,
+  "structural_fixes": 3,
+  "xml_replay_matches": true,
+  "native_replay_matches": true,
+  "xml_replay_idempotent": true,
+  "native_structure_idempotent": true
+}

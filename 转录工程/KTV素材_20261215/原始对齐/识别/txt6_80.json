@@ -1,0 +1,129 @@
+{
+
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "ggml-large-v3-turbo.bin",
+		"language": "ja",
+		"translate": false
+	},
+	"result": {
+		"language": "ja"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:05,580"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 5580
+			},
+			"text": "今二人と",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50365,
+					"p": 0.825676,
+					"t_dtw": -1
+				},
+				{
+					"text": "今",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:01,390"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 1390
+					},
+					"id": 6480,
+					"p": 0.311419,
+					"t_dtw": 62
+				},
+				{
+					"text": "二",
+					"timestamps": {
+						"from": "00:00:01,390",
+						"to": "00:00:02,780"
+					},
+					"offsets": {
+						"from": 1390,
+						"to": 2780
+					},
+					"id": 11217,
+					"p": 0.286766,
+					"t_dtw": 156
+				},
+				{
+					"text": "人",
+					"timestamps": {
+						"from": "00:00:02,780",
+						"to": "00:00:04,170"
+					},
+					"offsets": {
+						"from": 2780,
+						"to": 4170
+					},
+					"id": 4035,
+					"p": 0.984941,
+					"t_dtw": 256
+				},
+				{
+					"text": "と",
+					"timestamps": {
+						"from": "00:00:04,170",
+						"to": "00:00:05,570"
+					},
+					"offsets": {
+						"from": 4170,
+						"to": 5570
+					},
+					"id": 3193,
+					"p": 0.791062,
+					"t_dtw": 318
+				},
+				{
+					"text": "[_TT_279]",
+					"timestamps": {
+						"from": "00:00:05,580",
+						"to": "00:00:05,580"
+					},
+					"offsets": {
+						"from": 5580,
+						"to": 5580
+					},
+					"id": 50644,
+					"p": 0.852995,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}

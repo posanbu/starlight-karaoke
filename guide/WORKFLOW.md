@@ -1,12 +1,13 @@
 # 换机和改谱
 
-公开仓库包含六份跟唱谱、播放器源码、缩谱与校时规则，以及可直接播放的站点。只改跟唱谱、界面和动画，克隆后即可开始。修改完整配器时，另从自己的存储复制原生总谱。
+克隆 main 后即可打开全部 MSCZ 并改谱，不再需要另取换机包。[资料索引](资料说明.md)列出各阶段、截图、PDF 和未入库材料。六份原生谱保留当时的配器和手工修订，新补录单独存放。
 
 ## 首次打开
 
 ```sh
 git clone --branch main https://github.com/posanbu/starlight-karaoke.git
 cd starlight-karaoke
+python3 -B tools/check_materials.py
 python3 -B tools/build.py --check
 python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 ```
@@ -20,14 +21,14 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 
 ## 六首入口
 
-| 曲目 | 跟唱谱和器乐缩谱 | 私有原生总谱文件名 | 小节 |
+| 曲目 | 跟唱谱和器乐缩谱 | 原生谱与打印版 | 小节 |
 |---|---|---|---:|
-| wi(l)d-screen baroque | [01](../scores/01_wild-screen-baroque.json) | `01_wild-screen-baroque.mscz` | 149 |
-| わがままハイウェイ | [02](../scores/02_wagamama-highway.json) | `02_wagamama-highway.mscz` | 223 |
-| MEDAL SUZDAL PANIC ◎○● | [03](../scores/03_medal-suzdal-panic.json) | `03_medal-suzdal-panic.mscz` | 322 |
-| ペン：力：刀 | [04](../scores/04_pen-chikara-katana.json) | `04_pen-chikara-katana.mscz` | 247 |
-| 美しき人 或いは其れは | [05](../scores/05_utsukushiki-hito.json) | `05_utsukushiki-hito.mscz` | 328 |
-| スーパー スタァ スペクタクル | [06](../scores/06_super-star-spectacle.json) | `06_super-star-spectacle.mscz` | 272 |
+| wi(l)d-screen baroque | [01](../scores/01_wild-screen-baroque.json) | [MSCZ](../成品/01_wild-screen-baroque.mscz) · [PDF](../成品/01_wild-screen-baroque.pdf) | 149 |
+| わがままハイウェイ | [02](../scores/02_wagamama-highway.json) | [MSCZ](../成品/02_wagamama-highway.mscz) · [PDF](../成品/02_wagamama-highway.pdf) | 223 |
+| MEDAL SUZDAL PANIC ◎○● | [03](../scores/03_medal-suzdal-panic.json) | [MSCZ](../成品/03_medal-suzdal-panic.mscz) · [PDF](../成品/03_medal-suzdal-panic.pdf) | 322 |
+| ペン：力：刀 | [04](../scores/04_pen-chikara-katana.json) | [MSCZ](../成品/04_pen-chikara-katana.mscz) · [PDF](../成品/04_pen-chikara-katana.pdf) | 247 |
+| 美しき人 或いは其れは | [05](../scores/05_utsukushiki-hito.json) | [MSCZ](../成品/05_utsukushiki-hito.mscz) · [PDF](../成品/05_utsukushiki-hito.pdf) | 328 |
+| スーパー スタァ スペクタクル | [06](../scores/06_super-star-spectacle.json) | [MSCZ](../成品/06_super-star-spectacle.mscz) · [PDF](../成品/06_super-star-spectacle.pdf) | 272 |
 
 ## 最短修改流程
 
@@ -51,7 +52,7 @@ git diff --stat
 
 ## 从完整总谱更新跟唱谱
 
-1. 从自己的存储取回六份 MSCZ，放到仓库内 `private/scores/`。如果有工作包，解压到仓库根目录，使其直接出现 `private/scores/01_wild-screen-baroque.mscz`。首次恢复请在空的 `private/` 目录操作，避免覆盖另行编辑的总谱。
+1. 以本页表中的 MSCZ 为完整配器入口。先确认分支和本地改动。保存谱面后需要更新印刷稿时，用 MuseScore 重新导出对应 PDF。
 2. 用 MuseScore 修改原生谱并保存。保留原谱表顺序及小节编号。用 [原谱读取器](../tools/native.py) 读实音、连线、三连音、歌词和声部，用 [缩谱脚本](../tools/from_mscz.py) 对齐并选编。先在本地生成候选。
 
 ```sh
@@ -79,9 +80,29 @@ python3 -B tools/build.py --check
 
 这些配置用于从原生谱生成候选。原谱上的小节数量、拍号、谱表增删、乐器更换、调号或八度线如有变化，请复查 `config/native/NN.json` 的 `length`、`tim`、`names`、`grp`、`instrument_changes` 和 `keys`。导出沿用已校对的录音时钟和原生音符的 pitch、tpc，无法自动听出新录音的拍点或音色。音符读数和实际导唱都要用原录音复核。
 
-### 私有补录版
+### 录音补录和制作工程
 
-另有两份可选的原录音补录副本，置于 `private/variants/`。文件名在第 02、03 首的原名末尾、扩展名前加 `_据原录音补录`。运行 `python3 -B tools/from_mscz.py --variants`，然后打开 `build/variants/index.html`。这一版选择了第 02 首第 94–95 小节的钢琴和第 03 首第 239–244 小节的电钢琴、第 252–261 小节的萨克斯。萨克斯按降 E 中萨移调，录音管种待核。公开版沿用当前选编。原声分轨、扫描件、出版社谱面、音源配置和私人校对材料均无需纳入 Git。
+- 《绝交》使用[合并谱](../转录工程/校对/绝交配器_20261215/)的 20 行第 94–95 小节、30 行第 77 和 85 小节、31 行第 115 小节。其余读取成品原谱。原谱有新的实音钢琴稿时导入会要求先比对。独立分谱用作练习，补录的编辑入口是合并谱。铜管和 183 起的编配在[绝交配器](../config/绝交配器.csv)，低音选择在 [bass.py](../tools/bass.py)。
+- MEDAL 第 239–244 小节电钢琴和 252–261 小节萨克斯保存在[补录副本](../转录工程/校对/器乐补录_20261215/)。用 `python3 -B tools/from_mscz.py --variants` 生成 `build/variants/index.html`。中萨按降 E 记谱，原轨管种待核。
+- [六首低音复核](../转录工程/校对/唱段低音_20261215/)有逐曲小节清单，58 小节仍需复听。斜线伴奏不直接转实音。既有手修的 MSCZ 不能靠早期录入脚本无损重建。
+
+在仓库根目录执行所需步骤。结果默认写入被忽略的 `build/`，可重复生成。
+
+```sh
+python3 -B tools/rebuild_drafts.py
+python3 -B tools/rebuild_ktv.py --check
+python3 -B tools/recording/add.py
+python3 -B tools/recording/bass_cues.py
+python3 -B tools/recording/drum_cue.py
+python3 -B tools/recording/brass_audit.py
+```
+
+1. 录入初稿在 `build/drafts/中间产物/`，第五、第六首的完整合并稿在其下 `并行转录_20261210/最终源码快照/`。历史脚本各自有写入路径，优先用上述隔离重建入口。转录工程旧检查器按当时的文件名、分谱和音源设置工作。
+2. 制作期工程从原始对齐重建 `build/ktv/时间轴/` 和 `build/ktv/字幕/`，检查 22 份时间轴文件和 12 份 ASS。改配置后需要试算可去掉 `--check`。当前版本逐音数据使用 `tools/from_mscz.py` 的 `build/timeline/`。
+3. `tools/recording/` 保留补录脚本和音频分析。三步补录按顺序分别使用仓库内前一阶段 MSCZ，输出至 `build/recording/`。先与现存副本比较，确认后再逐份采用。重新导出分谱或重开核验时将 `MSCORE` 指向 MuseScore 4.7.8 可执行文件，或让 `mscore` 在 PATH 可用。执行 `python3 -B tools/recording/excerpts.py` 和 `python3 -B tools/recording/verify.py`。
+4. 可选音频复核使用 Python 3.12.7、NumPy 1.26.4、SciPy 1.13.1 和 FFmpeg 8.0.1。先跑 `tools/from_mscz.py`。用装有这些包的 Python 执行 `tools/recording/bass_audit.py` 重建六首低音对照，`full.py` 后运行 `anchor.py` 检查器乐频谱和入唱。录音分析使用原始对齐与六首整轨，频谱峰只供定位。
+5. 查看历史校对页时，单独在仓库根目录运行 `python3 -m http.server 8775 --bind 127.0.0.1`，打开[本机校对目录](http://127.0.0.1:8775/转录工程/校对/)。只在可信本机使用，正式站点仍只发布 docs。
+6. 更新成品、阶段谱、转录工程或中间产物后，复核文件范围再运行 `python3 -B tools/check_materials.py --update`，提交新清单。`tools/check_materials.py` 无参数只检查。自备素材路径与归档限制见[资料说明](资料说明.md)。
 
 ## 回归与进度
 
@@ -93,6 +114,8 @@ python3 -B tools/build.py --check
 ```sh
 npm install --no-save --no-package-lock playwright@1.62.1
 node tests/browser.cjs
+node tests/bass.cjs
+node tests/highway.cjs
 ```
 
 提交前检查 `git status --short`、`git diff --cached --stat`。仓库公开，Pages 的子目录设置只控制网页发布范围。请将个人素材存在已忽略的 `private/`，导出内容留在 `build/`。六首已发布的音轨随仓库提供，新增音频或替换版本先留本地。

@@ -1,0 +1,285 @@
+﻿曲序,谱面,谱表,乐器,修订前（小节+十六分音符数）,修订后（小节+十六分音符数）,说明
+01,01_wild-screen-baroque.mscx,1,Piccolo,,148+4 < 149+0,原谱第29页，恢复 sfp 后的渐强
+01,01_wild-screen-baroque.mscx,2,Flute,,148+4 < 149+0,原谱第29页，恢复 sfp 后的渐强
+01,01_wild-screen-baroque.mscx,3,"Oboe 1,2",,148+4 < 149+0,原谱第29页，恢复 sfp 后的渐强
+01,01_wild-screen-baroque.mscx,4,"Clarinet 1,2 in B♭",,148+4 < 149+0,原谱第29页，恢复 sfp 后的渐强
+01,01_wild-screen-baroque.mscx,5,"Bassoon 1,2",,148+4 < 149+0,原谱第29页，恢复 sfp 后的渐强
+01,01_wild-screen-baroque.mscx,6,"Horn 1,2 in F",,148+4 < 149+0,原谱第29页，恢复 sfp 后的渐强
+01,01_wild-screen-baroque.mscx,7,"Horn 3,4 in F",,148+4 < 149+0,原谱第29页，恢复 sfp 后的渐强
+01,01_wild-screen-baroque.mscx,8,Trumpet 1 in B♭,,148+4 < 149+0,原谱第29页，恢复 sfp 后的渐强
+01,01_wild-screen-baroque.mscx,9,"Trumpet 2,3 in B♭",,148+4 < 149+0,原谱第29页，恢复 sfp 后的渐强
+01,01_wild-screen-baroque.mscx,10,"Trombone 1,2",,148+4 < 149+0,原谱第29页，恢复 sfp 后的渐强
+01,01_wild-screen-baroque.mscx,11,Bass Trombone,,148+4 < 149+0,原谱第29页，恢复 sfp 后的渐强
+01,01_wild-screen-baroque.mscx,12,Tuba,,148+4 < 149+0,原谱第29页，恢复 sfp 后的渐强
+01,01_wild-screen-baroque.mscx,13,Timpani,,148+4 < 149+0,原谱第29页，恢复 sfp 后的渐强
+01,01_wild-screen-baroque.mscx,20,Piano,,148+4 < 149+0,原谱第29页，恢复 sfp 后的渐强
+01,01_wild-screen-baroque.mscx,24,Violin I,,141+8 < 142+0,原谱第28页，恢复连接 ff 的渐强
+01,01_wild-screen-baroque.mscx,24,Violin I,,148+4 < 149+0,原谱第29页，恢复 sfp 后的渐强
+01,01_wild-screen-baroque.mscx,25,Violin II,,141+8 < 142+0,原谱第28页，恢复连接 ff 的渐强
+01,01_wild-screen-baroque.mscx,25,Violin II,,148+4 < 149+0,原谱第29页，恢复 sfp 后的渐强
+01,01_wild-screen-baroque.mscx,26,Viola,90+4 < 93+0,90+4 > 91+0,原谱第20页，中提琴渐弱到 mf
+01,01_wild-screen-baroque.mscx,26,Viola,,92+0 < 93+0,原谱第20页，恢复到 f 的独立渐强
+01,01_wild-screen-baroque.mscx,26,Viola,,141+8 < 142+0,原谱第28页，恢复连接 ff 的渐强
+01,01_wild-screen-baroque.mscx,26,Viola,,148+4 < 149+0,原谱第29页，恢复 sfp 后的渐强
+01,01_wild-screen-baroque.mscx,27,Violoncello,,141+8 < 142+0,原谱第28页，恢复连接 ff 的渐强
+01,01_wild-screen-baroque.mscx,27,Violoncello,,148+4 < 149+0,原谱第29页，恢复 sfp 后的渐强
+01,01_wild-screen-baroque.mscx,28,Contrabass,,141+8 < 142+0,原谱第28页，恢复连接 ff 的渐强
+01,01_wild-screen-baroque.mscx,28,Contrabass,,148+4 < 149+0,原谱第29页，恢复 sfp 后的渐强
+02,02_wagamama-highway.mscx,25,Violin I,108+0 < 109+0,108+0 < 108+15,第108小节结束在 ff 的实际时点
+02,02_wagamama-highway.mscx,26,Violin II,108+0 < 109+0,108+0 < 108+15,第108小节结束在 ff 的实际时点
+02,02_wagamama-highway.mscx,27,Viola,108+0 < 109+0,108+0 < 108+15,第108小节结束在 ff 的实际时点
+02,02_wagamama-highway.mscx,28,Violoncello,108+0 < 109+0,108+0 < 108+15,第108小节结束在 ff 的实际时点
+02,02_wagamama-highway.mscx,29,Contrabass,,13+20 f,原谱第32页，低音提琴小节末 f
+02,02_wagamama-highway.mscx,29,Contrabass,13+0 < 15+0,13+0 < 14+0,第13小节 sf 到末尾 f
+02,02_wagamama-highway.mscx,29,Contrabass,,14+0 < 15+0,第14小节 sfp 重新开始
+02,02_wagamama-highway.mscx,29,Contrabass,108+0 < 109+0,108+0 < 108+15,第108小节结束在 ff 的实际时点
+03,03_medal-suzdal-panic.mscx,4,"Bassoon 1,2",40+0 f,,原谱第63页，只在长渐强末尾保留目标 f，去掉音型复制的中途重复
+03,03_medal-suzdal-panic.mscx,5,"Horn 1,2 in F",,308+4 < 310+0,原谱第80页，恢复圆号渐强
+03,03_medal-suzdal-panic.mscx,6,"Horn 3,4 in F",,308+4 < 310+0,原谱第80页，恢复圆号渐强
+03,03_medal-suzdal-panic.mscx,10,Bass Trombone,40+0 f,,原谱第63页，只在长渐强末尾保留目标 f，去掉音型复制的中途重复
+03,03_medal-suzdal-panic.mscx,24,Violin I,72+8 < 82+0,72+8 < 73+0,第72小节音阶渐强，止于下一小节
+03,03_medal-suzdal-panic.mscx,24,Violin I,,80+0 < 82+0,恢复另一次渐强，结束在 f
+03,03_medal-suzdal-panic.mscx,24,Violin I,93+0 < 93+10,92+14 < 93+10,原谱第69页，同一延音从 fp 渐强到 f
+03,03_medal-suzdal-panic.mscx,24,Violin I,,248+0 mf,原谱第76页，补回被覆盖的 mf
+03,03_medal-suzdal-panic.mscx,24,Violin I,247+0 < 251+0,247+0 < 248+0,第247小节渐强到 mf
+03,03_medal-suzdal-panic.mscx,24,Violin I,,249+0 < 251+0,第249小节起的独立渐强
+03,03_medal-suzdal-panic.mscx,24,Violin I,,253+0 mf,原谱第76页，补回 S 段起始 mf
+03,03_medal-suzdal-panic.mscx,24,Violin I,252+0 > 257+0,252+0 > 253+0,第252小节渐弱到 mf
+03,03_medal-suzdal-panic.mscx,24,Violin I,,255+0 < 257+0,原谱第76页，独立渐强
+03,03_medal-suzdal-panic.mscx,24,Violin I,,319+0 < 321+0,原谱第81页，渐强与第321小节的渐弱相接
+03,03_medal-suzdal-panic.mscx,25,Violin II,72+8 < 82+0,72+8 < 73+0,第72小节音阶渐强，止于下一小节
+03,03_medal-suzdal-panic.mscx,25,Violin II,,80+0 < 82+0,恢复另一次渐强，结束在 f
+03,03_medal-suzdal-panic.mscx,25,Violin II,93+0 < 93+10,92+14 < 93+10,原谱第69页，同一延音从 fp 渐强到 f
+03,03_medal-suzdal-panic.mscx,25,Violin II,,248+0 mf,原谱第76页，补回被覆盖的 mf
+03,03_medal-suzdal-panic.mscx,25,Violin II,247+0 < 251+0,247+0 < 248+0,第247小节渐强到 mf
+03,03_medal-suzdal-panic.mscx,25,Violin II,,249+0 < 251+0,第249小节起的独立渐强
+03,03_medal-suzdal-panic.mscx,25,Violin II,,253+0 mf,原谱第76页，补回 S 段起始 mf
+03,03_medal-suzdal-panic.mscx,25,Violin II,252+0 > 257+0,252+0 > 253+0,第252小节渐弱到 mf
+03,03_medal-suzdal-panic.mscx,25,Violin II,,255+0 < 257+0,原谱第76页，独立渐强
+03,03_medal-suzdal-panic.mscx,25,Violin II,,319+0 < 321+0,原谱第81页，渐强与第321小节的渐弱相接
+03,03_medal-suzdal-panic.mscx,26,Viola,72+8 < 82+0,72+8 < 73+0,第72小节音阶渐强，止于下一小节
+03,03_medal-suzdal-panic.mscx,26,Viola,,80+0 < 82+0,恢复另一次渐强，结束在 f
+03,03_medal-suzdal-panic.mscx,26,Viola,93+0 < 93+10,92+14 < 93+10,原谱第69页，同一延音从 fp 渐强到 f
+03,03_medal-suzdal-panic.mscx,26,Viola,,253+0 mf,原谱第76页，补回 S 段起始 mf
+03,03_medal-suzdal-panic.mscx,26,Viola,252+0 > 257+0,252+0 > 253+0,第252小节渐弱到 mf
+03,03_medal-suzdal-panic.mscx,26,Viola,,255+0 < 257+0,原谱第76页，独立渐强
+03,03_medal-suzdal-panic.mscx,26,Viola,,319+0 < 321+0,原谱第81页，渐强与第321小节的渐弱相接
+03,03_medal-suzdal-panic.mscx,27,Violoncello,40+0 f,,原谱第63页，只在长渐强末尾保留目标 f，去掉音型复制的中途重复
+03,03_medal-suzdal-panic.mscx,27,Violoncello,72+8 < 82+0,72+8 < 73+0,第72小节音阶渐强，止于下一小节
+03,03_medal-suzdal-panic.mscx,27,Violoncello,,80+0 < 82+0,恢复另一次渐强，结束在 f
+03,03_medal-suzdal-panic.mscx,27,Violoncello,93+0 < 93+10,92+14 < 93+10,原谱第69页，同一延音从 fp 渐强到 f
+03,03_medal-suzdal-panic.mscx,27,Violoncello,,253+0 mf,原谱第76页，补回 S 段起始 mf
+03,03_medal-suzdal-panic.mscx,27,Violoncello,252+0 > 257+0,252+0 > 253+0,第252小节渐弱到 mf
+03,03_medal-suzdal-panic.mscx,27,Violoncello,,255+0 < 257+0,原谱第76页，独立渐强
+03,03_medal-suzdal-panic.mscx,27,Violoncello,,319+0 < 321+0,原谱第81页，渐强与第321小节的渐弱相接
+03,03_medal-suzdal-panic.mscx,28,Contrabass,40+0 f,,原谱第63页，只在长渐强末尾保留目标 f，去掉音型复制的中途重复
+03,03_medal-suzdal-panic.mscx,28,Contrabass,172+0 < 257+0,172+0 < 176+0,低音提琴第172小节 f 到第176小节 ff
+03,03_medal-suzdal-panic.mscx,28,Contrabass,,255+0 < 257+0,原谱第76页，独立渐强
+03,03_medal-suzdal-panic.mscx,28,Contrabass,,319+0 < 321+0,原谱第81页，渐强与第321小节的渐弱相接
+04,04_pen-chikara-katana.mscx,16,Glockenspiel,,206+0 < 208+0,原谱第108页，钟琴 f 到 ff
+04,04_pen-chikara-katana.mscx,24,Violin I,152+8 < 162+0,152+8 < 153+0,原谱第98页，渐强到 f
+04,04_pen-chikara-katana.mscx,24,Violin I,,161+0 < 162+0,原谱第100页，恢复到 f 的渐强
+04,04_pen-chikara-katana.mscx,24,Violin I,213+0 > 217+0,213+0 > 216+0,第216小节到达 p，后面的延音保持 p
+04,04_pen-chikara-katana.mscx,25,Violin II,152+8 < 162+0,152+8 < 153+0,原谱第98页，渐强到 f
+04,04_pen-chikara-katana.mscx,25,Violin II,,161+0 < 162+0,原谱第100页，恢复到 f 的渐强
+04,04_pen-chikara-katana.mscx,25,Violin II,213+0 > 217+0,213+0 > 216+0,第216小节到达 p，后面的延音保持 p
+04,04_pen-chikara-katana.mscx,26,Viola,152+8 < 162+0,152+8 < 153+0,原谱第98页，渐强到 f
+04,04_pen-chikara-katana.mscx,26,Viola,,161+0 < 162+0,原谱第100页，恢复到 f 的渐强
+04,04_pen-chikara-katana.mscx,26,Viola,213+0 > 217+0,213+0 > 216+0,第216小节到达 p，后面的延音保持 p
+04,04_pen-chikara-katana.mscx,27,Violoncello,213+0 > 217+0,213+0 > 216+0,第216小节到达 p，后面的延音保持 p
+04,04_pen-chikara-katana.mscx,28,Contrabass,213+0 > 217+0,213+0 > 216+0,第216小节到达 p，后面的延音保持 p
+05,05_utsukushiki-hito.mscx,3,Oboe 1,190+1 > 190+6,190+0 > 190+6,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,3,Oboe 1,194+1 > 194+6,194+0 > 194+6,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,3,Oboe 1,263+6 < 264+0,263+5 < 264+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,4,Oboe 2,190+1 > 190+6,190+0 > 190+6,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,4,Oboe 2,194+1 > 194+6,194+0 > 194+6,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,4,Oboe 2,263+6 < 264+0,263+5 < 264+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,5,Clarinet 1 in B♭,48+4/3 < 48+2,,第48小节合并断开的两段渐强，保留长线
+05,05_utsukushiki-hito.mscx,5,Clarinet 1 in B♭,48+4 < 49+0,48+4/3 < 49+0,第48小节从 sfz 后的 mp 直接渐强到 f
+05,05_utsukushiki-hito.mscx,5,Clarinet 1 in B♭,89+2 < 91+0,89+0 < 91+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,5,Clarinet 1 in B♭,190+1 > 190+6,190+0 > 190+6,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,5,Clarinet 1 in B♭,194+1 > 194+6,194+0 > 194+6,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,6,Clarinet 2 in B♭,48+4/3 < 48+2,,第48小节合并断开的两段渐强，保留长线
+05,05_utsukushiki-hito.mscx,6,Clarinet 2 in B♭,48+4 < 49+0,48+4/3 < 49+0,第48小节从 sfz 后的 mp 直接渐强到 f
+05,05_utsukushiki-hito.mscx,6,Clarinet 2 in B♭,89+2 < 91+0,89+0 < 91+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,6,Clarinet 2 in B♭,190+1 > 190+6,190+0 > 190+6,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,6,Clarinet 2 in B♭,194+1 > 194+6,194+0 > 194+6,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,7,Bassoon 1,48+4/3 < 48+8/3,,第48小节合并断开的两段渐强，保留长线
+05,05_utsukushiki-hito.mscx,7,Bassoon 1,48+4 < 49+0,48+4/3 < 49+0,第48小节从 sfz 后的 mp 直接渐强到 f
+05,05_utsukushiki-hito.mscx,7,Bassoon 1,99+4 < 99+12,99+0 < 99+12,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,8,Bassoon 2,48+4/3 < 48+8/3,,第48小节合并断开的两段渐强，保留长线
+05,05_utsukushiki-hito.mscx,8,Bassoon 2,48+4 < 49+0,48+4/3 < 49+0,第48小节从 sfz 后的 mp 直接渐强到 f
+05,05_utsukushiki-hito.mscx,8,Bassoon 2,99+4 < 99+12,99+0 < 99+12,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,9,"Horn 1,2 in F",48+26/3 < 48+10,,第48小节合并断开的两段渐强，保留长线
+05,05_utsukushiki-hito.mscx,9,"Horn 1,2 in F",48+12 < 49+0,48+26/3 < 49+0,第48小节从 sfz 后的 mp 直接渐强到 f
+05,05_utsukushiki-hito.mscx,9,"Horn 1,2 in F",228+2 < 244+11,228+1 < 231+0,原谱第139页，圆号 mp 渐强到 f
+05,05_utsukushiki-hito.mscx,9,"Horn 1,2 in F",,244+0 < 244+11,原谱第140页，独立的 mp 渐强到 f
+05,05_utsukushiki-hito.mscx,10,"Horn 3,4 in F",228+2 < 244+11,228+1 < 231+0,原谱第139页，圆号 mp 渐强到 f
+05,05_utsukushiki-hito.mscx,10,"Horn 3,4 in F",,244+0 < 244+11,原谱第140页，独立的 mp 渐强到 f
+05,05_utsukushiki-hito.mscx,11,Trumpet 1 in B♭,,91+16 f,原谱第123页，小号渐强末端 f
+05,05_utsukushiki-hito.mscx,11,Trumpet 1 in B♭,99+4 < 99+12,99+0 < 99+12,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,11,Trumpet 1 in B♭,232+2 < 234+0,232+1 < 234+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,11,Trumpet 1 in B♭,263+6 < 264+0,263+5 < 264+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,12,Trumpet 2 in B♭,,91+16 f,原谱第123页，小号渐强末端 f
+05,05_utsukushiki-hito.mscx,12,Trumpet 2 in B♭,99+4 < 99+12,99+0 < 99+12,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,12,Trumpet 2 in B♭,232+2 < 234+0,232+1 < 234+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,12,Trumpet 2 in B♭,263+6 < 264+0,263+5 < 264+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,13,Trumpet 3 in B♭,,91+16 f,原谱第123页，小号渐强末端 f
+05,05_utsukushiki-hito.mscx,13,Trumpet 3 in B♭,99+4 < 99+12,99+0 < 99+12,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,13,Trumpet 3 in B♭,232+2 < 234+0,232+1 < 234+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,13,Trumpet 3 in B♭,263+6 < 264+0,263+5 < 264+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,14,Trombone 1,48+4/3 < 48+2,,第48小节合并断开的两段渐强，保留长线
+05,05_utsukushiki-hito.mscx,14,Trombone 1,48+4 < 49+0,48+4/3 < 49+0,第48小节从 sfz 后的 mp 直接渐强到 f
+05,05_utsukushiki-hito.mscx,15,Trombone 2,48+4 < 49+0,48+4/3 < 49+0,第48小节从 sfz 后的 mp 直接渐强到 f
+05,05_utsukushiki-hito.mscx,16,Bass Trombone,48+4 < 49+0,48+4/3 < 49+0,第48小节从 sfz 后的 mp 直接渐强到 f
+05,05_utsukushiki-hito.mscx,16,Bass Trombone,99+4 < 99+12,99+0 < 99+12,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,17,Tuba,48+4 < 49+0,48+4/3 < 49+0,第48小节从 sfz 后的 mp 直接渐强到 f
+05,05_utsukushiki-hito.mscx,17,Tuba,99+4 < 99+12,99+0 < 99+12,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,18,Timpani,48+4 < 49+0,48+4/3 < 49+0,第48小节从 sfz 后的 mp 直接渐强到 f
+05,05_utsukushiki-hito.mscx,18,Timpani,124+2 < 126+0,124+0 < 126+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,20,Tubular Bells / Snare Drum,99+4 < 99+12,99+0 < 99+12,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,20,Tubular Bells / Snare Drum,112+2 < 113+0,112+0 < 113+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,21,Suspended Cymbal / Tambourine,112+2 < 113+0,112+0 < 113+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,21,Suspended Cymbal / Tambourine,124+2 < 126+0,124+0 < 126+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,21,Suspended Cymbal / Tambourine,129+2 < 130+0,129+0 < 130+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,21,Suspended Cymbal / Tambourine,175+2 < 176+0,175+0 < 176+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,24,Harp,32+0 f,32+0 f,竖琴滑奏终点力度从上谱表移至与楔线相同的下谱表
+05,05_utsukushiki-hito.mscx,24,Harp,87+0 mf,87+0 mf,竖琴滑奏终点力度从上谱表移至与楔线相同的下谱表
+05,05_utsukushiki-hito.mscx,24,Harp,113+0 mf,113+0 mf,竖琴滑奏终点力度从上谱表移至与楔线相同的下谱表
+05,05_utsukushiki-hito.mscx,24,Harp,130+0 f,130+0 f,竖琴滑奏终点力度从上谱表移至与楔线相同的下谱表
+05,05_utsukushiki-hito.mscx,24,Harp,86+4 < 87+0,86+0 < 87+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,25,Piano,140+8 < 142+0,140+0 < 142+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,25,Piano,207+8 < 209+0,207+0 < 209+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,30,Violin I,,206+8 > 207+0,原谱第138页，补回接 fp 的短渐弱
+05,05_utsukushiki-hito.mscx,30,Violin I,19+4 > 19+8,19+0 > 19+8,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,30,Violin I,49+4 < 50+8,49+0 < 50+8,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,30,Violin I,76+4 > 77+0,76+0 > 77+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,30,Violin I,98+4 < 99+0,98+0 < 99+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,30,Violin I,99+4 < 99+12,99+0 < 99+12,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,30,Violin I,133+4 < 134+0,133+0 < 134+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,30,Violin I,154+4 < 155+0,154+0 < 155+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,30,Violin I,163+4 < 164+0,163+0 < 164+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,30,Violin I,173+4 < 174+4,173+0 < 174+4,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,31,Violin II,,206+8 > 207+0,原谱第138页，补回接 fp 的短渐弱
+05,05_utsukushiki-hito.mscx,31,Violin II,19+4 > 19+8,19+0 > 19+8,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,31,Violin II,49+4 < 50+8,49+0 < 50+8,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,31,Violin II,76+4 > 77+0,76+0 > 77+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,31,Violin II,98+4 < 99+0,98+0 < 99+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,31,Violin II,99+4 < 99+12,99+0 < 99+12,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,31,Violin II,133+4 < 134+0,133+0 < 134+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,31,Violin II,154+4 < 155+0,154+0 < 155+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,31,Violin II,163+4 < 164+0,163+0 < 164+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,31,Violin II,173+4 < 174+4,173+0 < 174+4,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,32,Viola,48+4 < 49+0,48+4/3 < 49+0,第48小节从 sfz 后的 mp 直接渐强到 f
+05,05_utsukushiki-hito.mscx,32,Viola,,206+8 > 207+0,原谱第138页，补回接 fp 的短渐弱
+05,05_utsukushiki-hito.mscx,32,Viola,19+4 > 19+8,19+0 > 19+8,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,32,Viola,98+4 < 99+0,98+0 < 99+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,32,Viola,99+4 < 99+12,99+0 < 99+12,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,32,Viola,133+4 < 134+0,133+0 < 134+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,32,Viola,163+4 < 164+0,163+0 < 164+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,32,Viola,173+4 < 174+4,173+0 < 174+4,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,33,Violoncello,3+4 < 9+0,3+4 < 5+0,原谱第113页，只在第3至4小节从 p 渐强
+05,05_utsukushiki-hito.mscx,33,Violoncello,,5+0 mp,原谱第113页，补回大提琴渐强目标 mp
+05,05_utsukushiki-hito.mscx,33,Violoncello,,12+12 > 13+0,原谱第114页，短渐弱接下一条渐强
+05,05_utsukushiki-hito.mscx,33,Violoncello,48+4 < 49+0,48+4/3 < 49+0,第48小节从 sfz 后的 mp 直接渐强到 f
+05,05_utsukushiki-hito.mscx,33,Violoncello,,206+8 > 207+0,原谱第138页，补回接 fp 的短渐弱
+05,05_utsukushiki-hito.mscx,33,Violoncello,99+4 < 99+12,99+0 < 99+12,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,33,Violoncello,133+4 < 134+0,133+0 < 134+0,从同一乐句起音的力度记号开始
+05,05_utsukushiki-hito.mscx,34,Contrabass,48+4 < 49+0,48+4/3 < 49+0,第48小节从 sfz 后的 mp 直接渐强到 f
+05,05_utsukushiki-hito.mscx,34,Contrabass,,206+8 > 207+0,原谱第138页，补回接 fp 的短渐弱
+05,05_utsukushiki-hito.mscx,34,Contrabass,99+4 < 99+12,99+0 < 99+12,从同一乐句起音的力度记号开始
+05,Excerpts/0_Piano/0_Piano.mscx,1,Piano,140+8 < 142+0,140+0 < 142+0,同步总谱与关联分谱
+05,Excerpts/0_Piano/0_Piano.mscx,1,Piano,207+8 < 209+0,207+0 < 209+0,同步总谱与关联分谱
+06,06_super-star-spectacle.mscx,1,Piccolo,193+1 < 194+15,193+0 < 194+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,2,Flute,25+1 > 26+0,25+0 > 26+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,2,Flute,81+1 < 81+15,81+0 < 81+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,2,Flute,193+1 < 194+15,193+0 < 194+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,3,"Oboe 1, 2",10+9 < 12+0,10+8 < 12+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,3,"Oboe 1, 2",25+1 > 26+0,25+0 > 26+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,3,"Oboe 1, 2",81+1 < 81+15,81+0 < 81+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,3,"Oboe 1, 2",193+1 < 194+15,193+0 < 194+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,4,"Clarinet 1, 2 in B♭",10+9 < 12+0,10+8 < 12+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,4,"Clarinet 1, 2 in B♭",81+1 < 81+15,81+0 < 81+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,4,"Clarinet 1, 2 in B♭",193+1 < 194+15,193+0 < 194+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,5,"Bassoon 1, 2",40+1 < 42+0,40+0 < 42+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,5,"Bassoon 1, 2",107+1 < 107+15,107+0 < 107+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,5,"Bassoon 1, 2",193+1 < 194+15,193+0 < 194+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,6,"Horn 1,2 in F",71+1 > 72+0,71+0 > 72+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,6,"Horn 1,2 in F",80+9 < 81+15,80+8 < 81+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,6,"Horn 1,2 in F",193+1 < 194+15,193+0 < 194+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,6,"Horn 1,2 in F",260+1 > 261+8,260+0 > 261+8,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,7,"Horn 3,4 in F",71+1 > 72+0,71+0 > 72+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,7,"Horn 3,4 in F",80+9 < 81+15,80+8 < 81+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,7,"Horn 3,4 in F",193+1 < 194+15,193+0 < 194+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,7,"Horn 3,4 in F",260+1 > 261+8,260+0 > 261+8,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,8,Trumpet 1 in B♭,40+1 < 41+7,40+0 < 41+7,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,8,Trumpet 1 in B♭,80+9 < 81+15,80+8 < 81+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,8,Trumpet 1 in B♭,96+1 > 97+0,96+0 > 97+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,8,Trumpet 1 in B♭,107+1 < 107+15,107+0 < 107+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,8,Trumpet 1 in B♭,193+1 < 194+15,193+0 < 194+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,9,"Trumpet 2,3 in B♭",40+1 < 41+7,40+0 < 41+7,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,9,"Trumpet 2,3 in B♭",80+9 < 81+15,80+8 < 81+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,9,"Trumpet 2,3 in B♭",96+1 > 97+0,96+0 > 97+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,9,"Trumpet 2,3 in B♭",107+1 < 107+15,107+0 < 107+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,9,"Trumpet 2,3 in B♭",193+1 < 194+15,193+0 < 194+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,10,"Trombone 1, 2",40+1 < 41+7,40+0 < 41+7,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,10,"Trombone 1, 2",80+9 < 81+15,80+8 < 81+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,10,"Trombone 1, 2",96+1 > 97+0,96+0 > 97+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,10,"Trombone 1, 2",107+1 < 107+15,107+0 < 107+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,10,"Trombone 1, 2",193+1 < 194+15,193+0 < 194+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,11,Bass Trombone,40+1 < 41+7,40+0 < 41+7,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,11,Bass Trombone,80+9 < 81+15,80+8 < 81+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,11,Bass Trombone,96+1 > 97+0,96+0 > 97+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,11,Bass Trombone,107+1 < 107+15,107+0 < 107+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,11,Bass Trombone,193+1 < 194+15,193+0 < 194+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,12,Tuba,40+1 < 41+7,40+0 < 41+7,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,12,Tuba,80+9 < 81+15,80+8 < 81+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,12,Tuba,96+1 > 97+0,96+0 > 97+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,12,Tuba,193+1 < 194+15,193+0 < 194+15,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,13,Timpani,29+1 < 30+0,29+0 < 30+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,13,Timpani,36+1 < 37+0,36+0 < 37+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,13,Timpani,40+1 < 42+0,40+0 < 42+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,13,Timpani,107+1 < 108+0,107+0 < 108+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,13,Timpani,132+1 < 133+0,132+0 < 133+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,13,Timpani,137+1 < 139+0,137+0 < 139+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,13,Timpani,150+1 < 151+0,150+0 < 151+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,13,Timpani,162+1 < 163+0,162+0 < 163+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,13,Timpani,186+1 < 187+0,186+0 < 187+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,13,Timpani,247+1 < 248+0,247+0 < 248+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,13,Timpani,255+1 < 256+0,255+0 < 256+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,15,Suspended Cymbal / Crash Cymbals,21+5 < 22+0,21+4 < 22+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,15,Suspended Cymbal / Crash Cymbals,29+1 < 30+0,29+0 < 30+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,15,Suspended Cymbal / Crash Cymbals,36+1 < 37+0,36+0 < 37+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,15,Suspended Cymbal / Crash Cymbals,40+9 < 42+0,40+8 < 42+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,15,Suspended Cymbal / Crash Cymbals,50+1 < 51+0,50+0 < 51+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,15,Suspended Cymbal / Crash Cymbals,62+1 < 63+0,62+0 < 63+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,15,Suspended Cymbal / Crash Cymbals,128+1 < 129+0,128+0 < 129+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,15,Suspended Cymbal / Crash Cymbals,162+1 < 163+0,162+0 < 163+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,15,Suspended Cymbal / Crash Cymbals,170+1 < 171+0,170+0 < 171+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,15,Suspended Cymbal / Crash Cymbals,186+1 < 187+0,186+0 < 187+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,15,Suspended Cymbal / Crash Cymbals,194+1 < 195+0,194+0 < 195+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,15,Suspended Cymbal / Crash Cymbals,207+1 < 208+0,207+0 < 208+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,15,Suspended Cymbal / Crash Cymbals,215+1 < 216+0,215+0 < 216+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,15,Suspended Cymbal / Crash Cymbals,223+1 < 224+0,223+0 < 224+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,15,Suspended Cymbal / Crash Cymbals,231+1 < 232+0,231+0 < 232+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,15,Suspended Cymbal / Crash Cymbals,239+1 < 240+0,239+0 < 240+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,15,Suspended Cymbal / Crash Cymbals,247+1 < 248+0,247+0 < 248+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,15,Suspended Cymbal / Crash Cymbals,255+1 < 256+0,255+0 < 256+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,15,Suspended Cymbal / Crash Cymbals,263+1 < 264+0,263+0 < 264+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,20,Piano,41+0 f,41+7 f,原谱第155页，钢琴 f 在延音末端，与铜管一致
+06,06_super-star-spectacle.mscx,20,Piano,40+1 < 42+0,40+0 < 41+7,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,25,Violin I,1+1 < 5+0,1+0 < 5+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,25,Violin I,10+9 < 13+0,10+8 < 13+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,26,Violin II,2+1 < 5+0,2+0 < 5+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,26,Violin II,9+1 < 13+0,9+0 < 13+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,27,Viola,3+1 < 5+0,3+0 < 5+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,27,Viola,10+1 < 13+0,10+0 < 13+0,消除起点晚一个十六分音符的偏移
+06,06_super-star-spectacle.mscx,28,Violoncello,4+9 < 5+0,4+8 < 5+0,消除起点晚一个十六分音符的偏移
+06,Excerpts/0_Strings/0_Strings.mscx,1,Violin I,1+1 < 5+0,1+0 < 5+0,同步总谱与关联分谱
+06,Excerpts/0_Strings/0_Strings.mscx,1,Violin I,10+9 < 13+0,10+8 < 13+0,同步总谱与关联分谱
+06,Excerpts/0_Strings/0_Strings.mscx,2,Violin II,2+1 < 5+0,2+0 < 5+0,同步总谱与关联分谱
+06,Excerpts/0_Strings/0_Strings.mscx,2,Violin II,9+1 < 13+0,9+0 < 13+0,同步总谱与关联分谱
+06,Excerpts/0_Strings/0_Strings.mscx,3,Viola,3+1 < 5+0,3+0 < 5+0,同步总谱与关联分谱
+06,Excerpts/0_Strings/0_Strings.mscx,3,Viola,10+1 < 13+0,10+0 < 13+0,同步总谱与关联分谱
+06,Excerpts/0_Strings/0_Strings.mscx,4,Violoncello,4+9 < 5+0,4+8 < 5+0,同步总谱与关联分谱
+06,Excerpts/1_Woodwinds/1_Woodwinds.mscx,1,Piccolo,193+1 < 194+15,193+0 < 194+15,同步总谱与关联分谱

@@ -1,0 +1,36 @@
+{
+  "before_sha256": {
+    "成品/05_utsukushiki-hito_管弦总谱.mscz": "bccf8dec98e2c6c9b1be9d17740682523bb4567a41a53719cc983c340b672840",
+    "中间产物/MusicXML/05_utsukushiki-hito_管弦总谱.musicxml": "f3b07bbd6d02434ffa6e88e6a166c0f7fc162c1c23d71c9b709f11ecb97b1d5d",
+    "转录工程/源码/build_utsukushiki.py": "e2fa27877b5ec01ac720225159a9c798518bb86033cd3f2714728118d8b59cad",
+    "转录工程/源码/round2_instruments.py": "ac4ee684e88acd768d789e9fc8ebd16b45e3923bebed99591839a2837d821240"
+  },
+  "after_sha256": {
+    "成品/05_utsukushiki-hito_管弦总谱.mscz": "88dbaffa3a13fd271d611211b9def097ff64f99a230ff9d7a6f238e2169284b4",
+    "中间产物/MusicXML/05_utsukushiki-hito_管弦总谱.musicxml": "6a01bd868f5c94efb9b7a6b39749536d8024747b428ef96b440f8dce88ab352c",
+    "转录工程/源码/build_utsukushiki.py": "dc93178be61781fdadd7a83d33839d89bebaa9c863ebe306b8cd910e3a155812",
+    "转录工程/源码/round2_instruments.py": "ca334e77961ff074c6cc13459261489d8001b367ded02a90fb57ef54e454727c"
+  },
+  "native_changes": [
+    {
+      "instrument": "oboe",
+      "old_measure": 166,
+      "new_measure": 163
+    },
+    {
+      "measure": 163,
+      "old_key_fields": [
+        null,
+        null
+      ],
+      "new_key_fields": [
+        "-3",
+        null
+      ],
+      "written_fifths": -3
+    }
+  ],
+  "xml_change": "Oboe 2 returns at m163: key -3 and transpose 0, instead of retaining English-horn written key -2 until m166. All notes preserved.",
+  "source_pdf_page": 133,
+  "printed_page": 132
+}

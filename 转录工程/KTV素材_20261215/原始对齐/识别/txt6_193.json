@@ -1,0 +1,129 @@
+{
+
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "ggml-large-v3-turbo.bin",
+		"language": "ja",
+		"translate": false
+	},
+	"result": {
+		"language": "ja"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,400"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4400
+			},
+			"text": "君になるの",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50365,
+					"p": 0.928806,
+					"t_dtw": -1
+				},
+				{
+					"text": "君",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,880"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 880
+					},
+					"id": 24168,
+					"p": 0.337678,
+					"t_dtw": 38
+				},
+				{
+					"text": "にな",
+					"timestamps": {
+						"from": "00:00:00,880",
+						"to": "00:00:02,640"
+					},
+					"offsets": {
+						"from": 880,
+						"to": 2640
+					},
+					"id": 22615,
+					"p": 0.821843,
+					"t_dtw": 98
+				},
+				{
+					"text": "る",
+					"timestamps": {
+						"from": "00:00:02,640",
+						"to": "00:00:03,520"
+					},
+					"offsets": {
+						"from": 2640,
+						"to": 3520
+					},
+					"id": 4895,
+					"p": 0.993614,
+					"t_dtw": 186
+				},
+				{
+					"text": "の",
+					"timestamps": {
+						"from": "00:00:03,520",
+						"to": "00:00:04,360"
+					},
+					"offsets": {
+						"from": 3520,
+						"to": 4360
+					},
+					"id": 2972,
+					"p": 0.925936,
+					"t_dtw": 270
+				},
+				{
+					"text": "[_TT_220]",
+					"timestamps": {
+						"from": "00:00:04,400",
+						"to": "00:00:04,400"
+					},
+					"offsets": {
+						"from": 4400,
+						"to": 4400
+					},
+					"id": 50585,
+					"p": 0.0305099,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}

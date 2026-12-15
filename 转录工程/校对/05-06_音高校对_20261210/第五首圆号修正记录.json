@@ -1,0 +1,84 @@
+{
+  "before_sha256": {
+    "中间产物/MusicXML/05_utsukushiki-hito_管弦总谱.musicxml": "7ab4c9d102e55d50bf18f495a72f3c714173f70b75383f68cde506d341df8601",
+    "成品/05_utsukushiki-hito_管弦总谱.mscz": "ef50763430eeb468eee2baf1c43e751f1ad48f3a5f41bfcb7e0da36e9aa5fe2a",
+    "中间产物/并行转录_20261210/最终源码快照/fifth_winds.py": "ee1e2424c4d23285bd984d1f0e35b0f6e354d214fa8e7d0b11cdae58a5091d03"
+  },
+  "changes": [
+    {
+      "part": "hn12",
+      "measure": 323,
+      "old_written": "E5",
+      "source_written": "D5",
+      "source_pdf_page": 149
+    },
+    {
+      "part": "hn12",
+      "measure": 323,
+      "old_written": "E5",
+      "source_written": "D5",
+      "source_pdf_page": 149
+    },
+    {
+      "part": "hn12",
+      "measure": 323,
+      "old_written": "E5",
+      "source_written": "D5",
+      "source_pdf_page": 149
+    },
+    {
+      "part": "hn12",
+      "measure": 324,
+      "old_written": "B4",
+      "source_written": "A4",
+      "source_pdf_page": 149
+    },
+    {
+      "part": "hn12",
+      "measure": 324,
+      "old_written": "D5",
+      "source_written": "C#5",
+      "source_pdf_page": 149
+    },
+    {
+      "part": "hn34",
+      "measure": 323,
+      "old_written": "E5",
+      "source_written": "D5",
+      "source_pdf_page": 149
+    },
+    {
+      "part": "hn34",
+      "measure": 323,
+      "old_written": "E5",
+      "source_written": "D5",
+      "source_pdf_page": 149
+    },
+    {
+      "part": "hn34",
+      "measure": 323,
+      "old_written": "E5",
+      "source_written": "D5",
+      "source_pdf_page": 149
+    },
+    {
+      "part": "hn34",
+      "measure": 324,
+      "old_written": "B4",
+      "source_written": "A4",
+      "source_pdf_page": 149
+    },
+    {
+      "part": "hn34",
+      "measure": 324,
+      "old_written": "D5",
+      "source_written": "C#5",
+      "source_pdf_page": 149
+    }
+  ],
+  "after_sha256": {
+    "中间产物/MusicXML/05_utsukushiki-hito_管弦总谱.musicxml": "f3b07bbd6d02434ffa6e88e6a166c0f7fc162c1c23d71c9b709f11ecb97b1d5d",
+    "成品/05_utsukushiki-hito_管弦总谱.mscz": "16e6f7b0f2007df5fddce8071383c74bef14a933c2389083ea80e2409fa0eb75",
+    "中间产物/并行转录_20261210/最终源码快照/fifth_winds.py": "a49f005e5d05429025b6f746501eb934f999d8cd75476a461e43b23a7268af6a"
+  }
+}

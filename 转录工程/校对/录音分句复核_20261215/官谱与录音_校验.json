@@ -1,0 +1,177 @@
+{
+  "before": {
+    "转录工程/校对/录音分句复核_20261215/分句与疑点.md": "17ca697a61a987cf2059e5bb7b237c9e7c7f4e9007daf35082e7c0c9f7ca962a",
+    "转录工程/校对/分声部复核_20261215/分声部试听.html": "39d29b96e6d2e317a2b219ccd7ad1586d07d240ca3d109120f0ff8f9c468443c",
+    "转录工程/校对/分声部复核_20261215/复核记录.md": "ad910de136d4dfa8692e4fae8b981ad3fb8e48994e29f0f156b18fe52ab8917b",
+    "README.md": "67cf82af94585d8493e256e9f80e0d1be774f4c158c4f14a6c1f24d080a21319",
+    "中间产物/MusicXML/01_wild-screen-baroque.musicxml": "9f29bb7cd030ad60fd52c7786a9512f83763ea39d78d06f514612dfd74120428",
+    "成品/01_wild-screen-baroque.mscz": "2b0d79c4225c307f74fd4c8fcf92e665f947d3eec21435fb02a79bd7e78eb9ef",
+    "成品/01_wild-screen-baroque.mxl": "b6c7e42e11499bf26470d3c978e53fac64a8e8b1931b0f91194ee9ac2f250396",
+    "成品/01_wild-screen-baroque.pdf": "122893dd185cc3080953a2bc193876b9e8fba4f09dba372a3a7f39436a1da52b",
+    "中间产物/MusicXML/02_wagamama-highway.musicxml": "1301ce78ff5f9cc060628e716c6b64db109e307c1925c428fd8d60eadfc0632d",
+    "成品/02_wagamama-highway.mscz": "cb3340b76e3c503a88506616743a0173593efd3276ea9b980456195420379ea2",
+    "成品/02_wagamama-highway.mxl": "c1fd111de26919d2fca370994d452f702237f4d2da2ccb165678a5a614973b1c",
+    "成品/02_wagamama-highway.pdf": "88dead5cdd43413cef33a041b4c6e82814f2c46431f8d70fee95ae1def715bd3",
+    "中间产物/MusicXML/04_pen-chikara-katana.musicxml": "83b985b75f2af8d0b1e9ff7f9b50252f7a2c5f28df6c0fe0c5150e2e5f95f03d",
+    "成品/04_pen-chikara-katana.mscz": "9e023624c168791410549587843c78d7373984c465ac44076237f4f013b2a602",
+    "成品/04_pen-chikara-katana.mxl": "b88c66356fb75c1f415a8b54cb042240cfa9e17607529a6872caca044a491b66",
+    "成品/04_pen-chikara-katana.pdf": "0bd3b4a68ed6fd885f2d15499fe5b00c5c322badaa77754809241a2b6d0ac601",
+    "中间产物/MusicXML/05_utsukushiki-hito_管弦总谱.musicxml": "bb70ee881c0669bd18f53fc4afe7ff2f09fefe07efd4574c94bfc0fc8bc3b91f",
+    "成品/05_utsukushiki-hito.mscz": "4d6c20424e1401a4fdac7e747674411e33446aef9b691b120ff1b5b6882cfde5",
+    "成品/05_utsukushiki-hito.mxl": "1cc4c07ab38834bad61a8561ded8f25c13b194d2752379f9212bf933ae0809c6",
+    "成品/05_utsukushiki-hito.pdf": "c9c31bf7f42122646da1f1a86061c0376a2ad33269b11f0b9478144f0ee7267c",
+    "中间产物/MusicXML/06_super-star-spectacle_双人声.musicxml": "20e3437a138efc95e1d6432ebf8389751a518ec2489ec23eb922bf646e4a710a",
+    "中间产物/MusicXML/06_super-star-spectacle_管弦总谱.musicxml": "d95019c7682f47a85795e2020756bffb87f648aa87df8e648012b7ea732d0190",
+    "成品/06_super-star-spectacle.mscz": "db7ba9971d4e18bf4198b01da6922a248c689a57e75cfefa5219cc5a592f6e10"
+  },
+  "after": {
+    "转录工程/校对/录音分句复核_20261215/分句与疑点.md": "e5ecf2982bbdb24f0ef770637230bbc4438ac1b8faa9b0263945084f6e2f980e",
+    "转录工程/校对/分声部复核_20261215/分声部试听.html": "1c7fbf860ed005c6800a027aee018720457d73725107c38df2aa6b025a6b2a20",
+    "转录工程/校对/分声部复核_20261215/复核记录.md": "c5af17f3e53c17ecb1b6095c0d9df8c36786cf8d47096e338b818ca7e19cb10f",
+    "README.md": "c4d72f74fd06a04c80d932e9e5178783ceb4c71657f566eb5823a072eeb7d0bd",
+    "中间产物/MusicXML/01_wild-screen-baroque.musicxml": "227eb10b5af8639864b00cc742d1be81c9ce45b154b35c7692e4215fb48cb2ed",
+    "成品/01_wild-screen-baroque.mscz": "4cabf9baf4a2377aefb442890cd1632faeb8e978bf4ba9b5bbd934f3e33423d1",
+    "成品/01_wild-screen-baroque.mxl": "acc84545655488fff182d92597076a461343c1702a0da8762de934bf02d44da9",
+    "成品/01_wild-screen-baroque.pdf": "8a8414f1373cfe223a2069a26b5d77398cc4f296648d93c13c7beb1f0ac2a34f",
+    "中间产物/MusicXML/02_wagamama-highway.musicxml": "1d1c681d2f8ff9f362159a5a100fbf3e8d2dd39221ce4f04883e9e7151f59a51",
+    "成品/02_wagamama-highway.mscz": "e4c2bae1d0d6e074a15af47ea3cc76ad9182baca1b0b20d2d068f6396bbffba1",
+    "成品/02_wagamama-highway.mxl": "f911098d50f43a4e4ccd6803bdd097c8067745f8beb3ae3d52fa34356344786d",
+    "成品/02_wagamama-highway.pdf": "a347a7fa273b606a317522bce8ad195d391f7e2ac5a55b01078e9415fe8c18e6",
+    "中间产物/MusicXML/04_pen-chikara-katana.musicxml": "72e308ff21c25ff752999d627faf185003081dca04b560527744cef23996fa05",
+    "成品/04_pen-chikara-katana.mscz": "441a36c0db3bbc2df2a6dc789331269c69a87594ff0455e03350d92fe4d080a9",
+    "成品/04_pen-chikara-katana.mxl": "c0e6f97e0d3d2198bb468c8c02a07ac3b152de72b56629928520c6c7ee8fa4a1",
+    "成品/04_pen-chikara-katana.pdf": "c9863699a46b69eb826148173543b99ddd90134eed0682b086b111cc55b09fed",
+    "中间产物/MusicXML/05_utsukushiki-hito_管弦总谱.musicxml": "f8529f96b3b7634f418bf659a73f8188a69f031ee91f008e34bd471c396ab465",
+    "成品/05_utsukushiki-hito.mscz": "6c87ccc6d22bb5e82aa74c27129efd38c78905ca7724191a8c31413b0b0074e8",
+    "成品/05_utsukushiki-hito.mxl": "67c0f7beaafb1bf484d9e845bf025efefd96615c62d7a63ce18afd5a7ab4bd54",
+    "成品/05_utsukushiki-hito.pdf": "ea9ec3e1c7bdddad2f1e517dfacc6d7eb5618d33575d2c815ac15ae0df8a594c",
+    "中间产物/MusicXML/06_super-star-spectacle_双人声.musicxml": "77850ffdbe976e75a51a20edaa986bed265867f5391b30c409219d6b8dfa3bd6",
+    "中间产物/MusicXML/06_super-star-spectacle_管弦总谱.musicxml": "f4a96d7e6c2f664c1c41dca18da25a110091009e7da0a0ecab7f3c8e6eba2649",
+    "成品/06_super-star-spectacle.mscz": "66e5b8c30d0f5c1916b5f75670a79ac1ff2877d2a1344beb5af8c9e7870b448e"
+  },
+  "verification": {
+    "1": {
+      "annotations": {
+        "138": "「な」官谱 D♮，录音近 D♭。随二提保留 D♮。"
+      },
+      "native_hairpins_dynamics_links": [
+        117,
+        447,
+        193
+      ],
+      "tested": [
+        "中间产物/MusicXML/01_wild-screen-baroque.musicxml",
+        "成品/01_wild-screen-baroque.mscz",
+        "成品/01_wild-screen-baroque.mxl"
+      ],
+      "pages": 80,
+      "parts": 26
+    },
+    "2": {
+      "annotations": {
+        "60": "「ね」官谱 D♭，录音疑为 D♮。依伴奏 B♭7 取 D♮。",
+        "103": "「ロ」官谱 G♭，录音近 F。保留上邻音 G♭，再回 F。",
+        "135": "官谱「の・お」同音 E♭。录音先经 F，时值取近似。",
+        "209": "官谱末拍三连音。录音接近，沿用。手稿为八分加两个十六分。"
+      },
+      "native_hairpins_dynamics_links": [
+        469,
+        640,
+        495
+      ],
+      "tested": [
+        "中间产物/MusicXML/02_wagamama-highway.musicxml",
+        "成品/02_wagamama-highway.mscz",
+        "成品/02_wagamama-highway.mxl"
+      ],
+      "pages": 94,
+      "parts": 27
+    },
+    "4": {
+      "annotations": {
+        "49": "官谱短颤音未标降号。依录音奏 A–B♭–A。",
+        "53": "官谱短颤音未标降号。依录音奏 A–B♭–A。"
+      },
+      "native_hairpins_dynamics_links": [
+        190,
+        479,
+        243
+      ],
+      "tested": [
+        "中间产物/MusicXML/04_pen-chikara-katana.musicxml",
+        "成品/04_pen-chikara-katana.mscz",
+        "成品/04_pen-chikara-katana.mxl"
+      ],
+      "pages": 93,
+      "parts": 26
+    },
+    "5": {
+      "annotations": {
+        "127": "「せ」官谱 D♮，录音有起伏。保留 D♮，与二提成八度。"
+      },
+      "native_hairpins_dynamics_links": [
+        630,
+        1306,
+        640
+      ],
+      "tested": [
+        "中间产物/MusicXML/05_utsukushiki-hito_管弦总谱.musicxml",
+        "成品/05_utsukushiki-hito.mscz",
+        "成品/05_utsukushiki-hito.mxl"
+      ],
+      "pages": 149,
+      "parts": 32
+    },
+    "6": {
+      "annotations": {
+        "29": "官谱第四拍休止。依录音将「ね」唱至小节末。",
+        "35": "官谱「わ」在第一拍末。依录音推至第二拍。",
+        "118": "官谱首个「ほし」分唱。依录音连唱，「に」跨线延长。",
+        "119": "官谱 D5 唱「お」。依录音 G4 唱「あお」，D5 唱「ら」。"
+      },
+      "native_hairpins_dynamics_links": [
+        176,
+        797,
+        233
+      ],
+      "tested": [
+        "中间产物/MusicXML/06_super-star-spectacle_双人声.musicxml",
+        "中间产物/MusicXML/06_super-star-spectacle_管弦总谱.musicxml",
+        "成品/06_super-star-spectacle.mscz"
+      ]
+    },
+    "3": {
+      "annotations": {
+        "96": "官谱作 F，录音「ん」上扬。随中提琴取 G♭。"
+      },
+      "unchanged": true
+    }
+  },
+  "player": {
+    "ids": [
+      32,
+      1,
+      33,
+      5,
+      41,
+      12,
+      39,
+      40,
+      0,
+      27,
+      29,
+      26,
+      25
+    ],
+    "mobile_overflow": 0,
+    "headless_browser_test": "pass"
+  },
+  "native_sources": {
+    "成品/01_wild-screen-baroque.mscz": "4cabf9baf4a2377aefb442890cd1632faeb8e978bf4ba9b5bbd934f3e33423d1",
+    "成品/02_wagamama-highway.mscz": "e4c2bae1d0d6e074a15af47ea3cc76ad9182baca1b0b20d2d068f6396bbffba1",
+    "成品/03_medal-suzdal-panic.mscz": "492aa5f7a09c1c322c217641e9593c99dc1eddbe92088b4ef8a6ed5f91c39a6a",
+    "成品/04_pen-chikara-katana.mscz": "441a36c0db3bbc2df2a6dc789331269c69a87594ff0455e03350d92fe4d080a9",
+    "成品/05_utsukushiki-hito.mscz": "6c87ccc6d22bb5e82aa74c27129efd38c78905ca7724191a8c31413b0b0074e8",
+    "成品/06_super-star-spectacle.mscz": "66e5b8c30d0f5c1916b5f75670a79ac1ff2877d2a1344beb5af8c9e7870b448e"
+  }
+}

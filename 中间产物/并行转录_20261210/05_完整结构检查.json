@@ -1,0 +1,16 @@
+{
+  "file": "05_full_musicxml.musicxml",
+  "parts": 32,
+  "measures": 328,
+  "all_parts_same_length": true,
+  "pitched_noteheads": 14870,
+  "playback_only_notes": 0,
+  "source_pitched_noteheads": 14870,
+  "rest_events": 8914,
+  "forward_spans": 23,
+  "structure_issues": [],
+  "tie_audit_flags": [],
+  "native_staves": 34,
+  "native_measures": 328,
+  "verification_limits": "Bar extents, voice overlap, and pitched ties are structural checks; not independent pitch-by-pitch, articulation, engraving, or audio verification."
+}

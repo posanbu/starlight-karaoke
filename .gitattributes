@@ -1,3 +1,17 @@
 * text=auto eol=lf
 *.png binary
 *.mp3 binary
+# Keep historical exports byte-identical across operating systems.
+转录工程/** -text
+阶段谱/** -text
+中间产物/** -text
+*.mscz binary
+*.pdf binary
+*.mxl binary
+*.npz binary
+*.gz binary
+*.musicxml -whitespace
+*.ass -whitespace
+*.csv -whitespace
+*.tsv -whitespace
+转录工程/KTV素材_20261215/原始对齐/识别/*.json binary

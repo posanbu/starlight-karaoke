@@ -1,0 +1,143 @@
+{
+
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "ggml-large-v3-turbo.bin",
+		"language": "ja",
+		"translate": false
+	},
+	"result": {
+		"language": "ja"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:05,020"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 5020
+			},
+			"text": "見てればいいの",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50365,
+					"p": 0.810027,
+					"t_dtw": -1
+				},
+				{
+					"text": "見て",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:01,430"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 1430
+					},
+					"id": 33363,
+					"p": 0.922529,
+					"t_dtw": 98
+				},
+				{
+					"text": "れ",
+					"timestamps": {
+						"from": "00:00:01,430",
+						"to": "00:00:02,140"
+					},
+					"offsets": {
+						"from": 1430,
+						"to": 2140
+					},
+					"id": 4132,
+					"p": 0.963207,
+					"t_dtw": 142
+				},
+				{
+					"text": "ば",
+					"timestamps": {
+						"from": "00:00:02,140",
+						"to": "00:00:02,850"
+					},
+					"offsets": {
+						"from": 2140,
+						"to": 2850
+					},
+					"id": 13349,
+					"p": 0.897321,
+					"t_dtw": 198
+				},
+				{
+					"text": "いい",
+					"timestamps": {
+						"from": "00:00:02,850",
+						"to": "00:00:04,260"
+					},
+					"offsets": {
+						"from": 2850,
+						"to": 4260
+					},
+					"id": 13806,
+					"p": 0.987054,
+					"t_dtw": 218
+				},
+				{
+					"text": "の",
+					"timestamps": {
+						"from": "00:00:04,260",
+						"to": "00:00:05,010"
+					},
+					"offsets": {
+						"from": 4260,
+						"to": 5010
+					},
+					"id": 2972,
+					"p": 0.986379,
+					"t_dtw": 250
+				},
+				{
+					"text": "[_TT_251]",
+					"timestamps": {
+						"from": "00:00:05,020",
+						"to": "00:00:05,020"
+					},
+					"offsets": {
+						"from": 5020,
+						"to": 5020
+					},
+					"id": 50616,
+					"p": 0.485941,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}

@@ -35,6 +35,12 @@
 
 [![スーパー スタァ スペクタクル 第 171 小节的合奏缩谱](guide/ensemble.png)](https://posanbu.github.io/starlight-karaoke/#sss163)
 
+## 总谱与制作资料
+
+[六首总谱与 PDF](成品/) · [器乐分谱](成品/器乐分谱/) · [资料目录与取舍](guide/资料说明.md) · [校对工程](转录工程/校对/) · [制作时间轴](转录工程/KTV素材_20261215/时间轴/) · [历史谱稿](阶段谱/)
+
+听[《わがままハイウェイ》第 183 小节](https://posanbu.github.io/starlight-karaoke/#j183)，从钢琴和小提琴开始，听竖琴、圆号、钟琴与低铜管先后进入。[逐小节对照与补录总谱](转录工程/校对/绝交配器_20261215/) · [六首唱段低音与低人声](转录工程/校对/唱段低音_20261215/)
+
 ## 换机与编辑
 
 从 `main` 克隆，打开 [docs/index.html](docs/index.html) 即可离线使用。六首音轨随站点提供。浏览器拦截自动播放时，按空格或点播放。
@@ -55,6 +61,6 @@ python3 -B tools/build.py --check
 python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 ```
 
-完整配器需自备六份 MuseScore 总谱，放入 `private/scores/` 后执行 `python3 -B tools/from_mscz.py`。先看 `build/index.html`，再择曲更新跟唱谱。两份补录副本和待核项目见[私有补录版](guide/WORKFLOW.md#私有补录版)。GitHub Pages 只发布 `main` 的 `/docs`。
+编辑完整配器请打开[原生 MSCZ](成品/)，运行 `python3 -B tools/from_mscz.py`。在 `build/index.html` 对照录音，再按曲更新 `scores/`。GitHub Pages 仅发布 `main /docs`。
 
 <sub>非官方同人练习项目。分唱与配字参考录音，器乐谱按乐句选编。原作、录音、歌词及图案归各自权利人所有。制谱使用 [VexFlow](https://www.vexflow.com/) 和 Bravura，许可随[制谱库](docs/assets/vendor/vexflow-bravura.js)保留。图案来源见[角色卡](https://revuestarlight.bushiroad.com/assets/images/common/index/img_character_aijo.png)与[皇冠](https://revuestarlight.bushimo.jp/wp-content/themes/revuestarlight/assets/images/common/footer_icn-crown.png)。</sub>

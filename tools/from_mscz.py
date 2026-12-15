@@ -1,8 +1,10 @@
-"""Reduce six local MuseScore scores to a private candidate. Never write to docs."""
+"""Reduce six local MuseScore scores to local candidates. Never write to docs."""
 
 import hashlib
 import argparse
 from native import extract
+from bass import support
+import highway
 from score import ROOT, SONGS, project, write_source, filename, compact, render, interval
 import csv, json, re
 from collections import defaultdict, Counter
@@ -13,7 +15,7 @@ if not __debug__:
     raise SystemExit("Alignment checks require Python without -O")
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument(
-    "--variants", action="store_true", help="Preview the two local transcription variants"
+    "--variants", action="store_true", help="Include the optional MEDAL transcription in the preview"
 )
 options = parser.parse_args()
 base = ROOT / "config"
@@ -61,16 +63,18 @@ def config(name):
         rows = list(csv.DictReader(f))
     if options.variants and name == "缩谱编配":
         rows.append(dict(曲号="3", 首小节="239", 末小节="244", 补充声部="-"))
-    if options.variants and name == "器乐选句":
+    if name == "器乐选句":
         # Preview the candidate piano and saxophone alongside the current reduction.
         for row in rows:
             if row["曲号"] == "2" and row["首小节"] == "94":
                 row["首小节"] = "96"
-            if row["曲号"] == "3" and row["首小节"] == "248":
+            if options.variants and row["曲号"] == "3" and row["首小节"] == "248":
                 row["末小节"] = "251"
-            if row["曲号"] == "3" and row["首小节"] == "254":
+            if options.variants and row["曲号"] == "3" and row["首小节"] == "254":
                 row["谱表顺序"] = "29,24,25"
         for i, a, b, staff in [(2, 94, 95, 20), (3, 239, 244, 19), (3, 252, 253, 29)]:
+            if i == 3 and not options.variants:
+                continue
             rows.append(dict(曲号=str(i), 首小节=str(a), 末小节=str(b), 谱表顺序=str(staff)))
         rows.sort(key=lambda row: (int(row["曲号"]), int(row["首小节"])))
     return rows
@@ -605,6 +609,11 @@ def snare_track(i, d, extra):
         name = next(
             (n for mm, tt, n in reversed(changes[s]) if (mm, tt) <= (m, t)), d.names[s].split(" / ")[0]
         )
+        if name == "Drums":
+            # A single unpitched line. Do not report the kit as a snare drum.
+            a,b = ticks(d,m,t), ticks(d,m,t+h)
+            drums.setdefault(m,dict(m=m, staff=s, name="鼓组", hits=[]))["hits"].append([t,h,a,b,0,0,0])
+            continue
         if name != "Snare Drum":
             continue
         assert p == 38 and not tie
@@ -631,7 +640,7 @@ def solo_track(i):
 
 
 def background(i, d, pages, bybar, names):
-    # 唱段保持一至两条真实的伴奏线。优先沿用邻接缩谱中的声部，旋律仍取原谱实音。
+    # 先选一至两条伴奏，低音另从完整谱表选取。优先沿用邻接缩谱中的声部，旋律仍取原谱实音。
     selected = {b["m"]: b for b in pages}
     wanted = solo_track(i)
     result = []
@@ -759,27 +768,6 @@ def reduce_bar(i, d, bar, allparts, names):
                 nm = short(rows[0][9], names)
                 if nm != part["name"] and nm not in part["doubling"]:
                     part["doubling"].append(nm)
-        st = part["staff"]
-        for t, h, spelling, midi, tie, start, stop in part["notes"]:
-            reduced.append(
-                [
-                    i,
-                    m,
-                    bar["fifths"],
-                    t,
-                    h,
-                    start,
-                    stop,
-                    st,
-                    part["voice"],
-                    part["name"],
-                    spelling,
-                    midi,
-                    tie,
-                    "主句" if part is lead else "合奏",
-                    "、".join(part["doubling"]),
-                ]
-            )
     if lower is not None:
         assert below["name"] == lead["name"] and below["doubling"] == lead["doubling"]
         bar["name"] = lead["caption"] = "＋".join([lead["name"], *lead["doubling"]])
@@ -866,7 +854,7 @@ names.update(
 )
 
 
-def orchestration(i, d):
+def orchestration(i, d, singing):
     # 复听后分乐句定谱表。遇休止只在同一句指定的应答谱表中找替代。
     bybar = defaultdict(list)
     for r in instruments:
@@ -918,30 +906,62 @@ def orchestration(i, d):
             else:
                 seg.append([a, b, name])
             pages.append(page)
+    accompaniment = background(i, d, pages, bybar, names)
+    support(pages + accompaniment, singing, bybar, read_lane, names)
+    if i == 2:
+        highway.restore(pages + accompaniment, bybar, config("绝交配器"), read_lane, names)
     mark_entrances(i, pages, bybar)
+    # Export the same parts that feed the player, including both hands and lower voices.
+    for bar in sorted(pages + accompaniment, key=lambda b: b["m"]):
+        for k, part in enumerate(bar["parts"]):
+            level = "伴奏" if bar.get("back") else "合奏" if k else "主句"
+            if part.get("bass"):
+                level = "唱段低音"
+            for line in [part, *([part["lower"]] if "lower" in part else [])]:
+                for t, h, spelling, mid, tie, start, stop in line["notes"]:
+                    reduced.append(
+                        [
+                            i,
+                            bar["m"],
+                            bar["fifths"],
+                            t,
+                            h,
+                            start,
+                            stop,
+                            line["staff"],
+                            line["voice"],
+                            line["name"],
+                            spelling,
+                            mid,
+                            tie,
+                            level if line is part else "合奏",
+                            "、".join(line["doubling"]),
+                        ]
+                    )
     cues.extend([[i, *r] for r in seg])
     return dict(
         orchestra=seg,
         staffMusic=pages,
         solos=solo_track(i),
         snare=snare_track(i, d, extra[i - 1]),
-        backing=background(i, d, pages, bybar, names),
+        backing=accompaniment,
     )
 
 
 leads = []
 for i in SONGS:
     d = Obj(**metadata[i - 1])
-    path = ROOT / "private" / "scores" / d.file
-    if options.variants and i in (2, 3):
-        path = ROOT / "private" / "variants" / (path.stem + "_据原录音补录.mscz")
-        if i == 3:
-            d.names.append("A. Sax.")
-            d.grp.append("木管")
+    path = ROOT / "成品" / d.file
+    if options.variants and i == 3:
+        path = ROOT / "转录工程/校对/器乐补录_20261215" / (path.stem + "_据原录音补录.mscz")
+        d.names.append("A. Sax.")
+        d.grp.append("木管")
     if not path.is_file():
         raise SystemExit(f"Missing {path.relative_to(ROOT)}")
     d.sha = hashlib.sha256(path.read_bytes()).hexdigest()
     d.notes = extract(path, d.length)
+    if i == 2:
+        highway.add_cues(d, ROOT)
     print(d.file, len(d.notes), "native notes")
     d.regions = regions[i]
     d.grid = d.tim
@@ -1054,7 +1074,7 @@ for i in SONGS:
     pack = dict(
         id=i,
         barLengths=d.length,
-        **orchestration(i, d),
+        **orchestration(i, d, {e.bar for e in notes.values() if e.midi is not None}),
         title=titles[i],
         keys=ks,
         signatures=d.keys,
@@ -1156,7 +1176,7 @@ for p in packs:
 for pack, meta in zip(packs, metadata):
     pack["starts"] = meta["starts"]
     write_source(out / filename(pack["id"]), project(pack))
-# Reuse this checkout's runtime and audio without copying any private files to docs.
+# Reuse this checkout's runtime and audio without copying any source files to docs.
 preview = [render(read(out / filename(i))) for i in SONGS]
 prefix = "../" * len(root.relative_to(ROOT).parts) + "docs/"
 for d in preview:

@@ -1,0 +1,38 @@
+{
+  "1": {
+    "file": "wi(l)d-screen baroque.mp3",
+    "duration": 260.813375,
+    "hash": "033fdaec98ed8eee452705b750e26a286dee867dea465e7ec7a5a48b7b756344",
+    "path": "docs/audio/01.mp3"
+  },
+  "2": {
+    "file": "わがままハイウェイ.mp3",
+    "duration": 486.2,
+    "hash": "00ac7bf19a5e6cf10735e55ae4d9137a1e0ee824a25110802977cc10ef1bd6e3",
+    "path": "docs/audio/02.mp3"
+  },
+  "3": {
+    "file": "MEDAL SUZDAL PANIC◎○●.mp3",
+    "duration": 510.2,
+    "hash": "553195cb06353e8397c6b394a56ac7178dd673e980de5ba8d140f609e2ed6c49",
+    "path": "docs/audio/03.mp3"
+  },
+  "4": {
+    "file": "ペン_力_刀.mp3",
+    "duration": 596.7466875,
+    "hash": "88351054bdafef218f72c58958d632f72f06383d1614e5f232b17d9e90b80d93",
+    "path": "docs/audio/04.mp3"
+  },
+  "5": {
+    "file": "美しき人 或いは其れは.mp3",
+    "duration": 651.773375,
+    "hash": "535cf69917d2f23a22f7addeeafc531772d967cae1d2c71a562e42cda5f2cd09",
+    "path": "docs/audio/05.mp3"
+  },
+  "6": {
+    "file": "スーパー スタァ スペクタクル.mp3",
+    "duration": 531.16,
+    "hash": "0c98232bc09c407b633774e097074075c10ad99fc6440dfedb4317be0dacd6d8",
+    "path": "docs/audio/06.mp3"
+  }
+}

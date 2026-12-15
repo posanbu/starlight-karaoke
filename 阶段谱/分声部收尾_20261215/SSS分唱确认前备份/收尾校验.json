@@ -1,0 +1,879 @@
+{
+  "before": {
+    "转录工程/校对/录音分句复核_20261215/分句与疑点.md": "e5ecf2982bbdb24f0ef770637230bbc4438ac1b8faa9b0263945084f6e2f980e",
+    "转录工程/校对/分声部复核_20261215/分声部试听.html": "1c7fbf860ed005c6800a027aee018720457d73725107c38df2aa6b025a6b2a20",
+    "转录工程/校对/分声部复核_20261215/复核记录.md": "c5af17f3e53c17ecb1b6095c0d9df8c36786cf8d47096e338b818ca7e19cb10f",
+    "README.md": "c4d72f74fd06a04c80d932e9e5178783ceb4c71657f566eb5823a072eeb7d0bd",
+    "中间产物/MusicXML/01_wild-screen-baroque.musicxml": "227eb10b5af8639864b00cc742d1be81c9ce45b154b35c7692e4215fb48cb2ed",
+    "成品/01_wild-screen-baroque.mscz": "4cabf9baf4a2377aefb442890cd1632faeb8e978bf4ba9b5bbd934f3e33423d1",
+    "成品/01_wild-screen-baroque.mxl": "acc84545655488fff182d92597076a461343c1702a0da8762de934bf02d44da9",
+    "成品/01_wild-screen-baroque.pdf": "8a8414f1373cfe223a2069a26b5d77398cc4f296648d93c13c7beb1f0ac2a34f",
+    "中间产物/MusicXML/02_wagamama-highway.musicxml": "1d1c681d2f8ff9f362159a5a100fbf3e8d2dd39221ce4f04883e9e7151f59a51",
+    "成品/02_wagamama-highway.mscz": "e4c2bae1d0d6e074a15af47ea3cc76ad9182baca1b0b20d2d068f6396bbffba1",
+    "成品/02_wagamama-highway.mxl": "f911098d50f43a4e4ccd6803bdd097c8067745f8beb3ae3d52fa34356344786d",
+    "成品/02_wagamama-highway.pdf": "a347a7fa273b606a317522bce8ad195d391f7e2ac5a55b01078e9415fe8c18e6",
+    "中间产物/MusicXML/03_medal-suzdal-panic.musicxml": "5f30869dff8636ced15bdf2ec94b53d20beb997985b5121e57d9609848ab6ee8",
+    "中间产物/MusicXML/声乐分谱/03_medal-suzdal-panic_双人声.musicxml": "a1eb7cf972b12986eb5254d10c44a5cc387e95b170aa10729aad9f6e261b3616",
+    "成品/03_medal-suzdal-panic.mscz": "492aa5f7a09c1c322c217641e9593c99dc1eddbe92088b4ef8a6ed5f91c39a6a",
+    "成品/03_medal-suzdal-panic.mxl": "bbc879094b5413689b455feebff93ad991e351ddd4b86f5b250207642b64d0c1",
+    "成品/声乐分谱/03_medal-suzdal-panic_双人声.mscz": "ca088b55059ef1907bb38ec75e41919de4fadadbb7ecf956336a6604406ef8d1",
+    "成品/03_medal-suzdal-panic.pdf": "935e2ed1874d796c50dd670ecaf024a15d03e1fd89653228cf0ac3ea84c4a16a",
+    "中间产物/MusicXML/04_pen-chikara-katana.musicxml": "72e308ff21c25ff752999d627faf185003081dca04b560527744cef23996fa05",
+    "成品/04_pen-chikara-katana.mscz": "441a36c0db3bbc2df2a6dc789331269c69a87594ff0455e03350d92fe4d080a9",
+    "成品/04_pen-chikara-katana.mxl": "c0e6f97e0d3d2198bb468c8c02a07ac3b152de72b56629928520c6c7ee8fa4a1",
+    "成品/04_pen-chikara-katana.pdf": "c9863699a46b69eb826148173543b99ddd90134eed0682b086b111cc55b09fed",
+    "中间产物/MusicXML/05_utsukushiki-hito_管弦总谱.musicxml": "f8529f96b3b7634f418bf659a73f8188a69f031ee91f008e34bd471c396ab465",
+    "成品/05_utsukushiki-hito.mscz": "6c87ccc6d22bb5e82aa74c27129efd38c78905ca7724191a8c31413b0b0074e8",
+    "成品/05_utsukushiki-hito.mxl": "67c0f7beaafb1bf484d9e845bf025efefd96615c62d7a63ce18afd5a7ab4bd54",
+    "成品/05_utsukushiki-hito.pdf": "ea9ec3e1c7bdddad2f1e517dfacc6d7eb5618d33575d2c815ac15ae0df8a594c",
+    "中间产物/MusicXML/06_super-star-spectacle_双人声.musicxml": "77850ffdbe976e75a51a20edaa986bed265867f5391b30c409219d6b8dfa3bd6",
+    "中间产物/MusicXML/06_super-star-spectacle_管弦总谱.musicxml": "f4a96d7e6c2f664c1c41dca18da25a110091009e7da0a0ecab7f3c8e6eba2649",
+    "成品/06_super-star-spectacle.mscz": "66e5b8c30d0f5c1916b5f75670a79ac1ff2877d2a1344beb5af8c9e7870b448e"
+  },
+  "after": {
+    "转录工程/校对/录音分句复核_20261215/分句与疑点.md": "ce53d379db3e10cfd274a8867c8cab4417c1ebea0c6085bce71de033a56e595d",
+    "转录工程/校对/分声部复核_20261215/分声部试听.html": "f043870e16d7b0f6a0c7014d7b7572ab346c1631793599801053833531af0e1d",
+    "转录工程/校对/分声部复核_20261215/复核记录.md": "09c304bcc27def172c3a1192ed0d6a26122feb5f6928d5e85ce196c2792d44ef",
+    "README.md": "047ae0e9d743a985968fde231e1c49d48099c832c3734a59b0a5f07e1197d35e",
+    "中间产物/MusicXML/01_wild-screen-baroque.musicxml": "31fd8b3350734b1c5ff34b064bdbccf261cb43191369bb2bf2860acbbe3cafd8",
+    "成品/01_wild-screen-baroque.mscz": "e6167d85542cab9422688e2f89d92cce6be886aaa86df8c60b0b2f8c076aa4fe",
+    "成品/01_wild-screen-baroque.mxl": "90965aca11da09d57eb2eda9670947012794fc337aaf86cfafff2a7fbc5b5eca",
+    "成品/01_wild-screen-baroque.pdf": "254599d6c99c5c5c6435f8104a4d6484a50bc3c06eccba3d3408d14130bd47b8",
+    "中间产物/MusicXML/02_wagamama-highway.musicxml": "4eff303d0dde2de9c120e08857031f29107f297d9872f768f018f5938d13613c",
+    "成品/02_wagamama-highway.mscz": "35cfa33b1292d2c94611210f22e1b58396d4d59d848073b66374bb29c542dbb1",
+    "成品/02_wagamama-highway.mxl": "99507174f5b6b3b195e0e28b9fa89d9dd7d11880e1c0df01114858eb998f0d02",
+    "成品/02_wagamama-highway.pdf": "0aece252b85a19a1bbcd6880a939d0b1e1060a8888774177b80d3bae9ecb87e5",
+    "中间产物/MusicXML/03_medal-suzdal-panic.musicxml": "89390de49fef5f1636655364d46006580ed1dedae3a444fa1383e710727bcef5",
+    "中间产物/MusicXML/声乐分谱/03_medal-suzdal-panic_双人声.musicxml": "4057e671b2c5ea25f7d7d4b6287aaf044366d2420a9ade4c1f7ae7c8c304ab26",
+    "成品/03_medal-suzdal-panic.mscz": "606aaa3fbc2236123b95d12f47b3a59d7fb6c51812dcc8479a1279557dc25647",
+    "成品/03_medal-suzdal-panic.mxl": "5f161bcce8e159718557af0af456c7cc704307013c49442f86c7b65d6280f3ad",
+    "成品/声乐分谱/03_medal-suzdal-panic_双人声.mscz": "a61fc8d8cc71063fd8db9a752209f989cc0f073183f1a7d5e57fd3d561936908",
+    "成品/03_medal-suzdal-panic.pdf": "bc78065405133981bfe6cd0b8ba50c609c6ca8e887aba7741aa1e3d3ff8127cd",
+    "中间产物/MusicXML/04_pen-chikara-katana.musicxml": "5f8db66636b8b586e55836a874f1b1a18f7ce368c9def1084e9082ef909ac5f7",
+    "成品/04_pen-chikara-katana.mscz": "85c5dec7bc19f71fd1f0db4b0e27acb77f17da3f43535fec9ef1364108578e6d",
+    "成品/04_pen-chikara-katana.mxl": "b8807d0ba98ba9a7e806d4bffce6fff6ebe6f510de34cc0a1350c97a5cf6469d",
+    "成品/04_pen-chikara-katana.pdf": "bfcbb2b99e492e75de1714f765640e55c023b47d9fdb99c9b2cba360bbcfbb1c",
+    "中间产物/MusicXML/05_utsukushiki-hito_管弦总谱.musicxml": "981ea245df4ea113e7220c982bbf4eda2e8cde48bf2d8b7b575b8dee8843ee03",
+    "成品/05_utsukushiki-hito.mscz": "5e303decfd51bd0b7eab2bb97d4b0c4340e76d43444b9762e773d3ed6acf2805",
+    "成品/05_utsukushiki-hito.mxl": "3fbb78760028c9f1d0570c0b3eb211c3019ea549667f97fd82bb9fca776d8bc4",
+    "成品/05_utsukushiki-hito.pdf": "dc1a5c92ef044eddb43eaf6abab14a675ccf9eff4c6fc5ad27afc741cdc9c1e4",
+    "中间产物/MusicXML/06_super-star-spectacle_双人声.musicxml": "da35950eeaa70bca209b4b490a411dbbecf1dad714fc29f141eb15d5795fdab3",
+    "中间产物/MusicXML/06_super-star-spectacle_管弦总谱.musicxml": "c98a094e639969a50bccaf89ddf3362f9f5c4fad11d9896ad1e527a067c22216",
+    "成品/06_super-star-spectacle.mscz": "18a8e711ae5d9eac0980cf2cd8c690e99d087646d79506931bea72655ef8d902",
+    "转录工程/校对/分声部收尾_20261215/SSS逐音分唱.csv": "d068512197f94f3a18121cf7c8c7de5fedc967dc17329e6e1ba097a9e555cb6e",
+    "转录工程/校对/分声部收尾_20261215/SSS_223_原声_高声部_低声部.wav": "019d6051e0b169d88fe3095ed21b1dffee23de430f15ff5713c7988c060a29c1",
+    "转录工程/校对/分声部收尾_20261215/人声定位.csv": "7966fda28cf7d42ffd0d32a1da20c5892d87012f0cd92cd92e27001818b6c7f0",
+    "转录工程/校对/分声部收尾_20261215/分唱与收尾.md": "b69531b9c76c3946735b4f32b8e8a86ca6e8ecb2bf35eb3a630d6b3f635ab102",
+    "转录工程/校对/分声部收尾_20261215/分声部覆盖.csv": "2dbfd4df471df87521b980e225ec0ecf882c0ad399c1120607ac77f11cb68731",
+    "转录工程/校对/分声部收尾_20261215/SSS双人声试听.html": "82c1ac5560a313221972adf02c223a18efbe38925403c0ef022942b4d97e9419",
+    "转录工程/校对/分声部收尾_20261215/SSS_51_原声_高声部_低声部.wav": "eba9671a0599bc54435a48fa702e40452d65572f1f6515048b58929b8cdb128d",
+    "转录工程/校对/分声部收尾_20261215/SSS_121_原声_高声部_低声部.wav": "1e860fd74c87d796552261a7eac9bf5113e04dd12ddb620a232e4cf3f0e23122",
+    "转录工程/校对/分声部收尾_20261215/器乐订正存档.csv": "7fc780f010b1fff45e8262ba33f98d0e7a0800bb13c825b69381854c83616c71"
+  },
+  "annotations": {
+    "1": {
+      "4.61": "官谱前两拍双簧管 E♮，单簧管实音 E♭。录音难辨，暂照谱。",
+      "23.59": "官谱「か」G 至「ら」F。录音连滑，经升 F，不拆音。",
+      "23.131": "官谱「はあ」同在 C。录音由 B 滑入，保留一音。",
+      "23.138": "「な」官谱 D♮，录音近 D♭。随二提保留 D♮。"
+    },
+    "2": {
+      "23.103": "「ロ」官谱 G♭，录音近 F。保留上邻音 G♭，再回 F。",
+      "23.145": "官谱「は」在第二拍末。录音「り」稍长，两声部仍照谱对齐。",
+      "23.209": "官谱末拍三连音。录音接近，沿用。手稿为八分加两个十六分。",
+      "24.60": "「ね」官谱 D♭，录音疑为 D♮。依伴奏 B♭7 取 D♮。",
+      "24.135": "官谱「の・お」同音 E♭。录音先经 F，时值取近似。",
+      "24.149": "官谱「ご」D♮。录音从 D♭ 滑到 D♮，取与铜管相合的落音。"
+    },
+    "3": {
+      "22.96": "官谱作 F，录音「ん」上扬。随中提琴取 G♭。",
+      "22.207": "官谱「ない」均为 E♭。录音先低后高，取 D 至 E♭。",
+      "22.214": "官谱「つ」A♭，录音近 G。保留 E7 三音，按下滑唱。",
+      "23.86": "官谱「たか」均为 G♭。录音后字才升，取 F 至 G♭。"
+    },
+    "4": {
+      "1.49": "官谱短颤音未标降号。依录音奏 A–B♭–A。",
+      "1.53": "官谱短颤音未标降号。依录音奏 A–B♭–A。"
+    },
+    "5": {
+      "28.127": "「せ」官谱 D♮，录音有起伏。保留 D♮，与二提成八度。"
+    },
+    "6": {
+      "23.118": "官谱首个「ほし」分唱。依录音连唱，「に」跨线延长。",
+      "23.121": "官谱只印一行词。录音中光唱主句，华恋以「つながれ」接低声部。",
+      "23.139": "官谱双音未分人。录音重叠，暂分华恋低、光高。",
+      "23.223": "官谱双音，录音叠有合唱。暂分华恋低、光高，尾段同。",
+      "24.29": "官谱第四拍休止。依录音将「ね」唱至小节末。",
+      "24.35": "官谱「わ」在第一拍末。依录音推至第二拍。",
+      "24.51": "官谱双音，录音有叠唱。分词标华恋，低声部暂作和声。",
+      "24.86": "官谱双音，录音有叠唱。同第 51 小节，低声部待辨。",
+      "24.119": "官谱 D5 唱「お」。依录音 G4 唱「あお」，D5 唱「ら」。"
+    }
+  },
+  "check": {
+    "中间产物/MusicXML/01_wild-screen-baroque.musicxml (MuseScore)": {
+      "bars": [],
+      "hairpins_dynamics_links": [
+        117,
+        447,
+        193
+      ],
+      "staff_count": 28
+    },
+    "成品/01_wild-screen-baroque.mscz": {
+      "bars": [],
+      "hairpins_dynamics_links": [
+        117,
+        447,
+        193
+      ],
+      "staff_count": 28
+    },
+    "成品/01_wild-screen-baroque.mscz (MuseScore)": {
+      "bars": [],
+      "hairpins_dynamics_links": [
+        117,
+        447,
+        193
+      ],
+      "staff_count": 28
+    },
+    "成品/01_wild-screen-baroque.mxl (MuseScore)": {
+      "bars": [],
+      "hairpins_dynamics_links": [
+        117,
+        447,
+        193
+      ],
+      "staff_count": 28
+    },
+    "中间产物/MusicXML/02_wagamama-highway.musicxml (MuseScore)": {
+      "bars": [
+        [
+          5,
+          216
+        ],
+        [
+          6,
+          193
+        ]
+      ],
+      "hairpins_dynamics_links": [
+        469,
+        640,
+        495
+      ],
+      "staff_count": 29
+    },
+    "成品/02_wagamama-highway.mscz": {
+      "bars": [
+        [
+          5,
+          216
+        ],
+        [
+          6,
+          193
+        ]
+      ],
+      "hairpins_dynamics_links": [
+        469,
+        640,
+        495
+      ],
+      "staff_count": 29
+    },
+    "成品/02_wagamama-highway.mscz (MuseScore)": {
+      "bars": [
+        [
+          5,
+          216
+        ],
+        [
+          6,
+          193
+        ]
+      ],
+      "hairpins_dynamics_links": [
+        469,
+        640,
+        495
+      ],
+      "staff_count": 29
+    },
+    "成品/02_wagamama-highway.mxl (MuseScore)": {
+      "bars": [
+        [
+          5,
+          216
+        ],
+        [
+          6,
+          193
+        ]
+      ],
+      "hairpins_dynamics_links": [
+        469,
+        640,
+        495
+      ],
+      "staff_count": 29
+    },
+    "中间产物/MusicXML/03_medal-suzdal-panic.musicxml (MuseScore)": {
+      "bars": [
+        [
+          8,
+          71
+        ],
+        [
+          22,
+          207
+        ],
+        [
+          23,
+          86
+        ],
+        [
+          24,
+          95
+        ],
+        [
+          25,
+          95
+        ],
+        [
+          26,
+          95
+        ]
+      ],
+      "hairpins_dynamics_links": [
+        158,
+        353,
+        131
+      ],
+      "staff_count": 28
+    },
+    "中间产物/MusicXML/声乐分谱/03_medal-suzdal-panic_双人声.musicxml (MuseScore)": {
+      "bars": [
+        [
+          1,
+          207
+        ],
+        [
+          2,
+          86
+        ]
+      ],
+      "hairpins_dynamics_links": [
+        0,
+        0,
+        0
+      ],
+      "staff_count": 2
+    },
+    "成品/03_medal-suzdal-panic.mscz": {
+      "bars": [
+        [
+          8,
+          71
+        ],
+        [
+          22,
+          207
+        ],
+        [
+          23,
+          86
+        ],
+        [
+          24,
+          95
+        ],
+        [
+          25,
+          95
+        ],
+        [
+          26,
+          95
+        ]
+      ],
+      "hairpins_dynamics_links": [
+        158,
+        353,
+        131
+      ],
+      "staff_count": 28
+    },
+    "成品/03_medal-suzdal-panic.mscz (MuseScore)": {
+      "bars": [
+        [
+          8,
+          71
+        ],
+        [
+          22,
+          207
+        ],
+        [
+          23,
+          86
+        ],
+        [
+          24,
+          95
+        ],
+        [
+          25,
+          95
+        ],
+        [
+          26,
+          95
+        ]
+      ],
+      "hairpins_dynamics_links": [
+        158,
+        353,
+        131
+      ],
+      "staff_count": 28
+    },
+    "成品/03_medal-suzdal-panic.mxl (MuseScore)": {
+      "bars": [
+        [
+          8,
+          71
+        ],
+        [
+          22,
+          207
+        ],
+        [
+          23,
+          86
+        ],
+        [
+          24,
+          95
+        ],
+        [
+          25,
+          95
+        ],
+        [
+          26,
+          95
+        ]
+      ],
+      "hairpins_dynamics_links": [
+        158,
+        353,
+        131
+      ],
+      "staff_count": 28
+    },
+    "成品/声乐分谱/03_medal-suzdal-panic_双人声.mscz": {
+      "bars": [
+        [
+          1,
+          207
+        ],
+        [
+          2,
+          86
+        ]
+      ],
+      "hairpins_dynamics_links": [
+        0,
+        0,
+        0
+      ],
+      "staff_count": 2
+    },
+    "成品/声乐分谱/03_medal-suzdal-panic_双人声.mscz (MuseScore)": {
+      "bars": [
+        [
+          1,
+          207
+        ],
+        [
+          2,
+          86
+        ]
+      ],
+      "hairpins_dynamics_links": [
+        0,
+        0,
+        0
+      ],
+      "staff_count": 2
+    },
+    "中间产物/MusicXML/04_pen-chikara-katana.musicxml (MuseScore)": {
+      "bars": [
+        [
+          27,
+          177
+        ],
+        [
+          27,
+          178
+        ]
+      ],
+      "hairpins_dynamics_links": [
+        190,
+        479,
+        243
+      ],
+      "staff_count": 28
+    },
+    "成品/04_pen-chikara-katana.mscz": {
+      "bars": [
+        [
+          27,
+          177
+        ],
+        [
+          27,
+          178
+        ]
+      ],
+      "hairpins_dynamics_links": [
+        190,
+        479,
+        243
+      ],
+      "staff_count": 28
+    },
+    "成品/04_pen-chikara-katana.mscz (MuseScore)": {
+      "bars": [
+        [
+          27,
+          177
+        ],
+        [
+          27,
+          178
+        ]
+      ],
+      "hairpins_dynamics_links": [
+        190,
+        479,
+        243
+      ],
+      "staff_count": 28
+    },
+    "成品/04_pen-chikara-katana.mxl (MuseScore)": {
+      "bars": [
+        [
+          27,
+          177
+        ],
+        [
+          27,
+          178
+        ]
+      ],
+      "hairpins_dynamics_links": [
+        190,
+        479,
+        243
+      ],
+      "staff_count": 28
+    },
+    "中间产物/MusicXML/05_utsukushiki-hito_管弦总谱.musicxml (MuseScore)": {
+      "bars": [
+        [
+          4,
+          57
+        ],
+        [
+          33,
+          136
+        ],
+        [
+          33,
+          137
+        ],
+        [
+          34,
+          136
+        ]
+      ],
+      "hairpins_dynamics_links": [
+        630,
+        1306,
+        640
+      ],
+      "staff_count": 34
+    },
+    "成品/05_utsukushiki-hito.mscz": {
+      "bars": [
+        [
+          4,
+          57
+        ],
+        [
+          33,
+          136
+        ],
+        [
+          33,
+          137
+        ],
+        [
+          34,
+          136
+        ]
+      ],
+      "hairpins_dynamics_links": [
+        630,
+        1306,
+        640
+      ],
+      "staff_count": 34
+    },
+    "成品/05_utsukushiki-hito.mscz (MuseScore)": {
+      "bars": [
+        [
+          4,
+          57
+        ],
+        [
+          33,
+          136
+        ],
+        [
+          33,
+          137
+        ],
+        [
+          34,
+          136
+        ]
+      ],
+      "hairpins_dynamics_links": [
+        630,
+        1306,
+        640
+      ],
+      "staff_count": 34
+    },
+    "成品/05_utsukushiki-hito.mxl (MuseScore)": {
+      "bars": [
+        [
+          4,
+          57
+        ],
+        [
+          33,
+          136
+        ],
+        [
+          33,
+          137
+        ],
+        [
+          34,
+          136
+        ]
+      ],
+      "hairpins_dynamics_links": [
+        630,
+        1306,
+        640
+      ],
+      "staff_count": 34
+    },
+    "中间产物/MusicXML/06_super-star-spectacle_双人声.musicxml (MuseScore)": {
+      "bars": [
+        [
+          1,
+          121
+        ],
+        [
+          1,
+          122
+        ]
+      ],
+      "hairpins_dynamics_links": [
+        0,
+        0,
+        0
+      ],
+      "staff_count": 2
+    },
+    "中间产物/MusicXML/06_super-star-spectacle_管弦总谱.musicxml (MuseScore)": {
+      "bars": [
+        [
+          24,
+          121
+        ],
+        [
+          24,
+          122
+        ]
+      ],
+      "hairpins_dynamics_links": [
+        176,
+        797,
+        233
+      ],
+      "staff_count": 30
+    },
+    "成品/06_super-star-spectacle.mscz": {
+      "bars": [
+        [
+          23,
+          121
+        ],
+        [
+          23,
+          122
+        ]
+      ],
+      "hairpins_dynamics_links": [
+        176,
+        797,
+        233
+      ],
+      "staff_count": 29
+    },
+    "成品/06_super-star-spectacle.mscz (MuseScore)": {
+      "bars": [
+        [
+          23,
+          121
+        ],
+        [
+          23,
+          122
+        ]
+      ],
+      "hairpins_dynamics_links": [
+        176,
+        797,
+        233
+      ],
+      "staff_count": 29
+    }
+  },
+  "pdf": {
+    "成品/01_wild-screen-baroque.pdf": {
+      "pages": 80,
+      "before": 80,
+      "score_pages": 17,
+      "parts": {
+        "Piccolo": 2,
+        "Flute": 3,
+        "Oboe 1,2": 3,
+        "Clarinet 1,2 in B♭": 3,
+        "Bassoon 1,2": 2,
+        "Horn 1,2 in F": 2,
+        "Horn 3,4 in F": 2,
+        "Trumpet 1 in B♭": 2,
+        "Trumpet 2,3 in B♭": 2,
+        "Trombone 1,2": 2,
+        "Bass Trombone": 2,
+        "Tuba": 2,
+        "Timpani": 2,
+        "Bass Drum": 1,
+        "Crash Cymbals / Suspended Cymbal / Tam-tam": 1,
+        "Tam-tam / Snare Drum / Congas": 2,
+        "Tubular Bells / Xylophone": 2,
+        "Harp": 1,
+        "Piano": 3,
+        "Electric Guitar": 3,
+        "Vocal（大場 なな）": 2,
+        "Violin I": 4,
+        "Violin II": 4,
+        "Viola": 4,
+        "Violoncello": 4,
+        "Contrabass": 3
+      },
+      "checked_annotated_pages": [
+        6,
+        7,
+        14,
+        15,
+        27,
+        60,
+        61
+      ]
+    },
+    "成品/02_wagamama-highway.pdf": {
+      "pages": 94,
+      "before": 94,
+      "score_pages": 19,
+      "parts": {
+        "Piccolo": 2,
+        "Flute": 3,
+        "Oboe 1,2": 2,
+        "Clarinet 1,2 in B♭": 2,
+        "Bassoon 1,2": 2,
+        "Horn 1,2 in F": 2,
+        "Horn 3,4 in F": 2,
+        "Trumpet 1 / Flugelhorn in B♭": 3,
+        "Trumpet 2,3 in B♭": 2,
+        "Trombone 1,2": 3,
+        "Bass Trombone": 3,
+        "Tuba": 2,
+        "Timpani": 2,
+        "Bass Drum": 1,
+        "Crash Cymbals / Suspended Cymbal": 1,
+        "Vibraslap": 1,
+        "Glockenspiel / Vibraphone": 2,
+        "Harp": 2,
+        "Piano": 8,
+        "Electric Guitar": 5,
+        "Vocal 1（花柳 香子）": 3,
+        "Vocal 2（石動 双葉）": 3,
+        "Violin I": 4,
+        "Violin II": 4,
+        "Viola": 4,
+        "Violoncello": 4,
+        "Contrabass": 3
+      },
+      "checked_annotated_pages": [
+        7,
+        8,
+        11,
+        12,
+        13,
+        18,
+        71,
+        72,
+        73,
+        74
+      ]
+    },
+    "成品/03_medal-suzdal-panic.pdf": {
+      "pages": 91,
+      "before": 90,
+      "score_pages": 26,
+      "parts": {
+        "Flute 1,2": 2,
+        "Oboe 1,2": 2,
+        "Clarinet 1,2 in B♭": 2,
+        "Bassoon 1,2": 2,
+        "Horn 1,2 in F": 2,
+        "Horn 3,4 in F": 2,
+        "Trumpet 1 / Piccolo Trumpet in B♭": 2,
+        "Trumpet 2,3 in B♭": 2,
+        "Trombone 1,2": 3,
+        "Bass Trombone": 2,
+        "Tuba": 2,
+        "Timpani": 2,
+        "Bass Drum": 1,
+        "Crash Cymbals / Suspended Cymbal": 1,
+        "Snare Drum / Wind Chimes": 2,
+        "Glockenspiel / Tubular Bells": 1,
+        "Harp": 1,
+        "Piano": 6,
+        "Electric Guitar": 4,
+        "露崎まひる": 3,
+        "神楽ひかり": 2,
+        "Violin I": 4,
+        "Violin II": 4,
+        "Viola": 4,
+        "Violoncello": 4,
+        "Contrabass": 3
+      },
+      "checked_annotated_pages": [
+        13,
+        14,
+        19,
+        20,
+        68,
+        70,
+        71
+      ]
+    },
+    "成品/04_pen-chikara-katana.pdf": {
+      "pages": 93,
+      "before": 93,
+      "score_pages": 20,
+      "parts": {
+        "Flute 1,2": 3,
+        "Oboe 1,2": 3,
+        "Clarinet 1,2 in B♭": 3,
+        "Bassoon 1,2": 2,
+        "Horn 1,2 in F": 2,
+        "Horn 3,4 in F": 2,
+        "Trumpet 1 in B♭": 2,
+        "Trumpet 2,3 in B♭": 2,
+        "Trombone 1,2": 2,
+        "Bass Trombone": 2,
+        "Tuba": 2,
+        "Timpani": 2,
+        "Bass Drum": 2,
+        "Crash Cymbals": 1,
+        "Tubular Bells": 2,
+        "Glockenspiel": 2,
+        "Harp": 3,
+        "Piano": 7,
+        "Electric Guitar": 1,
+        "Vocal 1（星見純那）": 2,
+        "Vocal 2（大場なな）": 2,
+        "Violin I": 5,
+        "Violin II": 5,
+        "Viola": 5,
+        "Violoncello": 5,
+        "Contrabass": 4
+      },
+      "checked_annotated_pages": [
+        4,
+        21
+      ]
+    },
+    "成品/05_utsukushiki-hito.pdf": {
+      "pages": 149,
+      "before": 149,
+      "score_pages": 37,
+      "parts": {
+        "Flute 1": 4,
+        "Flute 2": 4,
+        "Oboe 1": 3,
+        "Oboe 2": 3,
+        "Clarinet 1 in B♭": 3,
+        "Clarinet 2 in B♭": 4,
+        "Bassoon 1": 3,
+        "Bassoon 2": 3,
+        "Horn 1,2 in F": 4,
+        "Horn 3,4 in F": 4,
+        "Trumpet 1 in B♭": 3,
+        "Trumpet 2 in B♭": 3,
+        "Trumpet 3 in B♭": 3,
+        "Trombone 1": 3,
+        "Trombone 2": 3,
+        "Bass Trombone": 3,
+        "Tuba": 3,
+        "Timpani": 3,
+        "Bass Drum / Crash Cymbals": 2,
+        "Tubular Bells / Snare Drum": 2,
+        "Suspended Cymbal / Tambourine": 2,
+        "Glockenspiel / Xylophone / Tam-tam": 2,
+        "Harp": 5,
+        "Piano": 7,
+        "Electric Guitar": 3,
+        "Vocal 1（天堂真矢）": 3,
+        "Vocal 2（西條クロディーヌ）": 3,
+        "Violin I": 5,
+        "Violin II": 5,
+        "Viola": 5,
+        "Violoncello": 5,
+        "Contrabass": 4
+      },
+      "checked_annotated_pages": [
+        16,
+        121
+      ]
+    }
+  },
+  "player": {
+    "score_review_cues": 26,
+    "SSS_audio_ranges": 17,
+    "checked": "原声、分轨切换、交换、变速与窄屏显示"
+  },
+  "backup_sha256": "05f8c6788fa3ae4328abb50ded8395ff91d14666bed209c8697269cf7e1db59e"
+}

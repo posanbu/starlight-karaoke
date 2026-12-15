@@ -1,0 +1,181 @@
+{
+  "before_sha256": "60c767cc988acf9fa34ae8dc42ab213e461278b4fcd3f036ce8919b0406e1caa",
+  "after_sha256": "ef50763430eeb468eee2baf1c43e751f1ad48f3a5f41bfcb7e0da36e9aa5fe2a",
+  "changes": [
+    {
+      "measure": 79,
+      "staff": "piano upper",
+      "before_midi": 60,
+      "after_midi": 72
+    },
+    {
+      "measure": 79,
+      "staff": "piano upper",
+      "before_midi": 72,
+      "after_midi": 84
+    },
+    {
+      "measure": 79,
+      "staff": "piano upper",
+      "before_midi": 52,
+      "after_midi": 64
+    },
+    {
+      "measure": 79,
+      "staff": "piano upper",
+      "before_midi": 64,
+      "after_midi": 76
+    },
+    {
+      "measure": 79,
+      "staff": "piano upper",
+      "before_midi": 72,
+      "after_midi": 84
+    },
+    {
+      "measure": 79,
+      "staff": "piano upper",
+      "before_midi": 84,
+      "after_midi": 96
+    },
+    {
+      "measure": 79,
+      "staff": "piano upper",
+      "before_midi": 71,
+      "after_midi": 83
+    },
+    {
+      "measure": 79,
+      "staff": "piano upper",
+      "before_midi": 83,
+      "after_midi": 95
+    },
+    {
+      "measure": 79,
+      "staff": "piano upper",
+      "before_midi": 69,
+      "after_midi": 81
+    },
+    {
+      "measure": 79,
+      "staff": "piano upper",
+      "before_midi": 81,
+      "after_midi": 93
+    },
+    {
+      "measure": 79,
+      "staff": "piano upper",
+      "before_midi": 71,
+      "after_midi": 83
+    },
+    {
+      "measure": 79,
+      "staff": "piano upper",
+      "before_midi": 83,
+      "after_midi": 95
+    },
+    {
+      "measure": 79,
+      "staff": "piano upper",
+      "before_midi": 72,
+      "after_midi": 84
+    },
+    {
+      "measure": 79,
+      "staff": "piano upper",
+      "before_midi": 84,
+      "after_midi": 96
+    },
+    {
+      "measure": 79,
+      "staff": "piano upper",
+      "before_midi": 69,
+      "after_midi": 81
+    },
+    {
+      "measure": 79,
+      "staff": "piano upper",
+      "before_midi": 81,
+      "after_midi": 93
+    },
+    {
+      "measure": 307,
+      "staff": "piano upper",
+      "before_midi": 60,
+      "after_midi": 72
+    },
+    {
+      "measure": 307,
+      "staff": "piano upper",
+      "before_midi": 65,
+      "after_midi": 77
+    },
+    {
+      "measure": 307,
+      "staff": "piano upper",
+      "before_midi": 69,
+      "after_midi": 81
+    },
+    {
+      "measure": 307,
+      "staff": "piano upper",
+      "before_midi": 72,
+      "after_midi": 84
+    },
+    {
+      "measure": 307,
+      "staff": "piano upper",
+      "before_midi": 53,
+      "after_midi": 65
+    },
+    {
+      "measure": 307,
+      "staff": "piano upper",
+      "before_midi": 57,
+      "after_midi": 69
+    },
+    {
+      "measure": 307,
+      "staff": "piano upper",
+      "before_midi": 60,
+      "after_midi": 72
+    },
+    {
+      "measure": 307,
+      "staff": "piano upper",
+      "before_midi": 65,
+      "after_midi": 77
+    },
+    {
+      "measure": 307,
+      "staff": "piano upper",
+      "before_midi": 69,
+      "after_midi": 81
+    },
+    {
+      "measure": 307,
+      "staff": "piano upper",
+      "before_midi": 72,
+      "after_midi": 84
+    },
+    {
+      "measure": 307,
+      "staff": "piano upper",
+      "before_midi": 77,
+      "after_midi": 89
+    },
+    {
+      "measure": 307,
+      "staff": "piano upper",
+      "before_midi": 81,
+      "after_midi": 93
+    }
+  ],
+  "source_checked": true,
+  "render_after_fix": "not yet; MuseScore CLI cannot access the current graphical session",
+  "superseded_by": [
+    "第五首八度线语义修正记录.json",
+    "第五首80伴奏跨谱表修正记录.json"
+  ],
+  "warning": "Historical intermediate patch. Raw native pitch excludes ottava playback shift; do not reuse whole-bar +12 repair."
+}

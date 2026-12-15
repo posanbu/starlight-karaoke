@@ -1,0 +1,10 @@
+{
+  "from_original_snapshot": true,
+  "native_key_timeline_identical": true,
+  "both_piano_staves_identical": true,
+  "tested_scripts": [
+    "patch_fifth_native_keys.py",
+    "patch_fifth_ottavas.py"
+  ],
+  "note": "Runs in memory; canonical score was not rewritten."
+}

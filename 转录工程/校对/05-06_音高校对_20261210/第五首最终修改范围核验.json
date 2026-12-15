@@ -1,0 +1,3544 @@
+{
+  "native_pitch_storage_fields_changed": 123,
+  "native_pitch_storage_changes": [
+    {
+      "eid": "+ui2wt12SRD_hsfmSE2eJEF",
+      "before": [
+        25,
+        80,
+        96,
+        96
+      ],
+      "after": [
+        25,
+        80,
+        84,
+        96
+      ]
+    },
+    {
+      "eid": "/+JsTErlKDN_WPGNzQrBUbO",
+      "before": [
+        32,
+        57,
+        67,
+        67
+      ],
+      "after": [
+        32,
+        57,
+        65,
+        65
+      ]
+    },
+    {
+      "eid": "/aVYzt27MHN_ozswH46pJ8L",
+      "before": [
+        33,
+        297,
+        62,
+        62
+      ],
+      "after": [
+        33,
+        297,
+        60,
+        60
+      ]
+    },
+    {
+      "eid": "0Vtj991RAI_co9eQ6agE+B",
+      "before": [
+        15,
+        160,
+        57,
+        57
+      ],
+      "after": [
+        15,
+        160,
+        56,
+        56
+      ]
+    },
+    {
+      "eid": "0ms+b7OqBQO_r8E6HJG4ngJ",
+      "before": [
+        25,
+        307,
+        53,
+        53
+      ],
+      "after": [
+        25,
+        307,
+        65,
+        65
+      ]
+    },
+    {
+      "eid": "1HVcEi6XnaL_QUmSpx/8CKF",
+      "before": [
+        25,
+        80,
+        86,
+        86
+      ],
+      "after": [
+        25,
+        80,
+        74,
+        86
+      ]
+    },
+    {
+      "eid": "2COv+pP5isN_9TIKGhq4c6L",
+      "before": [
+        25,
+        307,
+        65,
+        65
+      ],
+      "after": [
+        25,
+        307,
+        77,
+        77
+      ]
+    },
+    {
+      "eid": "2HFEs9EqBoB_2nBKwbqtgxO",
+      "before": [
+        32,
+        45,
+        60,
+        60
+      ],
+      "after": [
+        32,
+        45,
+        59,
+        59
+      ]
+    },
+    {
+      "eid": "2Psn5Fx3nF_VXeJ5h+Ir0M",
+      "before": [
+        30,
+        57,
+        87,
+        87
+      ],
+      "after": [
+        30,
+        57,
+        86,
+        86
+      ]
+    },
+    {
+      "eid": "2h/2ThEyw5N_YuiPgruAxUI",
+      "before": [
+        27,
+        293,
+        64,
+        64
+      ],
+      "after": [
+        27,
+        293,
+        63,
+        63
+      ]
+    },
+    {
+      "eid": "2jImbeYmEYF_dPWaLXno0zK",
+      "before": [
+        16,
+        137,
+        57,
+        57
+      ],
+      "after": [
+        16,
+        137,
+        55,
+        55
+      ]
+    },
+    {
+      "eid": "3DZvbbEBDKF_F2eoOmiwdhI",
+      "before": [
+        3,
+        159,
+        69,
+        69
+      ],
+      "after": [
+        3,
+        159,
+        68,
+        68
+      ]
+    },
+    {
+      "eid": "3XqhNLTlx+M_XZcdKWr8iFM",
+      "before": [
+        32,
+        57,
+        67,
+        67
+      ],
+      "after": [
+        32,
+        57,
+        65,
+        65
+      ]
+    },
+    {
+      "eid": "3mr9UpXcsyO_GQRnensNMfP",
+      "before": [
+        25,
+        307,
+        72,
+        72
+      ],
+      "after": [
+        25,
+        307,
+        84,
+        84
+      ]
+    },
+    {
+      "eid": "4CUTVaf3P6I_7pB5A3uCtXM",
+      "before": [
+        10,
+        89,
+        71,
+        71
+      ],
+      "after": [
+        10,
+        89,
+        70,
+        70
+      ]
+    },
+    {
+      "eid": "4O5mr+ifa4B_SZc6z7lphSO",
+      "before": [
+        10,
+        323,
+        69,
+        69
+      ],
+      "after": [
+        10,
+        323,
+        67,
+        67
+      ]
+    },
+    {
+      "eid": "5nMJkVCxWz_o4msepbkP3E",
+      "before": [
+        9,
+        300,
+        65,
+        65
+      ],
+      "after": [
+        9,
+        300,
+        66,
+        66
+      ]
+    },
+    {
+      "eid": "7HpCVB8n3bP_fvMvX2BHuhN",
+      "before": [
+        25,
+        80,
+        86,
+        86
+      ],
+      "after": [
+        25,
+        80,
+        74,
+        86
+      ]
+    },
+    {
+      "eid": "8+8U4e2f1tL_eCDgROpsv7K",
+      "before": [
+        16,
+        137,
+        45,
+        45
+      ],
+      "after": [
+        16,
+        137,
+        43,
+        43
+      ]
+    },
+    {
+      "eid": "8N925CKbRsE_JgSAVskEmaD",
+      "before": [
+        6,
+        130,
+        70,
+        70
+      ],
+      "after": [
+        6,
+        130,
+        71,
+        71
+      ]
+    },
+    {
+      "eid": "92Hs80G4UoJ_RUgpka+raHP",
+      "before": [
+        30,
+        301,
+        88,
+        88
+      ],
+      "after": [
+        30,
+        301,
+        87,
+        87
+      ]
+    },
+    {
+      "eid": "A4HWDVZNWTE_Fd4eLL30+KF",
+      "before": [
+        30,
+        18,
+        70,
+        70
+      ],
+      "after": [
+        30,
+        18,
+        69,
+        69
+      ]
+    },
+    {
+      "eid": "AMXuToKWLKM_qC5+lzPUgVG",
+      "before": [
+        11,
+        200,
+        77,
+        77
+      ],
+      "after": [
+        11,
+        200,
+        78,
+        78
+      ]
+    },
+    {
+      "eid": "AYhThQkM+nG_mHt7rQGf/cN",
+      "before": [
+        3,
+        92,
+        79,
+        79
+      ],
+      "after": [
+        3,
+        92,
+        80,
+        80
+      ]
+    },
+    {
+      "eid": "AiOI+Zo+OzF_Jt1RGAe/MEC",
+      "before": [
+        14,
+        159,
+        57,
+        57
+      ],
+      "after": [
+        14,
+        159,
+        56,
+        56
+      ]
+    },
+    {
+      "eid": "C0QEZ64FBMD_LP+qfP3YzFL",
+      "before": [
+        32,
+        45,
+        63,
+        63
+      ],
+      "after": [
+        32,
+        45,
+        62,
+        62
+      ]
+    },
+    {
+      "eid": "COZUIknFyND_Jn+egeJ9k1D",
+      "before": [
+        10,
+        323,
+        69,
+        69
+      ],
+      "after": [
+        10,
+        323,
+        67,
+        67
+      ]
+    },
+    {
+      "eid": "CX2DVIM3RbB_sg0epOjyYhP",
+      "before": [
+        31,
+        118,
+        64,
+        64
+      ],
+      "after": [
+        31,
+        118,
+        63,
+        63
+      ]
+    },
+    {
+      "eid": "CgOylbGdAKB_J8MDhdcyOcE",
+      "before": [
+        25,
+        270,
+        74,
+        74
+      ],
+      "after": [
+        25,
+        270,
+        75,
+        75
+      ]
+    },
+    {
+      "eid": "Cw2DjN/lkAI_QWFoZqpr9dL",
+      "before": [
+        10,
+        324,
+        64,
+        64
+      ],
+      "after": [
+        10,
+        324,
+        62,
+        62
+      ]
+    },
+    {
+      "eid": "DL2piaAM+fL_zFCS9izQq/J",
+      "before": [
+        25,
+        307,
+        60,
+        60
+      ],
+      "after": [
+        25,
+        307,
+        72,
+        72
+      ]
+    },
+    {
+      "eid": "Djag0kNudJE_JrhEk6BI6NF",
+      "before": [
+        14,
+        160,
+        57,
+        57
+      ],
+      "after": [
+        14,
+        160,
+        56,
+        56
+      ]
+    },
+    {
+      "eid": "DkSuN1mLeXB_Xx2HN4NPIvK",
+      "before": [
+        25,
+        307,
+        60,
+        60
+      ],
+      "after": [
+        25,
+        307,
+        72,
+        72
+      ]
+    },
+    {
+      "eid": "EHgYm12OxiE_9VGjMsbQr4M",
+      "before": [
+        25,
+        80,
+        88,
+        88
+      ],
+      "after": [
+        25,
+        80,
+        76,
+        88
+      ]
+    },
+    {
+      "eid": "ERMnlcQmrbC_YYFRcIiNmcE",
+      "before": [
+        25,
+        79,
+        72,
+        72
+      ],
+      "after": [
+        25,
+        79,
+        84,
+        84
+      ]
+    },
+    {
+      "eid": "FZ1oxFz/loN_nrtBCmx6FED",
+      "before": [
+        10,
+        59,
+        64,
+        64
+      ],
+      "after": [
+        10,
+        59,
+        63,
+        63
+      ]
+    },
+    {
+      "eid": "FgbvDlmge6N_8PfccnTX+xM",
+      "before": [
+        5,
+        128,
+        70,
+        70
+      ],
+      "after": [
+        5,
+        128,
+        71,
+        71
+      ]
+    },
+    {
+      "eid": "GrhgOnPIO5E_X/RxE3Rs+VD",
+      "before": [
+        33,
+        289,
+        52,
+        52
+      ],
+      "after": [
+        33,
+        289,
+        51,
+        51
+      ]
+    },
+    {
+      "eid": "I4JXoBx769P_3NKAt6EbD1E",
+      "before": [
+        25,
+        79,
+        60,
+        60
+      ],
+      "after": [
+        25,
+        79,
+        72,
+        72
+      ]
+    },
+    {
+      "eid": "IFyG0bn7vzI_bC+ofOszRxP",
+      "before": [
+        9,
+        324,
+        67,
+        67
+      ],
+      "after": [
+        9,
+        324,
+        66,
+        66
+      ]
+    },
+    {
+      "eid": "JAhKy2UU99N_Ta48HdlGSEE",
+      "before": [
+        3,
+        160,
+        76,
+        76
+      ],
+      "after": [
+        3,
+        160,
+        75,
+        75
+      ]
+    },
+    {
+      "eid": "JReP5UjmT0_dkAAepkoSE",
+      "before": [
+        30,
+        57,
+        83,
+        83
+      ],
+      "after": [
+        30,
+        57,
+        81,
+        81
+      ]
+    },
+    {
+      "eid": "JVkQgs+hHGC_Ssa+18Ea/6J",
+      "before": [
+        30,
+        17,
+        70,
+        70
+      ],
+      "after": [
+        30,
+        17,
+        69,
+        69
+      ]
+    },
+    {
+      "eid": "Jyq8KVBCDvD_/C9n+ivBzwB",
+      "before": [
+        30,
+        57,
+        81,
+        81
+      ],
+      "after": [
+        30,
+        57,
+        79,
+        79
+      ]
+    },
+    {
+      "eid": "JzAbY2qWiPO_honWQl6d7bB",
+      "before": [
+        25,
+        307,
+        69,
+        69
+      ],
+      "after": [
+        25,
+        307,
+        81,
+        81
+      ]
+    },
+    {
+      "eid": "L9PiRthZPuD_SLHK2i23wFC",
+      "before": [
+        33,
+        282,
+        64,
+        64
+      ],
+      "after": [
+        33,
+        282,
+        62,
+        62
+      ]
+    },
+    {
+      "eid": "LCZ6BV69VeF_7e/jD0buWBE",
+      "before": [
+        32,
+        57,
+        67,
+        67
+      ],
+      "after": [
+        32,
+        57,
+        65,
+        65
+      ]
+    },
+    {
+      "eid": "M7RKbnqt00I_qeevFlj0u0C",
+      "before": [
+        6,
+        128,
+        70,
+        70
+      ],
+      "after": [
+        6,
+        128,
+        71,
+        71
+      ]
+    },
+    {
+      "eid": "MGiD9LUlhtO_A9eDUJRfn0G",
+      "before": [
+        25,
+        80,
+        84,
+        84
+      ],
+      "after": [
+        25,
+        80,
+        72,
+        84
+      ]
+    },
+    {
+      "eid": "MJBgD0MfbdM_gxA+yoB9XeC",
+      "before": [
+        27,
+        312,
+        59,
+        59
+      ],
+      "after": [
+        27,
+        312,
+        61,
+        61
+      ]
+    },
+    {
+      "eid": "MlARTLZYd7_h44UzIYjtYJ",
+      "before": [
+        9,
+        59,
+        64,
+        64
+      ],
+      "after": [
+        9,
+        59,
+        63,
+        63
+      ]
+    },
+    {
+      "eid": "NFvvvIG+MIC_ZO6XRwgymsO",
+      "before": [
+        15,
+        169,
+        55,
+        55
+      ],
+      "after": [
+        15,
+        169,
+        51,
+        51
+      ]
+    },
+    {
+      "eid": "NNbE85y16cC_d+GzArAa5sE",
+      "before": [
+        33,
+        282,
+        69,
+        69
+      ],
+      "after": [
+        33,
+        282,
+        67,
+        67
+      ]
+    },
+    {
+      "eid": "O4Z16OtI/IF_CXLo26sZDPD",
+      "before": [
+        10,
+        59,
+        64,
+        64
+      ],
+      "after": [
+        10,
+        59,
+        63,
+        63
+      ]
+    },
+    {
+      "eid": "OQasPdnDzIC_EM33+ug9vNJ",
+      "before": [
+        14,
+        100,
+        55,
+        55
+      ],
+      "after": [
+        14,
+        100,
+        56,
+        56
+      ]
+    },
+    {
+      "eid": "OTKGN0UImZO_+yYNwzpRdBD",
+      "before": [
+        12,
+        77,
+        72,
+        72
+      ],
+      "after": [
+        12,
+        77,
+        71,
+        71
+      ]
+    },
+    {
+      "eid": "Ow2u8DY/QkC_/cspS7+lq2E",
+      "before": [
+        25,
+        80,
+        98,
+        98
+      ],
+      "after": [
+        25,
+        80,
+        86,
+        98
+      ]
+    },
+    {
+      "eid": "Pfkw9yLLIxH_yMI5gZj4jPF",
+      "before": [
+        10,
+        323,
+        69,
+        69
+      ],
+      "after": [
+        10,
+        323,
+        67,
+        67
+      ]
+    },
+    {
+      "eid": "QdJNlW2zoiG_mu7gZTorErM",
+      "before": [
+        32,
+        57,
+        67,
+        67
+      ],
+      "after": [
+        32,
+        57,
+        65,
+        65
+      ]
+    },
+    {
+      "eid": "RC7EhtOdRwN_keiMJS6BtpD",
+      "before": [
+        9,
+        323,
+        69,
+        69
+      ],
+      "after": [
+        9,
+        323,
+        67,
+        67
+      ]
+    },
+    {
+      "eid": "TqAqWlQLOMM_cihOYFJKAYL",
+      "before": [
+        14,
+        159,
+        57,
+        57
+      ],
+      "after": [
+        14,
+        159,
+        56,
+        56
+      ]
+    },
+    {
+      "eid": "UGwwPK+CZj_UXMkuECGdFC",
+      "before": [
+        32,
+        45,
+        57,
+        57
+      ],
+      "after": [
+        32,
+        45,
+        55,
+        55
+      ]
+    },
+    {
+      "eid": "UHAiW1Q0OvB_HzFmXoIRCrB",
+      "before": [
+        9,
+        324,
+        64,
+        64
+      ],
+      "after": [
+        9,
+        324,
+        62,
+        62
+      ]
+    },
+    {
+      "eid": "UYyIN+YBAGG_DwcgsRX4aVI",
+      "before": [
+        31,
+        301,
+        76,
+        76
+      ],
+      "after": [
+        31,
+        301,
+        75,
+        75
+      ]
+    },
+    {
+      "eid": "UdY3tNmjVGD_fKs+hwvpZ5B",
+      "before": [
+        10,
+        59,
+        65,
+        65
+      ],
+      "after": [
+        10,
+        59,
+        66,
+        66
+      ]
+    },
+    {
+      "eid": "UfJ9mZ/tHNB_DPTi0Qu3zMH",
+      "before": [
+        16,
+        200,
+        41,
+        41
+      ],
+      "after": [
+        16,
+        200,
+        42,
+        42
+      ]
+    },
+    {
+      "eid": "V+jhpw09whH_YIC2bl0EoqN",
+      "before": [
+        14,
+        159,
+        57,
+        57
+      ],
+      "after": [
+        14,
+        159,
+        56,
+        56
+      ]
+    },
+    {
+      "eid": "Vz8+QzN5iTH_mHh7vii0htP",
+      "before": [
+        31,
+        299,
+        70,
+        70
+      ],
+      "after": [
+        31,
+        299,
+        71,
+        71
+      ]
+    },
+    {
+      "eid": "WcTF569PqbH_P+hcGDtz3a",
+      "before": [
+        30,
+        57,
+        87,
+        87
+      ],
+      "after": [
+        30,
+        57,
+        86,
+        86
+      ]
+    },
+    {
+      "eid": "XatfxaX5v7E_UjbI47WhvRJ",
+      "before": [
+        31,
+        118,
+        64,
+        64
+      ],
+      "after": [
+        31,
+        118,
+        63,
+        63
+      ]
+    },
+    {
+      "eid": "XmeHZ4d/uRO_WJWt0tGpAsH",
+      "before": [
+        25,
+        80,
+        100,
+        100
+      ],
+      "after": [
+        25,
+        80,
+        88,
+        100
+      ]
+    },
+    {
+      "eid": "XpnA73wnsHM_iRimXsPd06J",
+      "before": [
+        3,
+        159,
+        76,
+        76
+      ],
+      "after": [
+        3,
+        159,
+        75,
+        75
+      ]
+    },
+    {
+      "eid": "XuSaHMWBFND_VgE512fZKaB",
+      "before": [
+        31,
+        198,
+        72,
+        72
+      ],
+      "after": [
+        31,
+        198,
+        73,
+        73
+      ]
+    },
+    {
+      "eid": "YdmC5lJterF_52g7cFDBS9H",
+      "before": [
+        9,
+        323,
+        69,
+        69
+      ],
+      "after": [
+        9,
+        323,
+        67,
+        67
+      ]
+    },
+    {
+      "eid": "ZLHGvnSRuWK_GbzE9f+zZzM",
+      "before": [
+        10,
+        300,
+        65,
+        65
+      ],
+      "after": [
+        10,
+        300,
+        66,
+        66
+      ]
+    },
+    {
+      "eid": "ZhvE3+ARbcL_csaArgZNqjO",
+      "before": [
+        9,
+        90,
+        71,
+        71
+      ],
+      "after": [
+        9,
+        90,
+        70,
+        70
+      ]
+    },
+    {
+      "eid": "a/8Hu0bnF+H_KfBu7QwjqZ",
+      "before": [
+        4,
+        167,
+        72,
+        72
+      ],
+      "after": [
+        4,
+        167,
+        75,
+        75
+      ]
+    },
+    {
+      "eid": "a6jU5Jrd90J_lyS3YuNe/DL",
+      "before": [
+        31,
+        117,
+        64,
+        64
+      ],
+      "after": [
+        31,
+        117,
+        63,
+        63
+      ]
+    },
+    {
+      "eid": "aCLfAXQ8fBI_8mfDVqVP0UD",
+      "before": [
+        25,
+        80,
+        98,
+        98
+      ],
+      "after": [
+        25,
+        80,
+        86,
+        98
+      ]
+    },
+    {
+      "eid": "bkbXUqdQ7mN_DpWTnP5kYJO",
+      "before": [
+        10,
+        324,
+        67,
+        67
+      ],
+      "after": [
+        10,
+        324,
+        66,
+        66
+      ]
+    },
+    {
+      "eid": "bqdKKEmRQmL_J8sl8Y56M4O",
+      "before": [
+        9,
+        59,
+        64,
+        64
+      ],
+      "after": [
+        9,
+        59,
+        63,
+        63
+      ]
+    },
+    {
+      "eid": "byUKew4kE8O_SVko638warM",
+      "before": [
+        14,
+        159,
+        57,
+        57
+      ],
+      "after": [
+        14,
+        159,
+        56,
+        56
+      ]
+    },
+    {
+      "eid": "c/khBn8yM5C_fkAhNxWNxaH",
+      "before": [
+        25,
+        307,
+        57,
+        57
+      ],
+      "after": [
+        25,
+        307,
+        69,
+        69
+      ]
+    },
+    {
+      "eid": "cEinlEuqgUG_Ko0VF7OyLJO",
+      "before": [
+        32,
+        57,
+        67,
+        67
+      ],
+      "after": [
+        32,
+        57,
+        65,
+        65
+      ]
+    },
+    {
+      "eid": "cdun/nc1w9F_h8Llr/5mM1F",
+      "before": [
+        3,
+        159,
+        76,
+        76
+      ],
+      "after": [
+        3,
+        159,
+        75,
+        75
+      ]
+    },
+    {
+      "eid": "cqRsSkZK6xM_gUqIkr7+y9H",
+      "before": [
+        33,
+        297,
+        62,
+        62
+      ],
+      "after": [
+        33,
+        297,
+        60,
+        60
+      ]
+    },
+    {
+      "eid": "dwLSMnmya1P_j+e77fbyJHI",
+      "before": [
+        25,
+        79,
+        64,
+        64
+      ],
+      "after": [
+        25,
+        79,
+        76,
+        76
+      ]
+    },
+    {
+      "eid": "e8j/nw6XBeJ_PW/JsYjrKbE",
+      "before": [
+        30,
+        57,
+        86,
+        86
+      ],
+      "after": [
+        30,
+        57,
+        84,
+        84
+      ]
+    },
+    {
+      "eid": "gFo9oaDQE5P_uqcZXswHpXG",
+      "before": [
+        32,
+        57,
+        67,
+        67
+      ],
+      "after": [
+        32,
+        57,
+        65,
+        65
+      ]
+    },
+    {
+      "eid": "gZLdKUcRYjH_ulczg7LIRbF",
+      "before": [
+        5,
+        129,
+        70,
+        70
+      ],
+      "after": [
+        5,
+        129,
+        71,
+        71
+      ]
+    },
+    {
+      "eid": "hCd2BlBNRkL_G7XG/csby3J",
+      "before": [
+        5,
+        130,
+        70,
+        70
+      ],
+      "after": [
+        5,
+        130,
+        71,
+        71
+      ]
+    },
+    {
+      "eid": "iAapt14AYRC_VJ1KEBnZwB",
+      "before": [
+        25,
+        308,
+        96,
+        96
+      ],
+      "after": [
+        25,
+        308,
+        84,
+        96
+      ]
+    },
+    {
+      "eid": "jDoRAG+xeNO_40jYzCw4xeH",
+      "before": [
+        27,
+        263,
+        57,
+        57
+      ],
+      "after": [
+        27,
+        263,
+        56,
+        56
+      ]
+    },
+    {
+      "eid": "jRUNzjUeIvD_U+9zlOwnoWB",
+      "before": [
+        9,
+        59,
+        65,
+        65
+      ],
+      "after": [
+        9,
+        59,
+        66,
+        66
+      ]
+    },
+    {
+      "eid": "jUNdAySW+WB_kIFDAS46AGP",
+      "before": [
+        31,
+        117,
+        64,
+        64
+      ],
+      "after": [
+        31,
+        117,
+        63,
+        63
+      ]
+    },
+    {
+      "eid": "juMvN5ZvsXI_cUmTVz0ZxvJ",
+      "before": [
+        27,
+        312,
+        59,
+        59
+      ],
+      "after": [
+        27,
+        312,
+        61,
+        61
+      ]
+    },
+    {
+      "eid": "mg0gvR3/S7C_YQFB5BdZqCE",
+      "before": [
+        6,
+        129,
+        70,
+        70
+      ],
+      "after": [
+        6,
+        129,
+        71,
+        71
+      ]
+    },
+    {
+      "eid": "mjeghDmrTGM_k+oqAQrEQYJ",
+      "before": [
+        25,
+        80,
+        86,
+        86
+      ],
+      "after": [
+        25,
+        80,
+        74,
+        86
+      ]
+    },
+    {
+      "eid": "mxc7b8Q2NKD_IXiLgU2syeF",
+      "before": [
+        25,
+        82,
+        95,
+        95
+      ],
+      "after": [
+        25,
+        82,
+        83,
+        95
+      ]
+    },
+    {
+      "eid": "nS6tlUgY8GP_qt+I/ZMtUFK",
+      "before": [
+        32,
+        57,
+        67,
+        67
+      ],
+      "after": [
+        32,
+        57,
+        65,
+        65
+      ]
+    },
+    {
+      "eid": "oGzvZCF3edF_WO4gUK1naiF",
+      "before": [
+        25,
+        80,
+        98,
+        98
+      ],
+      "after": [
+        25,
+        80,
+        86,
+        98
+      ]
+    },
+    {
+      "eid": "poAl7ioGcOC_T/JbiOhLQmP",
+      "before": [
+        30,
+        57,
+        84,
+        84
+      ],
+      "after": [
+        30,
+        57,
+        83,
+        83
+      ]
+    },
+    {
+      "eid": "pvAaEwRrfnC_CQRgCLXJ8z",
+      "before": [
+        31,
+        118,
+        64,
+        64
+      ],
+      "after": [
+        31,
+        118,
+        63,
+        63
+      ]
+    },
+    {
+      "eid": "qMhRPA0tOKD_kJGhgyKLjdG",
+      "before": [
+        32,
+        57,
+        67,
+        67
+      ],
+      "after": [
+        32,
+        57,
+        65,
+        65
+      ]
+    },
+    {
+      "eid": "qoPHETpNNJI_06o+nZGKnCN",
+      "before": [
+        33,
+        289,
+        41,
+        41
+      ],
+      "after": [
+        33,
+        289,
+        39,
+        39
+      ]
+    },
+    {
+      "eid": "s3H2qTf8iwH_u22ww8cZJpH",
+      "before": [
+        27,
+        312,
+        59,
+        59
+      ],
+      "after": [
+        27,
+        312,
+        61,
+        61
+      ]
+    },
+    {
+      "eid": "sdxAgrlezJE_ITfGQ1Agb9L",
+      "before": [
+        9,
+        89,
+        71,
+        71
+      ],
+      "after": [
+        9,
+        89,
+        70,
+        70
+      ]
+    },
+    {
+      "eid": "sf8CW4B6jWK_Ga9vcQgtXu",
+      "before": [
+        32,
+        57,
+        67,
+        67
+      ],
+      "after": [
+        32,
+        57,
+        65,
+        65
+      ]
+    },
+    {
+      "eid": "tJbkwjZ/5JG_ELSVhKFPWyP",
+      "before": [
+        5,
+        128,
+        70,
+        70
+      ],
+      "after": [
+        5,
+        128,
+        71,
+        71
+      ]
+    },
+    {
+      "eid": "tywNdLrWmfN_XgHNI/FeNEJ",
+      "before": [
+        16,
+        137,
+        47,
+        47
+      ],
+      "after": [
+        16,
+        137,
+        45,
+        45
+      ]
+    },
+    {
+      "eid": "u9X9Aa0kA8I_7H/9649oeX",
+      "before": [
+        27,
+        312,
+        59,
+        59
+      ],
+      "after": [
+        27,
+        312,
+        61,
+        61
+      ]
+    },
+    {
+      "eid": "vIYB+d8bA3L_rVZFyTWu1wD",
+      "before": [
+        27,
+        312,
+        59,
+        59
+      ],
+      "after": [
+        27,
+        312,
+        61,
+        61
+      ]
+    },
+    {
+      "eid": "vwh3YX6s0jK_nefLFb+5KPI",
+      "before": [
+        16,
+        137,
+        45,
+        45
+      ],
+      "after": [
+        16,
+        137,
+        43,
+        43
+      ]
+    },
+    {
+      "eid": "wIHba/kq41C_uYcD8LCo1KJ",
+      "before": [
+        7,
+        160,
+        57,
+        57
+      ],
+      "after": [
+        7,
+        160,
+        56,
+        56
+      ]
+    },
+    {
+      "eid": "x/nLS+x5jTP_Rz9PAEkSvBO",
+      "before": [
+        32,
+        57,
+        67,
+        67
+      ],
+      "after": [
+        32,
+        57,
+        65,
+        65
+      ]
+    },
+    {
+      "eid": "yOAZfgyWukK_VU4xO8u/nJG",
+      "before": [
+        9,
+        323,
+        69,
+        69
+      ],
+      "after": [
+        9,
+        323,
+        67,
+        67
+      ]
+    },
+    {
+      "eid": "ycq4Tq4yVfF_7acQL/k3xoI",
+      "before": [
+        10,
+        90,
+        71,
+        71
+      ],
+      "after": [
+        10,
+        90,
+        70,
+        70
+      ]
+    },
+    {
+      "eid": "yhF0ZeRYihM_s8ab2/CMAcB",
+      "before": [
+        25,
+        79,
+        52,
+        52
+      ],
+      "after": [
+        25,
+        79,
+        64,
+        64
+      ]
+    },
+    {
+      "eid": "yv/FEqefAyN_GPf/MVXXrLO",
+      "before": [
+        25,
+        307,
+        65,
+        65
+      ],
+      "after": [
+        25,
+        307,
+        77,
+        77
+      ]
+    },
+    {
+      "eid": "zHAWuKnDvFL_1UpRM7J7nNH",
+      "before": [
+        4,
+        92,
+        79,
+        79
+      ],
+      "after": [
+        4,
+        92,
+        80,
+        80
+      ]
+    },
+    {
+      "eid": "zJ830h5n6M_67l1XkLsPoF",
+      "before": [
+        31,
+        117,
+        64,
+        64
+      ],
+      "after": [
+        31,
+        117,
+        63,
+        63
+      ]
+    },
+    {
+      "eid": "zR518CB/4gI_XfpkEc7cMvI",
+      "before": [
+        6,
+        128,
+        70,
+        70
+      ],
+      "after": [
+        6,
+        128,
+        71,
+        71
+      ]
+    },
+    {
+      "eid": "zVFV/j9PjpG_FZqWQWsuVaD",
+      "before": [
+        4,
+        79,
+        74,
+        74
+      ],
+      "after": [
+        4,
+        79,
+        72,
+        72
+      ]
+    }
+  ],
+  "added_noteheads": {
+    "new:1:234:504": [
+      1,
+      234,
+      88,
+      88
+    ],
+    "new:27:267:10046": [
+      27,
+      267,
+      64,
+      64
+    ]
+  },
+  "removed_noteheads": {
+    "9Tnb12bALsK_WoxV5nz2NeM": [
+      25,
+      270,
+      73,
+      73
+    ]
+  },
+  "native_sounding_noteheads_changed": 111,
+  "native_sounding_pitch_changes": [
+    {
+      "eid": "/+JsTErlKDN_WPGNzQrBUbO",
+      "before": [
+        32,
+        57,
+        67,
+        67
+      ],
+      "after": [
+        32,
+        57,
+        65,
+        65
+      ]
+    },
+    {
+      "eid": "/aVYzt27MHN_ozswH46pJ8L",
+      "before": [
+        33,
+        297,
+        62,
+        62
+      ],
+      "after": [
+        33,
+        297,
+        60,
+        60
+      ]
+    },
+    {
+      "eid": "0Vtj991RAI_co9eQ6agE+B",
+      "before": [
+        15,
+        160,
+        57,
+        57
+      ],
+      "after": [
+        15,
+        160,
+        56,
+        56
+      ]
+    },
+    {
+      "eid": "0ms+b7OqBQO_r8E6HJG4ngJ",
+      "before": [
+        25,
+        307,
+        53,
+        53
+      ],
+      "after": [
+        25,
+        307,
+        65,
+        65
+      ]
+    },
+    {
+      "eid": "2COv+pP5isN_9TIKGhq4c6L",
+      "before": [
+        25,
+        307,
+        65,
+        65
+      ],
+      "after": [
+        25,
+        307,
+        77,
+        77
+      ]
+    },
+    {
+      "eid": "2HFEs9EqBoB_2nBKwbqtgxO",
+      "before": [
+        32,
+        45,
+        60,
+        60
+      ],
+      "after": [
+        32,
+        45,
+        59,
+        59
+      ]
+    },
+    {
+      "eid": "2Psn5Fx3nF_VXeJ5h+Ir0M",
+      "before": [
+        30,
+        57,
+        87,
+        87
+      ],
+      "after": [
+        30,
+        57,
+        86,
+        86
+      ]
+    },
+    {
+      "eid": "2h/2ThEyw5N_YuiPgruAxUI",
+      "before": [
+        27,
+        293,
+        64,
+        64
+      ],
+      "after": [
+        27,
+        293,
+        63,
+        63
+      ]
+    },
+    {
+      "eid": "2jImbeYmEYF_dPWaLXno0zK",
+      "before": [
+        16,
+        137,
+        57,
+        57
+      ],
+      "after": [
+        16,
+        137,
+        55,
+        55
+      ]
+    },
+    {
+      "eid": "3DZvbbEBDKF_F2eoOmiwdhI",
+      "before": [
+        3,
+        159,
+        69,
+        69
+      ],
+      "after": [
+        3,
+        159,
+        68,
+        68
+      ]
+    },
+    {
+      "eid": "3XqhNLTlx+M_XZcdKWr8iFM",
+      "before": [
+        32,
+        57,
+        67,
+        67
+      ],
+      "after": [
+        32,
+        57,
+        65,
+        65
+      ]
+    },
+    {
+      "eid": "3mr9UpXcsyO_GQRnensNMfP",
+      "before": [
+        25,
+        307,
+        72,
+        72
+      ],
+      "after": [
+        25,
+        307,
+        84,
+        84
+      ]
+    },
+    {
+      "eid": "4CUTVaf3P6I_7pB5A3uCtXM",
+      "before": [
+        10,
+        89,
+        71,
+        71
+      ],
+      "after": [
+        10,
+        89,
+        70,
+        70
+      ]
+    },
+    {
+      "eid": "4O5mr+ifa4B_SZc6z7lphSO",
+      "before": [
+        10,
+        323,
+        69,
+        69
+      ],
+      "after": [
+        10,
+        323,
+        67,
+        67
+      ]
+    },
+    {
+      "eid": "5nMJkVCxWz_o4msepbkP3E",
+      "before": [
+        9,
+        300,
+        65,
+        65
+      ],
+      "after": [
+        9,
+        300,
+        66,
+        66
+      ]
+    },
+    {
+      "eid": "8+8U4e2f1tL_eCDgROpsv7K",
+      "before": [
+        16,
+        137,
+        45,
+        45
+      ],
+      "after": [
+        16,
+        137,
+        43,
+        43
+      ]
+    },
+    {
+      "eid": "8N925CKbRsE_JgSAVskEmaD",
+      "before": [
+        6,
+        130,
+        70,
+        70
+      ],
+      "after": [
+        6,
+        130,
+        71,
+        71
+      ]
+    },
+    {
+      "eid": "92Hs80G4UoJ_RUgpka+raHP",
+      "before": [
+        30,
+        301,
+        88,
+        88
+      ],
+      "after": [
+        30,
+        301,
+        87,
+        87
+      ]
+    },
+    {
+      "eid": "A4HWDVZNWTE_Fd4eLL30+KF",
+      "before": [
+        30,
+        18,
+        70,
+        70
+      ],
+      "after": [
+        30,
+        18,
+        69,
+        69
+      ]
+    },
+    {
+      "eid": "AMXuToKWLKM_qC5+lzPUgVG",
+      "before": [
+        11,
+        200,
+        77,
+        77
+      ],
+      "after": [
+        11,
+        200,
+        78,
+        78
+      ]
+    },
+    {
+      "eid": "AYhThQkM+nG_mHt7rQGf/cN",
+      "before": [
+        3,
+        92,
+        79,
+        79
+      ],
+      "after": [
+        3,
+        92,
+        80,
+        80
+      ]
+    },
+    {
+      "eid": "AiOI+Zo+OzF_Jt1RGAe/MEC",
+      "before": [
+        14,
+        159,
+        57,
+        57
+      ],
+      "after": [
+        14,
+        159,
+        56,
+        56
+      ]
+    },
+    {
+      "eid": "C0QEZ64FBMD_LP+qfP3YzFL",
+      "before": [
+        32,
+        45,
+        63,
+        63
+      ],
+      "after": [
+        32,
+        45,
+        62,
+        62
+      ]
+    },
+    {
+      "eid": "COZUIknFyND_Jn+egeJ9k1D",
+      "before": [
+        10,
+        323,
+        69,
+        69
+      ],
+      "after": [
+        10,
+        323,
+        67,
+        67
+      ]
+    },
+    {
+      "eid": "CX2DVIM3RbB_sg0epOjyYhP",
+      "before": [
+        31,
+        118,
+        64,
+        64
+      ],
+      "after": [
+        31,
+        118,
+        63,
+        63
+      ]
+    },
+    {
+      "eid": "CgOylbGdAKB_J8MDhdcyOcE",
+      "before": [
+        25,
+        270,
+        74,
+        74
+      ],
+      "after": [
+        25,
+        270,
+        75,
+        75
+      ]
+    },
+    {
+      "eid": "Cw2DjN/lkAI_QWFoZqpr9dL",
+      "before": [
+        10,
+        324,
+        64,
+        64
+      ],
+      "after": [
+        10,
+        324,
+        62,
+        62
+      ]
+    },
+    {
+      "eid": "DL2piaAM+fL_zFCS9izQq/J",
+      "before": [
+        25,
+        307,
+        60,
+        60
+      ],
+      "after": [
+        25,
+        307,
+        72,
+        72
+      ]
+    },
+    {
+      "eid": "Djag0kNudJE_JrhEk6BI6NF",
+      "before": [
+        14,
+        160,
+        57,
+        57
+      ],
+      "after": [
+        14,
+        160,
+        56,
+        56
+      ]
+    },
+    {
+      "eid": "DkSuN1mLeXB_Xx2HN4NPIvK",
+      "before": [
+        25,
+        307,
+        60,
+        60
+      ],
+      "after": [
+        25,
+        307,
+        72,
+        72
+      ]
+    },
+    {
+      "eid": "ERMnlcQmrbC_YYFRcIiNmcE",
+      "before": [
+        25,
+        79,
+        72,
+        72
+      ],
+      "after": [
+        25,
+        79,
+        84,
+        84
+      ]
+    },
+    {
+      "eid": "FZ1oxFz/loN_nrtBCmx6FED",
+      "before": [
+        10,
+        59,
+        64,
+        64
+      ],
+      "after": [
+        10,
+        59,
+        63,
+        63
+      ]
+    },
+    {
+      "eid": "FgbvDlmge6N_8PfccnTX+xM",
+      "before": [
+        5,
+        128,
+        70,
+        70
+      ],
+      "after": [
+        5,
+        128,
+        71,
+        71
+      ]
+    },
+    {
+      "eid": "GrhgOnPIO5E_X/RxE3Rs+VD",
+      "before": [
+        33,
+        289,
+        52,
+        52
+      ],
+      "after": [
+        33,
+        289,
+        51,
+        51
+      ]
+    },
+    {
+      "eid": "I4JXoBx769P_3NKAt6EbD1E",
+      "before": [
+        25,
+        79,
+        60,
+        60
+      ],
+      "after": [
+        25,
+        79,
+        72,
+        72
+      ]
+    },
+    {
+      "eid": "IFyG0bn7vzI_bC+ofOszRxP",
+      "before": [
+        9,
+        324,
+        67,
+        67
+      ],
+      "after": [
+        9,
+        324,
+        66,
+        66
+      ]
+    },
+    {
+      "eid": "JAhKy2UU99N_Ta48HdlGSEE",
+      "before": [
+        3,
+        160,
+        76,
+        76
+      ],
+      "after": [
+        3,
+        160,
+        75,
+        75
+      ]
+    },
+    {
+      "eid": "JReP5UjmT0_dkAAepkoSE",
+      "before": [
+        30,
+        57,
+        83,
+        83
+      ],
+      "after": [
+        30,
+        57,
+        81,
+        81
+      ]
+    },
+    {
+      "eid": "JVkQgs+hHGC_Ssa+18Ea/6J",
+      "before": [
+        30,
+        17,
+        70,
+        70
+      ],
+      "after": [
+        30,
+        17,
+        69,
+        69
+      ]
+    },
+    {
+      "eid": "Jyq8KVBCDvD_/C9n+ivBzwB",
+      "before": [
+        30,
+        57,
+        81,
+        81
+      ],
+      "after": [
+        30,
+        57,
+        79,
+        79
+      ]
+    },
+    {
+      "eid": "JzAbY2qWiPO_honWQl6d7bB",
+      "before": [
+        25,
+        307,
+        69,
+        69
+      ],
+      "after": [
+        25,
+        307,
+        81,
+        81
+      ]
+    },
+    {
+      "eid": "L9PiRthZPuD_SLHK2i23wFC",
+      "before": [
+        33,
+        282,
+        64,
+        64
+      ],
+      "after": [
+        33,
+        282,
+        62,
+        62
+      ]
+    },
+    {
+      "eid": "LCZ6BV69VeF_7e/jD0buWBE",
+      "before": [
+        32,
+        57,
+        67,
+        67
+      ],
+      "after": [
+        32,
+        57,
+        65,
+        65
+      ]
+    },
+    {
+      "eid": "M7RKbnqt00I_qeevFlj0u0C",
+      "before": [
+        6,
+        128,
+        70,
+        70
+      ],
+      "after": [
+        6,
+        128,
+        71,
+        71
+      ]
+    },
+    {
+      "eid": "MJBgD0MfbdM_gxA+yoB9XeC",
+      "before": [
+        27,
+        312,
+        59,
+        59
+      ],
+      "after": [
+        27,
+        312,
+        61,
+        61
+      ]
+    },
+    {
+      "eid": "MlARTLZYd7_h44UzIYjtYJ",
+      "before": [
+        9,
+        59,
+        64,
+        64
+      ],
+      "after": [
+        9,
+        59,
+        63,
+        63
+      ]
+    },
+    {
+      "eid": "NFvvvIG+MIC_ZO6XRwgymsO",
+      "before": [
+        15,
+        169,
+        55,
+        55
+      ],
+      "after": [
+        15,
+        169,
+        51,
+        51
+      ]
+    },
+    {
+      "eid": "NNbE85y16cC_d+GzArAa5sE",
+      "before": [
+        33,
+        282,
+        69,
+        69
+      ],
+      "after": [
+        33,
+        282,
+        67,
+        67
+      ]
+    },
+    {
+      "eid": "O4Z16OtI/IF_CXLo26sZDPD",
+      "before": [
+        10,
+        59,
+        64,
+        64
+      ],
+      "after": [
+        10,
+        59,
+        63,
+        63
+      ]
+    },
+    {
+      "eid": "OQasPdnDzIC_EM33+ug9vNJ",
+      "before": [
+        14,
+        100,
+        55,
+        55
+      ],
+      "after": [
+        14,
+        100,
+        56,
+        56
+      ]
+    },
+    {
+      "eid": "OTKGN0UImZO_+yYNwzpRdBD",
+      "before": [
+        12,
+        77,
+        72,
+        72
+      ],
+      "after": [
+        12,
+        77,
+        71,
+        71
+      ]
+    },
+    {
+      "eid": "Pfkw9yLLIxH_yMI5gZj4jPF",
+      "before": [
+        10,
+        323,
+        69,
+        69
+      ],
+      "after": [
+        10,
+        323,
+        67,
+        67
+      ]
+    },
+    {
+      "eid": "QdJNlW2zoiG_mu7gZTorErM",
+      "before": [
+        32,
+        57,
+        67,
+        67
+      ],
+      "after": [
+        32,
+        57,
+        65,
+        65
+      ]
+    },
+    {
+      "eid": "RC7EhtOdRwN_keiMJS6BtpD",
+      "before": [
+        9,
+        323,
+        69,
+        69
+      ],
+      "after": [
+        9,
+        323,
+        67,
+        67
+      ]
+    },
+    {
+      "eid": "TqAqWlQLOMM_cihOYFJKAYL",
+      "before": [
+        14,
+        159,
+        57,
+        57
+      ],
+      "after": [
+        14,
+        159,
+        56,
+        56
+      ]
+    },
+    {
+      "eid": "UGwwPK+CZj_UXMkuECGdFC",
+      "before": [
+        32,
+        45,
+        57,
+        57
+      ],
+      "after": [
+        32,
+        45,
+        55,
+        55
+      ]
+    },
+    {
+      "eid": "UHAiW1Q0OvB_HzFmXoIRCrB",
+      "before": [
+        9,
+        324,
+        64,
+        64
+      ],
+      "after": [
+        9,
+        324,
+        62,
+        62
+      ]
+    },
+    {
+      "eid": "UYyIN+YBAGG_DwcgsRX4aVI",
+      "before": [
+        31,
+        301,
+        76,
+        76
+      ],
+      "after": [
+        31,
+        301,
+        75,
+        75
+      ]
+    },
+    {
+      "eid": "UdY3tNmjVGD_fKs+hwvpZ5B",
+      "before": [
+        10,
+        59,
+        65,
+        65
+      ],
+      "after": [
+        10,
+        59,
+        66,
+        66
+      ]
+    },
+    {
+      "eid": "UfJ9mZ/tHNB_DPTi0Qu3zMH",
+      "before": [
+        16,
+        200,
+        41,
+        41
+      ],
+      "after": [
+        16,
+        200,
+        42,
+        42
+      ]
+    },
+    {
+      "eid": "V+jhpw09whH_YIC2bl0EoqN",
+      "before": [
+        14,
+        159,
+        57,
+        57
+      ],
+      "after": [
+        14,
+        159,
+        56,
+        56
+      ]
+    },
+    {
+      "eid": "Vz8+QzN5iTH_mHh7vii0htP",
+      "before": [
+        31,
+        299,
+        70,
+        70
+      ],
+      "after": [
+        31,
+        299,
+        71,
+        71
+      ]
+    },
+    {
+      "eid": "WcTF569PqbH_P+hcGDtz3a",
+      "before": [
+        30,
+        57,
+        87,
+        87
+      ],
+      "after": [
+        30,
+        57,
+        86,
+        86
+      ]
+    },
+    {
+      "eid": "XatfxaX5v7E_UjbI47WhvRJ",
+      "before": [
+        31,
+        118,
+        64,
+        64
+      ],
+      "after": [
+        31,
+        118,
+        63,
+        63
+      ]
+    },
+    {
+      "eid": "XpnA73wnsHM_iRimXsPd06J",
+      "before": [
+        3,
+        159,
+        76,
+        76
+      ],
+      "after": [
+        3,
+        159,
+        75,
+        75
+      ]
+    },
+    {
+      "eid": "XuSaHMWBFND_VgE512fZKaB",
+      "before": [
+        31,
+        198,
+        72,
+        72
+      ],
+      "after": [
+        31,
+        198,
+        73,
+        73
+      ]
+    },
+    {
+      "eid": "YdmC5lJterF_52g7cFDBS9H",
+      "before": [
+        9,
+        323,
+        69,
+        69
+      ],
+      "after": [
+        9,
+        323,
+        67,
+        67
+      ]
+    },
+    {
+      "eid": "ZLHGvnSRuWK_GbzE9f+zZzM",
+      "before": [
+        10,
+        300,
+        65,
+        65
+      ],
+      "after": [
+        10,
+        300,
+        66,
+        66
+      ]
+    },
+    {
+      "eid": "ZhvE3+ARbcL_csaArgZNqjO",
+      "before": [
+        9,
+        90,
+        71,
+        71
+      ],
+      "after": [
+        9,
+        90,
+        70,
+        70
+      ]
+    },
+    {
+      "eid": "a/8Hu0bnF+H_KfBu7QwjqZ",
+      "before": [
+        4,
+        167,
+        72,
+        72
+      ],
+      "after": [
+        4,
+        167,
+        75,
+        75
+      ]
+    },
+    {
+      "eid": "a6jU5Jrd90J_lyS3YuNe/DL",
+      "before": [
+        31,
+        117,
+        64,
+        64
+      ],
+      "after": [
+        31,
+        117,
+        63,
+        63
+      ]
+    },
+    {
+      "eid": "bkbXUqdQ7mN_DpWTnP5kYJO",
+      "before": [
+        10,
+        324,
+        67,
+        67
+      ],
+      "after": [
+        10,
+        324,
+        66,
+        66
+      ]
+    },
+    {
+      "eid": "bqdKKEmRQmL_J8sl8Y56M4O",
+      "before": [
+        9,
+        59,
+        64,
+        64
+      ],
+      "after": [
+        9,
+        59,
+        63,
+        63
+      ]
+    },
+    {
+      "eid": "byUKew4kE8O_SVko638warM",
+      "before": [
+        14,
+        159,
+        57,
+        57
+      ],
+      "after": [
+        14,
+        159,
+        56,
+        56
+      ]
+    },
+    {
+      "eid": "c/khBn8yM5C_fkAhNxWNxaH",
+      "before": [
+        25,
+        307,
+        57,
+        57
+      ],
+      "after": [
+        25,
+        307,
+        69,
+        69
+      ]
+    },
+    {
+      "eid": "cEinlEuqgUG_Ko0VF7OyLJO",
+      "before": [
+        32,
+        57,
+        67,
+        67
+      ],
+      "after": [
+        32,
+        57,
+        65,
+        65
+      ]
+    },
+    {
+      "eid": "cdun/nc1w9F_h8Llr/5mM1F",
+      "before": [
+        3,
+        159,
+        76,
+        76
+      ],
+      "after": [
+        3,
+        159,
+        75,
+        75
+      ]
+    },
+    {
+      "eid": "cqRsSkZK6xM_gUqIkr7+y9H",
+      "before": [
+        33,
+        297,
+        62,
+        62
+      ],
+      "after": [
+        33,
+        297,
+        60,
+        60
+      ]
+    },
+    {
+      "eid": "dwLSMnmya1P_j+e77fbyJHI",
+      "before": [
+        25,
+        79,
+        64,
+        64
+      ],
+      "after": [
+        25,
+        79,
+        76,
+        76
+      ]
+    },
+    {
+      "eid": "e8j/nw6XBeJ_PW/JsYjrKbE",
+      "before": [
+        30,
+        57,
+        86,
+        86
+      ],
+      "after": [
+        30,
+        57,
+        84,
+        84
+      ]
+    },
+    {
+      "eid": "gFo9oaDQE5P_uqcZXswHpXG",
+      "before": [
+        32,
+        57,
+        67,
+        67
+      ],
+      "after": [
+        32,
+        57,
+        65,
+        65
+      ]
+    },
+    {
+      "eid": "gZLdKUcRYjH_ulczg7LIRbF",
+      "before": [
+        5,
+        129,
+        70,
+        70
+      ],
+      "after": [
+        5,
+        129,
+        71,
+        71
+      ]
+    },
+    {
+      "eid": "hCd2BlBNRkL_G7XG/csby3J",
+      "before": [
+        5,
+        130,
+        70,
+        70
+      ],
+      "after": [
+        5,
+        130,
+        71,
+        71
+      ]
+    },
+    {
+      "eid": "jDoRAG+xeNO_40jYzCw4xeH",
+      "before": [
+        27,
+        263,
+        57,
+        57
+      ],
+      "after": [
+        27,
+        263,
+        56,
+        56
+      ]
+    },
+    {
+      "eid": "jRUNzjUeIvD_U+9zlOwnoWB",
+      "before": [
+        9,
+        59,
+        65,
+        65
+      ],
+      "after": [
+        9,
+        59,
+        66,
+        66
+      ]
+    },
+    {
+      "eid": "jUNdAySW+WB_kIFDAS46AGP",
+      "before": [
+        31,
+        117,
+        64,
+        64
+      ],
+      "after": [
+        31,
+        117,
+        63,
+        63
+      ]
+    },
+    {
+      "eid": "juMvN5ZvsXI_cUmTVz0ZxvJ",
+      "before": [
+        27,
+        312,
+        59,
+        59
+      ],
+      "after": [
+        27,
+        312,
+        61,
+        61
+      ]
+    },
+    {
+      "eid": "mg0gvR3/S7C_YQFB5BdZqCE",
+      "before": [
+        6,
+        129,
+        70,
+        70
+      ],
+      "after": [
+        6,
+        129,
+        71,
+        71
+      ]
+    },
+    {
+      "eid": "nS6tlUgY8GP_qt+I/ZMtUFK",
+      "before": [
+        32,
+        57,
+        67,
+        67
+      ],
+      "after": [
+        32,
+        57,
+        65,
+        65
+      ]
+    },
+    {
+      "eid": "poAl7ioGcOC_T/JbiOhLQmP",
+      "before": [
+        30,
+        57,
+        84,
+        84
+      ],
+      "after": [
+        30,
+        57,
+        83,
+        83
+      ]
+    },
+    {
+      "eid": "pvAaEwRrfnC_CQRgCLXJ8z",
+      "before": [
+        31,
+        118,
+        64,
+        64
+      ],
+      "after": [
+        31,
+        118,
+        63,
+        63
+      ]
+    },
+    {
+      "eid": "qMhRPA0tOKD_kJGhgyKLjdG",
+      "before": [
+        32,
+        57,
+        67,
+        67
+      ],
+      "after": [
+        32,
+        57,
+        65,
+        65
+      ]
+    },
+    {
+      "eid": "qoPHETpNNJI_06o+nZGKnCN",
+      "before": [
+        33,
+        289,
+        41,
+        41
+      ],
+      "after": [
+        33,
+        289,
+        39,
+        39
+      ]
+    },
+    {
+      "eid": "s3H2qTf8iwH_u22ww8cZJpH",
+      "before": [
+        27,
+        312,
+        59,
+        59
+      ],
+      "after": [
+        27,
+        312,
+        61,
+        61
+      ]
+    },
+    {
+      "eid": "sdxAgrlezJE_ITfGQ1Agb9L",
+      "before": [
+        9,
+        89,
+        71,
+        71
+      ],
+      "after": [
+        9,
+        89,
+        70,
+        70
+      ]
+    },
+    {
+      "eid": "sf8CW4B6jWK_Ga9vcQgtXu",
+      "before": [
+        32,
+        57,
+        67,
+        67
+      ],
+      "after": [
+        32,
+        57,
+        65,
+        65
+      ]
+    },
+    {
+      "eid": "tJbkwjZ/5JG_ELSVhKFPWyP",
+      "before": [
+        5,
+        128,
+        70,
+        70
+      ],
+      "after": [
+        5,
+        128,
+        71,
+        71
+      ]
+    },
+    {
+      "eid": "tywNdLrWmfN_XgHNI/FeNEJ",
+      "before": [
+        16,
+        137,
+        47,
+        47
+      ],
+      "after": [
+        16,
+        137,
+        45,
+        45
+      ]
+    },
+    {
+      "eid": "u9X9Aa0kA8I_7H/9649oeX",
+      "before": [
+        27,
+        312,
+        59,
+        59
+      ],
+      "after": [
+        27,
+        312,
+        61,
+        61
+      ]
+    },
+    {
+      "eid": "vIYB+d8bA3L_rVZFyTWu1wD",
+      "before": [
+        27,
+        312,
+        59,
+        59
+      ],
+      "after": [
+        27,
+        312,
+        61,
+        61
+      ]
+    },
+    {
+      "eid": "vwh3YX6s0jK_nefLFb+5KPI",
+      "before": [
+        16,
+        137,
+        45,
+        45
+      ],
+      "after": [
+        16,
+        137,
+        43,
+        43
+      ]
+    },
+    {
+      "eid": "wIHba/kq41C_uYcD8LCo1KJ",
+      "before": [
+        7,
+        160,
+        57,
+        57
+      ],
+      "after": [
+        7,
+        160,
+        56,
+        56
+      ]
+    },
+    {
+      "eid": "x/nLS+x5jTP_Rz9PAEkSvBO",
+      "before": [
+        32,
+        57,
+        67,
+        67
+      ],
+      "after": [
+        32,
+        57,
+        65,
+        65
+      ]
+    },
+    {
+      "eid": "yOAZfgyWukK_VU4xO8u/nJG",
+      "before": [
+        9,
+        323,
+        69,
+        69
+      ],
+      "after": [
+        9,
+        323,
+        67,
+        67
+      ]
+    },
+    {
+      "eid": "ycq4Tq4yVfF_7acQL/k3xoI",
+      "before": [
+        10,
+        90,
+        71,
+        71
+      ],
+      "after": [
+        10,
+        90,
+        70,
+        70
+      ]
+    },
+    {
+      "eid": "yhF0ZeRYihM_s8ab2/CMAcB",
+      "before": [
+        25,
+        79,
+        52,
+        52
+      ],
+      "after": [
+        25,
+        79,
+        64,
+        64
+      ]
+    },
+    {
+      "eid": "yv/FEqefAyN_GPf/MVXXrLO",
+      "before": [
+        25,
+        307,
+        65,
+        65
+      ],
+      "after": [
+        25,
+        307,
+        77,
+        77
+      ]
+    },
+    {
+      "eid": "zHAWuKnDvFL_1UpRM7J7nNH",
+      "before": [
+        4,
+        92,
+        79,
+        79
+      ],
+      "after": [
+        4,
+        92,
+        80,
+        80
+      ]
+    },
+    {
+      "eid": "zJ830h5n6M_67l1XkLsPoF",
+      "before": [
+        31,
+        117,
+        64,
+        64
+      ],
+      "after": [
+        31,
+        117,
+        63,
+        63
+      ]
+    },
+    {
+      "eid": "zR518CB/4gI_XfpkEc7cMvI",
+      "before": [
+        6,
+        128,
+        70,
+        70
+      ],
+      "after": [
+        6,
+        128,
+        71,
+        71
+      ]
+    },
+    {
+      "eid": "zVFV/j9PjpG_FZqWQWsuVaD",
+      "before": [
+        4,
+        79,
+        74,
+        74
+      ],
+      "after": [
+        4,
+        79,
+        72,
+        72
+      ]
+    }
+  ],
+  "archive_non_score_entries_unchanged": true,
+  "part_instrument_templates_unchanged": true,
+  "vocal_native_and_xml_unchanged": true,
+  "native_sha256": "a6444992c5b0571b109b8d3f3d09e1933e4357c80288c703f52e1c3515fd3a3d"
+}

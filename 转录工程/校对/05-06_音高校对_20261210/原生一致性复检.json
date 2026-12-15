@@ -1,0 +1,8 @@
+{
+  "05": {
+    "pitched_noteheads_compared": 14869,
+    "note_count_differences": [],
+    "sounding_pitch_bag_differences": [],
+    "limitations": "Compares native Note.pitch plus staff ottava offset against XML sounding pitch per part/bar. Not source pitch validation; chord timing and spelling require separate checks."
+  }
+}

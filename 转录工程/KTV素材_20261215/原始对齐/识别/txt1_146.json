@@ -1,0 +1,115 @@
+{
+
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "ggml-large-v3-turbo.bin",
+		"language": "ja",
+		"translate": false
+	},
+	"result": {
+		"language": "ja"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,540"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4540
+			},
+			"text": "生きたい",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50365,
+					"p": 0.639075,
+					"t_dtw": -1
+				},
+				{
+					"text": "生",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:01,120"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 1120
+					},
+					"id": 8244,
+					"p": 0.520087,
+					"t_dtw": 102
+				},
+				{
+					"text": "き",
+					"timestamps": {
+						"from": "00:00:01,170",
+						"to": "00:00:02,260"
+					},
+					"offsets": {
+						"from": 1170,
+						"to": 2260
+					},
+					"id": 7016,
+					"p": 0.989429,
+					"t_dtw": 110
+				},
+				{
+					"text": "たい",
+					"timestamps": {
+						"from": "00:00:02,260",
+						"to": "00:00:04,520"
+					},
+					"offsets": {
+						"from": 2260,
+						"to": 4520
+					},
+					"id": 20699,
+					"p": 0.962858,
+					"t_dtw": 158
+				},
+				{
+					"text": "[_TT_227]",
+					"timestamps": {
+						"from": "00:00:04,540",
+						"to": "00:00:04,540"
+					},
+					"offsets": {
+						"from": 4540,
+						"to": 4540
+					},
+					"id": 50592,
+					"p": 0.675657,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}

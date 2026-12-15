@@ -1,0 +1,26 @@
+{
+  "file": "06_full_musicxml.musicxml",
+  "parts": 27,
+  "measures": 272,
+  "all_parts_same_length": true,
+  "pitched_noteheads": 17769,
+  "playback_only_notes": 0,
+  "source_pitched_noteheads": 17769,
+  "rest_events": 5371,
+  "forward_spans": 30,
+  "structure_issues": [],
+  "tie_audit_flags": [],
+  "standalone_vocal_comparison": {
+    "vo1": {
+      "matched_measures": 272,
+      "lyrics": 269
+    },
+    "vo2": {
+      "matched_measures": 272,
+      "lyrics": 263
+    }
+  },
+  "native_staves": 29,
+  "native_measures": 272,
+  "verification_limits": "Bar extents, voice overlap, and pitched ties are structural checks; not independent pitch-by-pitch, articulation, engraving, or audio verification."
+}

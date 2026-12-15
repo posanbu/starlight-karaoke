@@ -1,0 +1,193 @@
+{
+  "columns": [
+    "楔线",
+    "力度记号",
+    "与力度同拍的楔线端点",
+    "两端均与力度同拍的楔线"
+  ],
+  "scores": {
+    "01_wild-screen-baroque.mscx": {
+      "old": [
+        92,
+        447,
+        150,
+        62
+      ],
+      "new": [
+        117,
+        447,
+        193,
+        80
+      ],
+      "notes": 12251
+    },
+    "02_wagamama-highway.mscx": {
+      "old": [
+        468,
+        639,
+        488,
+        129
+      ],
+      "new": [
+        469,
+        640,
+        495,
+        130
+      ],
+      "notes": 8744
+    },
+    "03_medal-suzdal-panic.mscx": {
+      "old": [
+        140,
+        351,
+        120,
+        25
+      ],
+      "new": [
+        158,
+        353,
+        131,
+        30
+      ],
+      "notes": 7487
+    },
+    "04_pen-chikara-katana.mscx": {
+      "old": [
+        186,
+        479,
+        233,
+        56
+      ],
+      "new": [
+        190,
+        479,
+        243,
+        62
+      ],
+      "notes": 10257
+    },
+    "05_utsukushiki-hito.mscx": {
+      "old": [
+        628,
+        1302,
+        553,
+        170
+      ],
+      "new": [
+        630,
+        1306,
+        640,
+        216
+      ],
+      "notes": 15156
+    },
+    "Excerpts/0_Piano/0_Piano.mscx": {
+      "old": [
+        6,
+        28,
+        5,
+        1
+      ],
+      "new": [
+        6,
+        28,
+        7,
+        3
+      ],
+      "notes": 1588
+    },
+    "06_super-star-spectacle.mscx": {
+      "old": [
+        176,
+        797,
+        148,
+        15
+      ],
+      "new": [
+        176,
+        797,
+        233,
+        98
+      ],
+      "notes": 18171
+    },
+    "Excerpts/0_Strings/0_Strings.mscx": {
+      "old": [
+        60,
+        176,
+        56,
+        11
+      ],
+      "new": [
+        60,
+        176,
+        63,
+        18
+      ],
+      "notes": 5722
+    },
+    "Excerpts/1_Woodwinds/1_Woodwinds.mscx": {
+      "old": [
+        2,
+        18,
+        3,
+        1
+      ],
+      "new": [
+        2,
+        18,
+        4,
+        2
+      ],
+      "notes": 516
+    }
+  },
+  "sha256_before": {
+    "成品/01_wild-screen-baroque.mscz": "9678aa47ed4e02b0122630fbf80f8378fe4cd6efb29bb3b465283be36f2444e2",
+    "中间产物/MusicXML/01_wild-screen-baroque.musicxml": "66ea32a6c80b23098750bbd680d21f6272ec4754cb5aefffac819b4db1a94015",
+    "成品/01_wild-screen-baroque.mxl": "e2e3ab761b7e15c02321b565d4954b4cc3a654786c968e8ad9405b6a6fdbb41f",
+    "成品/01_wild-screen-baroque.pdf": "7aab808d337c3f50384672e34557965469789369742d3e5805eab8ddea2320b3",
+    "成品/02_wagamama-highway.mscz": "b44759eebaa76e5737b360eaa46e11821e9a92a9eb17e035fd7b29a143bed24c",
+    "中间产物/MusicXML/02_wagamama-highway.musicxml": "40b800c5118fa4c5bb40936abeb1bc309a3c07bb0c4002b4d3726f2dbfc31c39",
+    "成品/02_wagamama-highway.mxl": "1f3d7cd200051f9bdde4661c12ec4e40327dab7b5092ff07d034ec1745ada7c3",
+    "成品/02_wagamama-highway.pdf": "66c804e6e856a1acc1d7ecb90a66e4ecb3ca4c6428a2db92b3a29ea3dd49d536",
+    "成品/03_medal-suzdal-panic.mscz": "17562cf476f5b9e5b158d3be3f11100119a879e2be20fb495059ebb97708a6c9",
+    "中间产物/MusicXML/03_medal-suzdal-panic.musicxml": "7ee474d7bb6fb326ae608414b200418f5c9c7f1d5edc09129c6b856a363489c4",
+    "成品/03_medal-suzdal-panic.mxl": "fb4c10750b98ed49cfbdc5694f085c78d8c155c93b3c5d08d2731f98d8ca1475",
+    "成品/03_medal-suzdal-panic.pdf": "82065e9343b079ba85be4a09ae8d7e89bfb2a43c1bf6f3d1df21443297ac95e4",
+    "成品/04_pen-chikara-katana.mscz": "772bcac493f32f477299555ff0308f7bba118c224fdfe13110b64f88e4066a97",
+    "中间产物/MusicXML/04_pen-chikara-katana.musicxml": "70a38bfc2dc40ee2c328b25a06fa54035b1a9b22b062b2c0831c9e0675939453",
+    "成品/04_pen-chikara-katana.mxl": "d2b81cdb067d1c0ed02c958265be8b2f782e5411e1b14f2644bacff3cd77ad68",
+    "成品/04_pen-chikara-katana.pdf": "b986199531b24b98226e490cf7ef15dcd9b0ee2fd0fecdd9f27a9f79abf8c881",
+    "成品/05_utsukushiki-hito.mscz": "77b11eb5e4f75e60f603352e50231e023f0c3f80e74bf78917d771fe69122628",
+    "成品/05_utsukushiki-hito.mxl": "a3133deb7b1a320c13ea32a4fbe42943c8d21b5317cb545d50cda93393d54fcd",
+    "成品/05_utsukushiki-hito.pdf": "61786af1a3583ac88b588c7eb8f6203bf3af679d3aabd91d327109c44457c003",
+    "中间产物/MusicXML/05_utsukushiki-hito_管弦总谱.musicxml": "33265de6214027b9d1cbecee3e5bf2834811014c10fde54891f10c85e4b709f6",
+    "成品/06_super-star-spectacle.mscz": "cd5d0a111538dc2db7b711edbd899ee67f4f72c7a28f01ebb8bb4f97837c247a",
+    "中间产物/MusicXML/06_super-star-spectacle_管弦总谱.musicxml": "1d86879969156cd54206845f3d366dac74d51179f8722e0fbdcd7a3de3ce3af9"
+  },
+  "sha256_after": {
+    "成品/01_wild-screen-baroque.mscz": "15178814724e77f8b3966f99cf18a431c6312909cbfa24853133a87cc10f2e8e",
+    "中间产物/MusicXML/01_wild-screen-baroque.musicxml": "bbcebd7093813757c3ca86820b5b4cedc3242b9c30bc7a0b760afd7105a5f3e9",
+    "成品/01_wild-screen-baroque.mxl": "259915ff32715528a36d3bc0fd3a36ed57d29a9fa65c7244c406263762837bd4",
+    "成品/01_wild-screen-baroque.pdf": "7bc2d65f845213ba02d570d4fbf4587e6483360e4d653576b4fbc88af9f4918a",
+    "成品/02_wagamama-highway.mscz": "a1fd2f1d4ae1d440667cc4edff32fec153e94bc5901753ba8e14d0ec35dcac16",
+    "中间产物/MusicXML/02_wagamama-highway.musicxml": "4bbfc43e6eab9cc5c7a721985cab771ffee6e96eb3630ceffdf0febfc7be64eb",
+    "成品/02_wagamama-highway.mxl": "0256e8276b073d886d1357cb0c92778e1c12982ece72bd935f17d9d9fe50fc93",
+    "成品/02_wagamama-highway.pdf": "64fec6523fd4a83175e93715789a61dd2773ea6a2e2447df73c0f5e501db2863",
+    "成品/03_medal-suzdal-panic.mscz": "99b7cf0cc42e9a40c09d5dd5d0a29a4faf645a2a61bbb56326a1830d8c3f50b1",
+    "中间产物/MusicXML/03_medal-suzdal-panic.musicxml": "4bd1280035bf38b5c1309818c0a64339b569de37f84349b9d4f2cf88a5904389",
+    "成品/03_medal-suzdal-panic.mxl": "a44fa5a0453123d2e219f0c0fdeddbf1fb4896ba50081cc2625fa3e9dda8937d",
+    "成品/03_medal-suzdal-panic.pdf": "3d0a2a66bc4e1bd3fd795422b0fd702cdb59bf112340873a870580cd0742a02b",
+    "成品/04_pen-chikara-katana.mscz": "9e023624c168791410549587843c78d7373984c465ac44076237f4f013b2a602",
+    "中间产物/MusicXML/04_pen-chikara-katana.musicxml": "83b985b75f2af8d0b1e9ff7f9b50252f7a2c5f28df6c0fe0c5150e2e5f95f03d",
+    "成品/04_pen-chikara-katana.mxl": "b88c66356fb75c1f415a8b54cb042240cfa9e17607529a6872caca044a491b66",
+    "成品/04_pen-chikara-katana.pdf": "0bd3b4a68ed6fd885f2d15499fe5b00c5c322badaa77754809241a2b6d0ac601",
+    "成品/05_utsukushiki-hito.mscz": "1dce93958dda23952ab57e2ef848752dbd6603810ec470389be05bc7fa4bdf7b",
+    "成品/05_utsukushiki-hito.mxl": "bfaf6b8b9e49558be40e66f8042cc5deeeb706be488bd32119888424575381f8",
+    "成品/05_utsukushiki-hito.pdf": "a97b45d5733fe167bf33a35e784036dfc551d1235021e57106ff34a85a705d06",
+    "中间产物/MusicXML/05_utsukushiki-hito_管弦总谱.musicxml": "b30ed717ff3a6cf5ca7bb5b763d8360e059c71805027261e23e38877a865ae7f",
+    "成品/06_super-star-spectacle.mscz": "20265c48a543b90b5393fc61c3ce96a72b7e8229b652d7d669e63400fbbd367f",
+    "中间产物/MusicXML/06_super-star-spectacle_管弦总谱.musicxml": "6fd895996583668558c704b99b4b680e7e80d41d84c635500e868d11b7f6d648"
+  }
+}

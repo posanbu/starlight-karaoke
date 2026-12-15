@@ -1,0 +1,58 @@
+{
+  "before_sha256": "16e6f7b0f2007df5fddce8071383c74bef14a933c2389083ea80e2409fa0eb75",
+  "after_sha256": "bccf8dec98e2c6c9b1be9d17740682523bb4567a41a53719cc983c340b672840",
+  "changes": [
+    {
+      "instrument": "english-horn",
+      "old_measure": 146,
+      "new_measure": 144
+    },
+    {
+      "instrument": "oboe",
+      "old_measure": 164,
+      "new_measure": 166
+    },
+    {
+      "measure": 144,
+      "old_key_fields": [
+        "1",
+        null
+      ],
+      "new_key_fields": [
+        "0",
+        "1"
+      ],
+      "written_fifths": 1
+    },
+    {
+      "measure": 154,
+      "old_key_fields": [
+        "-2",
+        null
+      ],
+      "new_key_fields": [
+        "-3",
+        "-2"
+      ],
+      "written_fifths": -2
+    },
+    {
+      "measure": 166,
+      "old_key_fields": [
+        null,
+        null
+      ],
+      "new_key_fields": [
+        "-2",
+        null
+      ],
+      "written_fifths": -2
+    }
+  ],
+  "note_changes": 0,
+  "source_pdf_pages": [
+    131,
+    133
+  ],
+  "reader_semantics": "MuseScore v4.7.6 read460/tread.cpp and dom/key.cpp: setConcertKey sets both fields; actualKey overrides written key."
+}

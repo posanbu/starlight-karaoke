@@ -1,0 +1,45 @@
+[
+  {
+    "file": "05_第1至246小节_并行转录预览.musicxml",
+    "parts": 32,
+    "measures": 246,
+    "all_parts_same_length": true,
+    "pitched_noteheads": 11003,
+    "playback_only_notes": 0,
+    "source_pitched_noteheads": 11003,
+    "rest_events": 7006,
+    "forward_spans": 15,
+    "structure_issues": [],
+    "tie_audit_flags": []
+  },
+  {
+    "file": "06_SSS_full_m52_preview.musicxml",
+    "parts": 27,
+    "measures": 52,
+    "all_parts_same_length": true,
+    "pitched_noteheads": 1232,
+    "playback_only_notes": 0,
+    "source_pitched_noteheads": 1232,
+    "rest_events": 1189,
+    "forward_spans": 9,
+    "structure_issues": [],
+    "tie_audit_flags": [
+      [
+        "gt",
+        45,
+        "1",
+        "F1/5",
+        "previous tie has no stop",
+        45
+      ],
+      [
+        "gt",
+        49,
+        "1",
+        "A0/5",
+        "previous tie has no stop",
+        49
+      ]
+    ]
+  }
+]

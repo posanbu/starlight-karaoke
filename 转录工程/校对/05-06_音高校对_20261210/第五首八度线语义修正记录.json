@@ -1,0 +1,262 @@
+{
+  "supersedes": "第五首八度修正记录.json (raw pitch equality was not a valid playback check)",
+  "before_sha256": {
+    "成品/05_utsukushiki-hito_管弦总谱.mscz": "88dbaffa3a13fd271d611211b9def097ff64f99a230ff9d7a6f238e2169284b4",
+    "中间产物/MusicXML/05_utsukushiki-hito_管弦总谱.musicxml": "6a01bd868f5c94efb9b7a6b39749536d8024747b428ef96b440f8dce88ab352c"
+  },
+  "after_sha256": {
+    "成品/05_utsukushiki-hito_管弦总谱.mscz": "54bebbe48e97526b2bd2f9841ef1132297e0c46bdc8671ebb2993fcde68604b8",
+    "中间产物/MusicXML/05_utsukushiki-hito_管弦总谱.musicxml": "b104474bc44232e4ff31e0e8feea4018529991c2861840a1e665f36adccbaf52"
+  },
+  "changed_from_intermediate_version": [
+    {
+      "measure": 79,
+      "onset_whole": "1/2",
+      "old_stored": 84,
+      "new_stored": 72,
+      "sounding": 84
+    },
+    {
+      "measure": 79,
+      "onset_whole": "1/2",
+      "old_stored": 96,
+      "new_stored": 84,
+      "sounding": 96
+    },
+    {
+      "measure": 79,
+      "onset_whole": "7/12",
+      "old_stored": 83,
+      "new_stored": 71,
+      "sounding": 83
+    },
+    {
+      "measure": 79,
+      "onset_whole": "7/12",
+      "old_stored": 95,
+      "new_stored": 83,
+      "sounding": 95
+    },
+    {
+      "measure": 79,
+      "onset_whole": "2/3",
+      "old_stored": 81,
+      "new_stored": 69,
+      "sounding": 81
+    },
+    {
+      "measure": 79,
+      "onset_whole": "2/3",
+      "old_stored": 93,
+      "new_stored": 81,
+      "sounding": 93
+    },
+    {
+      "measure": 79,
+      "onset_whole": "3/4",
+      "old_stored": 83,
+      "new_stored": 71,
+      "sounding": 83
+    },
+    {
+      "measure": 79,
+      "onset_whole": "3/4",
+      "old_stored": 95,
+      "new_stored": 83,
+      "sounding": 95
+    },
+    {
+      "measure": 79,
+      "onset_whole": "5/6",
+      "old_stored": 84,
+      "new_stored": 72,
+      "sounding": 84
+    },
+    {
+      "measure": 79,
+      "onset_whole": "5/6",
+      "old_stored": 96,
+      "new_stored": 84,
+      "sounding": 96
+    },
+    {
+      "measure": 79,
+      "onset_whole": "11/12",
+      "old_stored": 81,
+      "new_stored": 69,
+      "sounding": 81
+    },
+    {
+      "measure": 79,
+      "onset_whole": "11/12",
+      "old_stored": 93,
+      "new_stored": 81,
+      "sounding": 93
+    },
+    {
+      "measure": 80,
+      "onset_whole": "0",
+      "old_stored": 88,
+      "new_stored": 76,
+      "sounding": 88
+    },
+    {
+      "measure": 80,
+      "onset_whole": "0",
+      "old_stored": 100,
+      "new_stored": 88,
+      "sounding": 100
+    },
+    {
+      "measure": 80,
+      "onset_whole": "1/12",
+      "old_stored": 86,
+      "new_stored": 74,
+      "sounding": 86
+    },
+    {
+      "measure": 80,
+      "onset_whole": "1/12",
+      "old_stored": 98,
+      "new_stored": 86,
+      "sounding": 98
+    },
+    {
+      "measure": 80,
+      "onset_whole": "1/6",
+      "old_stored": 84,
+      "new_stored": 72,
+      "sounding": 84
+    },
+    {
+      "measure": 80,
+      "onset_whole": "1/6",
+      "old_stored": 96,
+      "new_stored": 84,
+      "sounding": 96
+    },
+    {
+      "measure": 80,
+      "onset_whole": "1/4",
+      "old_stored": 57,
+      "new_stored": 45,
+      "sounding": 57
+    },
+    {
+      "measure": 80,
+      "onset_whole": "1/4",
+      "old_stored": 60,
+      "new_stored": 48,
+      "sounding": 60
+    },
+    {
+      "measure": 80,
+      "onset_whole": "1/4",
+      "old_stored": 64,
+      "new_stored": 52,
+      "sounding": 64
+    },
+    {
+      "measure": 80,
+      "onset_whole": "1/4",
+      "old_stored": 69,
+      "new_stored": 57,
+      "sounding": 69
+    },
+    {
+      "measure": 80,
+      "onset_whole": "1/4",
+      "old_stored": 86,
+      "new_stored": 74,
+      "sounding": 86
+    },
+    {
+      "measure": 80,
+      "onset_whole": "1/4",
+      "old_stored": 98,
+      "new_stored": 86,
+      "sounding": 98
+    },
+    {
+      "measure": 80,
+      "onset_whole": "1/2",
+      "old_stored": 86,
+      "new_stored": 74,
+      "sounding": 86
+    },
+    {
+      "measure": 80,
+      "onset_whole": "1/2",
+      "old_stored": 98,
+      "new_stored": 86,
+      "sounding": 98
+    },
+    {
+      "measure": 82,
+      "onset_whole": "0",
+      "old_stored": 95,
+      "new_stored": 83,
+      "sounding": 95
+    },
+    {
+      "measure": 307,
+      "onset_whole": "1/2",
+      "old_stored": 81,
+      "new_stored": 69,
+      "sounding": 81
+    },
+    {
+      "measure": 307,
+      "onset_whole": "9/16",
+      "old_stored": 84,
+      "new_stored": 72,
+      "sounding": 84
+    },
+    {
+      "measure": 307,
+      "onset_whole": "5/8",
+      "old_stored": 89,
+      "new_stored": 77,
+      "sounding": 89
+    },
+    {
+      "measure": 307,
+      "onset_whole": "11/16",
+      "old_stored": 93,
+      "new_stored": 81,
+      "sounding": 93
+    },
+    {
+      "measure": 308,
+      "onset_whole": "0",
+      "old_stored": 96,
+      "new_stored": 84,
+      "sounding": 96
+    }
+  ],
+  "native_ottava_ranges": [
+    [
+      79,
+      "1/2",
+      80,
+      "2/3",
+      12
+    ],
+    [
+      82,
+      "0",
+      82,
+      "1/4",
+      12
+    ],
+    [
+      307,
+      "1/2",
+      308,
+      "1/4",
+      12
+    ]
+  ],
+  "musicxml_direction_offsets_relocated": 5,
+  "note": "Native pitch+staff ottava offset equals MusicXML sounding pitch at each target note onset. XML note objects unchanged."
+}

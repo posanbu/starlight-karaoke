@@ -1,0 +1,1029 @@
+<?xml version='1.0' encoding='utf-8'?>
+<museScore>
+  <Instrument id="oboe">
+    <family>oboes</family>
+    <trackName>Oboe</trackName>
+    <longName>Oboe</longName>
+    <shortName>Ob.</shortName>
+    <description>Standard concert oboe.</description>
+    <musicXMLid>wind.reed.oboe</musicXMLid>
+    <clef>G</clef>
+    <barlineSpan>1</barlineSpan>
+    <aPitchRange>58-87</aPitchRange>
+    <pPitchRange>58-96</pPitchRange>
+    <Channel>
+      <program value="68" />
+    </Channel>
+    <genre>common</genre>
+    <genre>orchestra</genre>
+    <genre>concertband</genre>
+  </Instrument>
+  <Instrument id="c-trumpet">
+    <family>trumpets</family>
+    <trackName>Trumpet</trackName>
+    <longName>Trumpet</longName>
+    <shortName>Tpt.</shortName>
+    <traitName type="transposition">C</traitName>
+    <description>Trumpet in C. Nowadays the most common orchestral trumpet.</description>
+    <musicXMLid>brass.trumpet.c</musicXMLid>
+    <clef>G</clef>
+    <barlineSpan>1</barlineSpan>
+    <aPitchRange>54-82</aPitchRange>
+    <pPitchRange>54-85</pPitchRange>
+    <Channel name="open">
+      <program value="56" />
+    </Channel>
+    <Channel name="mute">
+      <program value="59" />
+    </Channel>
+    <genre>orchestra</genre>
+  </Instrument>
+  <Instrument id="bb-trumpet">
+    <family>trumpets</family>
+    <trackName>Trumpet</trackName>
+    <longName>Trumpet</longName>
+    <shortName>Tpt.</shortName>
+    <traitName type="transposition">*B♭</traitName>
+    <description>Trumpet in B♭. Still the most common trumpet in non-orchestral contexts.</description>
+    <musicXMLid>brass.trumpet.bflat</musicXMLid>
+    <clef>G</clef>
+    <barlineSpan>1</barlineSpan>
+    <aPitchRange>52-80</aPitchRange>
+    <pPitchRange>52-85</pPitchRange>
+    <transposeDiatonic>-1</transposeDiatonic>
+    <transposeChromatic>-2</transposeChromatic>
+    <Channel name="open">
+      <program value="56" />
+    </Channel>
+    <Channel name="mute">
+      <program value="59" />
+    </Channel>
+    <genre>common</genre>
+    <genre>popular</genre>
+    <genre>jazz</genre>
+    <genre>orchestra</genre>
+    <genre>concertband</genre>
+    <genre>marching</genre>
+  </Instrument>
+  <Instrument id="bass-trombone">
+    <family>trombones</family>
+    <trackName>Bass Trombone</trackName>
+    <longName>Bass Trombone</longName>
+    <shortName>B. Tbn.</shortName>
+    <description>Bass trombone (pitched in B♭).</description>
+    <musicXMLid>brass.trombone.bass</musicXMLid>
+    <clef>F</clef>
+    <barlineSpan>1</barlineSpan>
+    <aPitchRange>32-65</aPitchRange>
+    <pPitchRange>21-77</pPitchRange>
+    <glissandoStyle>portamento</glissandoStyle>
+    <Channel name="open">
+      <program value="57" />
+    </Channel>
+    <Channel name="mute">
+      <program value="59" />
+    </Channel>
+    <genre>jazz</genre>
+    <genre>orchestra</genre>
+    <genre>concertband</genre>
+    <genre>marching</genre>
+  </Instrument>
+  <Instrument id="tuba">
+    <family>tubas</family>
+    <trackName>Tuba (unspecified)</trackName>
+    <longName>Tuba</longName>
+    <shortName>Tba.</shortName>
+    <description>Orchestral tuba (where the exact type is not specified).</description>
+    <musicXMLid>brass.tuba</musicXMLid>
+    <clef>F</clef>
+    <barlineSpan>1</barlineSpan>
+    <aPitchRange>28-58</aPitchRange>
+    <pPitchRange>22-72</pPitchRange>
+    <Channel>
+      <program value="58" />
+    </Channel>
+    <genre>common</genre>
+    <genre>jazz</genre>
+    <genre>orchestra</genre>
+    <genre>concertband</genre>
+    <genre>marching</genre>
+  </Instrument>
+  <Instrument id="timpani">
+    <family>timpani</family>
+    <trackName>Timpani</trackName>
+    <longName>Timpani</longName>
+    <shortName>Timp.</shortName>
+    <description>Large pitched orchestral drums, also known as kettle drums. Sometimes fitted with a pedal to allow quick changes of tuning.</description>
+    <musicXMLid>drum.timpani</musicXMLid>
+    <clef>F</clef>
+    <barlineSpan>1</barlineSpan>
+    <aPitchRange>38-60</aPitchRange>
+    <pPitchRange>36-62</pPitchRange>
+    <singleNoteDynamics>0</singleNoteDynamics>
+    <glissandoStyle>portamento</glissandoStyle>
+    <Channel>
+      <program value="47" />
+    </Channel>
+    <genre>common</genre>
+    <genre>orchestra</genre>
+    <genre>concertband</genre>
+    <genre>marching</genre>
+  </Instrument>
+  <Instrument id="bass-drum">
+    <family>drums</family>
+    <trackName>Bass Drum</trackName>
+    <longName>Bass Drum</longName>
+    <shortName>BD</shortName>
+    <description>Bass drum.</description>
+    <musicXMLid>drum.bass-drum</musicXMLid>
+    <clef>PERC</clef>
+    <stafftype staffTypePreset="perc1Line">percussion</stafftype>
+    <barlineSpan>1</barlineSpan>
+    <drumset>1</drumset>
+    <singleNoteDynamics>0</singleNoteDynamics>
+    <Drum pitch="36">
+      <head>normal</head>
+      <line>0</line>
+      <voice>0</voice>
+      <name>Concert Bass Drum</name>
+      <stem>1</stem>
+      <shortcut>A</shortcut>
+      <panelRow>0</panelRow>
+      <panelColumn>0</panelColumn>
+    </Drum>
+    <Channel>
+      <controller ctrl="0" value="1" />
+      <program value="48" />
+    </Channel>
+    <genre>common</genre>
+    <genre>orchestra</genre>
+    <genre>concertband</genre>
+    <genre>marching</genre>
+  </Instrument>
+  <Instrument id="tam-tam">
+    <family>unpitched-metal-percussion</family>
+    <trackName>Tam-tam</trackName>
+    <longName>Tam-tam</longName>
+    <shortName>Tam</shortName>
+    <description>Large unpitched gong.</description>
+    <musicXMLid>metal.tamtam</musicXMLid>
+    <clef>PERC</clef>
+    <stafftype staffTypePreset="perc1Line">percussion</stafftype>
+    <barlineSpan>1</barlineSpan>
+    <drumset>1</drumset>
+    <singleNoteDynamics>0</singleNoteDynamics>
+    <Drum pitch="52">
+      <head>normal</head>
+      <line>0</line>
+      <voice>0</voice>
+      <name>Tam-tam</name>
+      <stem>1</stem>
+      <shortcut>A</shortcut>
+      <panelRow>0</panelRow>
+      <panelColumn>0</panelColumn>
+    </Drum>
+    <Channel>
+      <controller ctrl="0" value="1" />
+      <program value="0" />
+    </Channel>
+    <genre>orchestra</genre>
+    <genre>concertband</genre>
+    <genre>marching</genre>
+  </Instrument>
+  <Instrument id="snare-drum">
+    <family>drums</family>
+    <trackName>Snare Drum</trackName>
+    <longName>Snare Drum</longName>
+    <shortName>SD</shortName>
+    <description>Snare drum, also known as side drum.</description>
+    <musicXMLid>drum.snare-drum</musicXMLid>
+    <clef>PERC</clef>
+    <stafftype staffTypePreset="perc1Line">percussion</stafftype>
+    <barlineSpan>1</barlineSpan>
+    <drumset>1</drumset>
+    <singleNoteDynamics>0</singleNoteDynamics>
+    <Drum pitch="37">
+      <head>cross</head>
+      <line>0</line>
+      <voice>0</voice>
+      <name>Side Stick</name>
+      <stem>1</stem>
+      <shortcut>B</shortcut>
+      <panelRow>0</panelRow>
+      <panelColumn>1</panelColumn>
+    </Drum>
+    <Drum pitch="38">
+      <head>normal</head>
+      <line>0</line>
+      <voice>0</voice>
+      <name>Snare</name>
+      <stem>1</stem>
+      <shortcut>A</shortcut>
+      <panelRow>0</panelRow>
+      <panelColumn>0</panelColumn>
+    </Drum>
+    <Channel>
+      <controller ctrl="0" value="1" />
+      <program value="48" />
+    </Channel>
+    <genre>common</genre>
+    <genre>choral</genre>
+    <genre>orchestra</genre>
+    <genre>concertband</genre>
+    <genre>marching</genre>
+  </Instrument>
+  <Instrument id="congas">
+    <family>drums</family>
+    <trackName>Congas</trackName>
+    <longName>Congas</longName>
+    <shortName>Con.</shortName>
+    <description>Congas.</description>
+    <musicXMLid>drum.conga</musicXMLid>
+    <clef>PERC</clef>
+    <stafftype staffTypePreset="perc1Line">percussion</stafftype>
+    <barlineSpan>1</barlineSpan>
+    <drumset>1</drumset>
+    <singleNoteDynamics>0</singleNoteDynamics>
+    <Drum pitch="62">
+      <head>normal</head>
+      <noteheads>
+        <quarter>noteheadXOrnate</quarter>
+        <half>noteheadXOrnate</half>
+        <whole>noteheadXOrnate</whole>
+        <breve>noteheadXOrnate</breve>
+      </noteheads>
+      <line>-1</line>
+      <voice>0</voice>
+      <name>Mute High Conga</name>
+      <stem>1</stem>
+      <shortcut>C</shortcut>
+      <panelRow>0</panelRow>
+      <panelColumn>2</panelColumn>
+    </Drum>
+    <Drum pitch="63">
+      <head>normal</head>
+      <line>-1</line>
+      <voice>0</voice>
+      <name>High Conga</name>
+      <stem>1</stem>
+      <shortcut>B</shortcut>
+      <panelRow>0</panelRow>
+      <panelColumn>1</panelColumn>
+    </Drum>
+    <Drum pitch="64">
+      <head>normal</head>
+      <line>1</line>
+      <voice>0</voice>
+      <name>Low Conga</name>
+      <stem>1</stem>
+      <shortcut>A</shortcut>
+      <panelRow>0</panelRow>
+      <panelColumn>0</panelColumn>
+    </Drum>
+    <Channel>
+      <controller ctrl="0" value="1" />
+      <program value="48" />
+    </Channel>
+    <genre>popular</genre>
+    <genre>jazz</genre>
+    <genre>orchestra</genre>
+    <genre>concertband</genre>
+    <genre>marching</genre>
+  </Instrument>
+  <Instrument id="violins">
+    <family>orchestral-strings</family>
+    <trackName>Violins (section)</trackName>
+    <longName>Violins</longName>
+    <shortName>Vlns.</shortName>
+    <description>Violin section.</description>
+    <musicXMLid>strings.group</musicXMLid>
+    <clef>G</clef>
+    <barlineSpan>1</barlineSpan>
+    <aPitchRange>55-88</aPitchRange>
+    <pPitchRange>55-103</pPitchRange>
+    <glissandoStyle>portamento</glissandoStyle>
+    <Channel name="arco">
+      <controller ctrl="32" value="21" />
+      <program value="48" />
+    </Channel>
+    <Channel name="pizzicato">
+      <controller ctrl="32" value="20" />
+      <program value="45" />
+    </Channel>
+    <Channel name="tremolo">
+      <controller ctrl="32" value="21" />
+      <program value="44" />
+    </Channel>
+    <genre>common</genre>
+    <genre>orchestra</genre>
+  </Instrument>
+  <Instrument id="violas">
+    <family>orchestral-strings</family>
+    <trackName>Violas (section)</trackName>
+    <longName>Violas</longName>
+    <shortName>Vlas.</shortName>
+    <description>Viola section.</description>
+    <musicXMLid>strings.group</musicXMLid>
+    <clef>C3</clef>
+    <barlineSpan>1</barlineSpan>
+    <aPitchRange>48-79</aPitchRange>
+    <pPitchRange>48-93</pPitchRange>
+    <glissandoStyle>portamento</glissandoStyle>
+    <Channel name="arco">
+      <controller ctrl="32" value="31" />
+      <program value="48" />
+    </Channel>
+    <Channel name="pizzicato">
+      <controller ctrl="32" value="30" />
+      <program value="45" />
+    </Channel>
+    <Channel name="tremolo">
+      <controller ctrl="32" value="31" />
+      <program value="44" />
+    </Channel>
+    <genre>common</genre>
+    <genre>orchestra</genre>
+  </Instrument>
+  <Instrument id="violoncellos">
+    <family>orchestral-strings</family>
+    <trackName>Violoncellos (section)</trackName>
+    <longName>Violoncellos</longName>
+    <shortName>Vcs.</shortName>
+    <description>Violoncello section.</description>
+    <musicXMLid>strings.group</musicXMLid>
+    <clef>F</clef>
+    <barlineSpan>1</barlineSpan>
+    <aPitchRange>36-67</aPitchRange>
+    <pPitchRange>36-90</pPitchRange>
+    <glissandoStyle>portamento</glissandoStyle>
+    <Channel name="arco">
+      <controller ctrl="32" value="41" />
+      <program value="48" />
+    </Channel>
+    <Channel name="pizzicato">
+      <controller ctrl="32" value="40" />
+      <program value="45" />
+    </Channel>
+    <Channel name="tremolo">
+      <controller ctrl="32" value="41" />
+      <program value="44" />
+    </Channel>
+    <genre>common</genre>
+    <genre>orchestra</genre>
+  </Instrument>
+  <Instrument id="contrabasses">
+    <family>orchestral-strings</family>
+    <trackName>Contrabasses (section)</trackName>
+    <longName>Contrabasses</longName>
+    <shortName>Cbs.</shortName>
+    <description>Contrabass (double bass) section.</description>
+    <musicXMLid>strings.group</musicXMLid>
+    <transposingClef>F</transposingClef>
+    <concertClef>F8vb</concertClef>
+    <barlineSpan>1</barlineSpan>
+    <aPitchRange>28-62</aPitchRange>
+    <pPitchRange>24-67</pPitchRange>
+    <transposeDiatonic>-7</transposeDiatonic>
+    <transposeChromatic>-12</transposeChromatic>
+    <glissandoStyle>portamento</glissandoStyle>
+    <Channel name="arco">
+      <controller ctrl="32" value="51" />
+      <program value="48" />
+    </Channel>
+    <Channel name="pizzicato">
+      <controller ctrl="32" value="50" />
+      <program value="45" />
+    </Channel>
+    <Channel name="tremolo">
+      <controller ctrl="32" value="51" />
+      <program value="44" />
+    </Channel>
+    <genre>common</genre>
+    <genre>orchestra</genre>
+  </Instrument>
+  <Instrument id="voice">
+    <family>voices</family>
+    <trackName>Voice</trackName>
+    <longName>Voice</longName>
+    <shortName>Vo.</shortName>
+    <description>Voice (unspecified type).</description>
+    <musicXMLid>voice.vocals</musicXMLid>
+    <clef>G</clef>
+    <aPitchRange>41-79</aPitchRange>
+    <pPitchRange>38-84</pPitchRange>
+    <glissandoStyle>portamento</glissandoStyle>
+    <Channel>
+      <program value="52" />
+    </Channel>
+    <genre>common</genre>
+    <genre>jazz</genre>
+    <genre>choral</genre>
+  </Instrument>
+  <Instrument id="tubular-bells">
+    <family>pitched-metal-percussion</family>
+    <trackName>Chimes</trackName>
+    <longName>Chimes</longName>
+    <shortName>Cme.</shortName>
+    <description>Tubular bells (British English), or chimes (American English).</description>
+    <musicXMLid>pitched-percussion.tubular-bells</musicXMLid>
+    <clef>G</clef>
+    <barlineSpan>1</barlineSpan>
+    <aPitchRange>60-79</aPitchRange>
+    <pPitchRange>53-79</pPitchRange>
+    <singleNoteDynamics>0</singleNoteDynamics>
+    <Channel>
+      <program value="14" />
+    </Channel>
+    <genre>common</genre>
+    <genre>orchestra</genre>
+    <genre>concertband</genre>
+  </Instrument>
+  <Instrument id="glockenspiel">
+    <family>keyboard-percussion</family>
+    <trackName>Glockenspiel</trackName>
+    <longName>Glockenspiel</longName>
+    <shortName>Glock.</shortName>
+    <description>Tuned metal bars arranged like piano keys. Played with mallets. Sounds two octaves higher than written.</description>
+    <musicXMLid>pitched-percussion.glockenspiel</musicXMLid>
+    <transposingClef>G</transposingClef>
+    <concertClef>G15ma</concertClef>
+    <barlineSpan>1</barlineSpan>
+    <aPitchRange>79-108</aPitchRange>
+    <pPitchRange>76-108</pPitchRange>
+    <singleNoteDynamics>0</singleNoteDynamics>
+    <transposeDiatonic>14</transposeDiatonic>
+    <transposeChromatic>24</transposeChromatic>
+    <Channel>
+      <program value="9" />
+    </Channel>
+    <genre>common</genre>
+    <genre>jazz</genre>
+    <genre>orchestra</genre>
+    <genre>concertband</genre>
+    <genre>marching</genre>
+    <genre>classroom</genre>
+  </Instrument>
+  <Instrument id="xylophone">
+    <family>keyboard-percussion</family>
+    <trackName>Xylophone</trackName>
+    <longName>Xylophone</longName>
+    <shortName>Xyl.</shortName>
+    <description>Tuned wooden bars arranged like piano keys, sometimes with resonator tubes below. Played with mallets. Sounds an octave higher than written.</description>
+    <musicXMLid>pitched-percussion.xylophone</musicXMLid>
+    <transposingClef>G</transposingClef>
+    <concertClef>G8va</concertClef>
+    <barlineSpan>1</barlineSpan>
+    <aPitchRange>65-96</aPitchRange>
+    <pPitchRange>60-108</pPitchRange>
+    <singleNoteDynamics>0</singleNoteDynamics>
+    <transposeDiatonic>7</transposeDiatonic>
+    <transposeChromatic>12</transposeChromatic>
+    <Channel>
+      <program value="13" />
+    </Channel>
+    <genre>common</genre>
+    <genre>jazz</genre>
+    <genre>orchestra</genre>
+    <genre>concertband</genre>
+    <genre>marching</genre>
+    <genre>classroom</genre>
+  </Instrument>
+  <Instrument id="vibraphone">
+    <family>keyboard-percussion</family>
+    <trackName>Vibraphone</trackName>
+    <longName>Vibraphone</longName>
+    <shortName>Vib.</shortName>
+    <description>Tuned aluminium bars arranged like piano keys, with resonator tubes and a sustain pedal. Some have variable-speed electric motors that rapidly open and close the resonators to create tremolo.</description>
+    <musicXMLid>pitched-percussion.vibraphone</musicXMLid>
+    <clef>G</clef>
+    <barlineSpan>1</barlineSpan>
+    <aPitchRange>53-89</aPitchRange>
+    <pPitchRange>48-96</pPitchRange>
+    <singleNoteDynamics>0</singleNoteDynamics>
+    <Channel>
+      <program value="11" />
+    </Channel>
+    <genre>common</genre>
+    <genre>jazz</genre>
+    <genre>orchestra</genre>
+    <genre>concertband</genre>
+    <genre>marching</genre>
+  </Instrument>
+  <Instrument id="cymbal">
+    <family>unpitched-metal-percussion</family>
+    <trackName>Hand Cymbals</trackName>
+    <longName>Cymbals</longName>
+    <shortName>Cym.</shortName>
+    <description>Hand Cymbals.</description>
+    <musicXMLid>metal.cymbal.crash</musicXMLid>
+    <clef>PERC</clef>
+    <stafftype staffTypePreset="perc1Line">percussion</stafftype>
+    <barlineSpan>1</barlineSpan>
+    <drumset>1</drumset>
+    <singleNoteDynamics>0</singleNoteDynamics>
+    <Drum pitch="57">
+      <head>normal</head>
+      <line>0</line>
+      <voice>0</voice>
+      <name>Hand Cymbals</name>
+      <stem>1</stem>
+      <shortcut>A</shortcut>
+      <panelRow>0</panelRow>
+      <panelColumn>0</panelColumn>
+    </Drum>
+    <Channel>
+      <controller ctrl="0" value="1" />
+      <program value="48" />
+    </Channel>
+    <genre>common</genre>
+    <genre>orchestra</genre>
+    <genre>concertband</genre>
+    <genre>marching</genre>
+    <genre>classroom</genre>
+  </Instrument>
+  <Instrument id="crash-cymbal">
+    <family>unpitched-metal-percussion</family>
+    <trackName>Suspended Cymbal</trackName>
+    <longName>Suspended Cymbal</longName>
+    <shortName>Sus. Cym.</shortName>
+    <description>Suspended Cymbal.</description>
+    <musicXMLid>metal.cymbal.crash</musicXMLid>
+    <clef>PERC</clef>
+    <stafftype staffTypePreset="perc1Line">percussion</stafftype>
+    <barlineSpan>1</barlineSpan>
+    <drumset>1</drumset>
+    <singleNoteDynamics>0</singleNoteDynamics>
+    <Drum pitch="57">
+      <head>normal</head>
+      <line>0</line>
+      <voice>0</voice>
+      <name>Suspended Cymbal</name>
+      <stem>1</stem>
+      <shortcut>A</shortcut>
+      <panelRow>0</panelRow>
+      <panelColumn>0</panelColumn>
+    </Drum>
+    <Channel>
+      <controller ctrl="0" value="1" />
+      <program value="48" />
+    </Channel>
+    <genre>common</genre>
+    <genre>orchestra</genre>
+    <genre>concertband</genre>
+    <genre>marching</genre>
+    <genre>classroom</genre>
+  </Instrument>
+  <Instrument id="mark-tree">
+    <family>unpitched-metal-percussion</family>
+    <trackName>Mark Tree</trackName>
+    <longName>Mark Tree</longName>
+    <shortName>Mk. Tr.</shortName>
+    <description>Chimes hung from a horizontal bar in order of pitch. The pitches are indefinite.</description>
+    <musicXMLid>metal.bells.mark-tree</musicXMLid>
+    <clef>PERC</clef>
+    <stafftype staffTypePreset="perc1Line">percussion</stafftype>
+    <barlineSpan>1</barlineSpan>
+    <drumset>1</drumset>
+    <singleNoteDynamics>0</singleNoteDynamics>
+    <Drum pitch="84">
+      <head>normal</head>
+      <line>0</line>
+      <voice>0</voice>
+      <name>Glissando Down</name>
+      <stem>1</stem>
+      <shortcut>A</shortcut>
+      <panelRow>0</panelRow>
+      <panelColumn>0</panelColumn>
+    </Drum>
+    <Channel>
+      <controller ctrl="0" value="1" />
+      <program value="0" />
+    </Channel>
+    <genre>world</genre>
+  </Instrument>
+  <Instrument id="metal-wind-chimes">
+    <family>unpitched-metal-percussion</family>
+    <trackName>Metal Wind Chimes</trackName>
+    <longName>Metal Wind Chimes</longName>
+    <shortName>Met. Wn Ch.</shortName>
+    <description>Metal wind chimes.</description>
+    <musicXMLid>metal.bells.wind-chimes</musicXMLid>
+    <clef>PERC</clef>
+    <stafftype staffTypePreset="perc1Line">percussion</stafftype>
+    <barlineSpan>1</barlineSpan>
+    <drumset>1</drumset>
+    <singleNoteDynamics>0</singleNoteDynamics>
+    <Drum pitch="84">
+      <head>normal</head>
+      <line>0</line>
+      <voice>0</voice>
+      <name>Metal Wind Chimes</name>
+      <stem>1</stem>
+      <shortcut>A</shortcut>
+      <panelRow>0</panelRow>
+      <panelColumn>0</panelColumn>
+    </Drum>
+    <Channel>
+      <controller ctrl="0" value="1" />
+      <program value="0" />
+    </Channel>
+    <genre>orchestra</genre>
+    <genre>concertband</genre>
+    <genre>marching</genre>
+  </Instrument>
+  <Instrument id="vibraslap">
+    <family>other-percussion</family>
+    <trackName>Vibraslap</trackName>
+    <longName>Vibraslap</longName>
+    <shortName>Vibslp.</shortName>
+    <description>Vibraslap.</description>
+    <musicXMLid>rattle.vibraslap</musicXMLid>
+    <clef>PERC</clef>
+    <stafftype staffTypePreset="perc1Line">percussion</stafftype>
+    <barlineSpan>1</barlineSpan>
+    <drumset>1</drumset>
+    <singleNoteDynamics>0</singleNoteDynamics>
+    <Drum pitch="58">
+      <head>normal</head>
+      <line>0</line>
+      <voice>0</voice>
+      <name>Vibraslap</name>
+      <stem>1</stem>
+      <shortcut>A</shortcut>
+      <panelRow>0</panelRow>
+      <panelColumn>0</panelColumn>
+    </Drum>
+    <Channel>
+      <controller ctrl="0" value="1" />
+      <program value="0" />
+    </Channel>
+    <genre>concertband</genre>
+    <genre>classroom</genre>
+  </Instrument>
+  <Instrument id="electric-guitar">
+    <family>guitars</family>
+    <trackName>Electric Guitar</trackName>
+    <longName>Electric Guitar</longName>
+    <shortName>El. Guit.</shortName>
+    <description>Solid-body guitar with electrically amplified strings (staff notation, with 8va bassa treble clef).</description>
+    <musicXMLid>pluck.guitar.electric</musicXMLid>
+    <StringData>
+      <frets>24</frets>
+      <string>40</string>
+      <string>45</string>
+      <string>50</string>
+      <string>55</string>
+      <string>59</string>
+      <string>64</string>
+    </StringData>
+    <clef>G8vb</clef>
+    <barlineSpan>1</barlineSpan>
+    <aPitchRange>40-86</aPitchRange>
+    <pPitchRange>40-88</pPitchRange>
+    <singleNoteDynamics>0</singleNoteDynamics>
+    <glissandoStyle>portamento</glissandoStyle>
+    <Channel name="open">
+      <program value="27" />
+    </Channel>
+    <Channel name="mute">
+      <program value="28" />
+    </Channel>
+    <Channel name="jazz">
+      <program value="26" />
+    </Channel>
+    <Channel name="harmonics">
+      <program value="31" />
+    </Channel>
+    <Channel name="distortion">
+      <program value="30" />
+    </Channel>
+    <Channel name="overdriven">
+      <program value="29" />
+    </Channel>
+    <genre>common</genre>
+    <genre>popular</genre>
+    <genre>jazz</genre>
+    <genre>marching</genre>
+  </Instrument>
+  <Instrument id="bb-piccolo-trumpet">
+    <family>trumpets</family>
+    <trackName>Piccolo Trumpet</trackName>
+    <longName>Piccolo Trumpet</longName>
+    <shortName>P. Tpt.</shortName>
+    <traitName type="transposition">*B♭</traitName>
+    <description>Piccolo trumpet in B♭.</description>
+    <musicXMLid>brass.trumpet.piccolo</musicXMLid>
+    <clef>G</clef>
+    <barlineSpan>1</barlineSpan>
+    <aPitchRange>59-86</aPitchRange>
+    <pPitchRange>59-89</pPitchRange>
+    <transposeDiatonic>6</transposeDiatonic>
+    <transposeChromatic>10</transposeChromatic>
+    <Channel name="open">
+      <program value="56" />
+    </Channel>
+    <Channel name="mute">
+      <program value="59" />
+    </Channel>
+  </Instrument>
+  <Instrument id="flugelhorn">
+    <family>flugelhorns</family>
+    <trackName>Flugelhorn</trackName>
+    <longName>Flugelhorn</longName>
+    <shortName>Flghn.</shortName>
+    <description>Flugelhorn in B♭.</description>
+    <musicXMLid>brass.flugelhorn</musicXMLid>
+    <clef>G</clef>
+    <barlineSpan>1</barlineSpan>
+    <aPitchRange>52-79</aPitchRange>
+    <pPitchRange>52-82</pPitchRange>
+    <transposeDiatonic>-1</transposeDiatonic>
+    <transposeChromatic>-2</transposeChromatic>
+    <Channel name="open">
+      <program value="56" />
+    </Channel>
+    <Channel name="mute">
+      <program value="59" />
+    </Channel>
+    <genre>jazz</genre>
+    <genre>concertband</genre>
+    <genre>marching</genre>
+  </Instrument>
+  <Instrument id="electric-piano">
+    <family>keyboards</family>
+    <trackName>Electric Piano</trackName>
+    <longName>Electric Piano</longName>
+    <shortName>El. Pno.</shortName>
+    <description>Piano with electrically amplified strings, reeds, or tuning forks. (Or a digital piano configured to sound like an electric piano.)</description>
+    <musicXMLid>keyboard.piano.electric</musicXMLid>
+    <staves>2</staves>
+    <clef>G</clef>
+    <bracket>1</bracket>
+    <bracketSpan>2</bracketSpan>
+    <barlineSpan>2</barlineSpan>
+    <clef staff="2">F</clef>
+    <aPitchRange>21-108</aPitchRange>
+    <pPitchRange>21-108</pPitchRange>
+    <singleNoteDynamics>0</singleNoteDynamics>
+    <Channel>
+      <program value="4" />
+    </Channel>
+    <genre>popular</genre>
+    <genre>jazz</genre>
+  </Instrument>
+  <Instrument id="flute">
+    <family>flutes</family>
+    <trackName>Flute</trackName>
+    <longName>Flute</longName>
+    <shortName>Fl.</shortName>
+    <description>Standard concert flute in C.</description>
+    <musicXMLid>wind.flutes.flute</musicXMLid>
+    <clef>G</clef>
+    <barlineSpan>1</barlineSpan>
+    <aPitchRange>60-93</aPitchRange>
+    <pPitchRange>59-98</pPitchRange>
+    <Channel>
+      <program value="73" />
+    </Channel>
+    <Articulation>
+      <velocity>100</velocity>
+      <gateTime>95</gateTime>
+    </Articulation>
+    <genre>common</genre>
+    <genre>popular</genre>
+    <genre>jazz</genre>
+    <genre>orchestra</genre>
+    <genre>concertband</genre>
+    <genre>marching</genre>
+  </Instrument>
+  <Instrument id="piccolo">
+    <family>flutes</family>
+    <trackName>Piccolo</trackName>
+    <longName>Piccolo</longName>
+    <shortName>Picc.</shortName>
+    <traitName type="transposition">*(C)</traitName>
+    <description>Standard concert piccolo in C.</description>
+    <musicXMLid>wind.flutes.flute.piccolo</musicXMLid>
+    <transposingClef>G</transposingClef>
+    <concertClef>G8va</concertClef>
+    <barlineSpan>1</barlineSpan>
+    <aPitchRange>74-105</aPitchRange>
+    <pPitchRange>74-108</pPitchRange>
+    <transposeDiatonic>7</transposeDiatonic>
+    <transposeChromatic>12</transposeChromatic>
+    <Channel>
+      <program value="72" />
+    </Channel>
+    <genre>common</genre>
+    <genre>jazz</genre>
+    <genre>orchestra</genre>
+    <genre>concertband</genre>
+    <genre>marching</genre>
+  </Instrument>
+  <Instrument id="bb-clarinet">
+    <family>clarinets</family>
+    <trackName>Clarinet</trackName>
+    <longName>Clarinet</longName>
+    <shortName>Cl.</shortName>
+    <traitName type="transposition">*B♭</traitName>
+    <description>Soprano clarinet in B♭. One of the standard orchestral clarinets.</description>
+    <musicXMLid>wind.reed.clarinet.bflat</musicXMLid>
+    <clef>G</clef>
+    <barlineSpan>1</barlineSpan>
+    <aPitchRange>50-89</aPitchRange>
+    <pPitchRange>50-94</pPitchRange>
+    <transposeDiatonic>-1</transposeDiatonic>
+    <transposeChromatic>-2</transposeChromatic>
+    <Channel>
+      <program value="71" />
+    </Channel>
+    <genre>common</genre>
+    <genre>jazz</genre>
+    <genre>orchestra</genre>
+    <genre>concertband</genre>
+    <genre>marching</genre>
+  </Instrument>
+  <Instrument id="bassoon">
+    <family>bassoons</family>
+    <trackName>Bassoon</trackName>
+    <longName>Bassoon</longName>
+    <shortName>Bsn.</shortName>
+    <description>Standard concert bassoon.</description>
+    <musicXMLid>wind.reed.bassoon</musicXMLid>
+    <clef>F</clef>
+    <barlineSpan>1</barlineSpan>
+    <aPitchRange>34-69</aPitchRange>
+    <pPitchRange>34-76</pPitchRange>
+    <Channel>
+      <program value="70" />
+    </Channel>
+    <genre>common</genre>
+    <genre>orchestra</genre>
+    <genre>concertband</genre>
+  </Instrument>
+  <Instrument id="horn">
+    <family>horns</family>
+    <trackName>Horn</trackName>
+    <longName>Horn</longName>
+    <shortName>Hn.</shortName>
+    <traitName type="transposition">*F</traitName>
+    <description>Horn in F. The most common modern orchestral horn.</description>
+    <musicXMLid>brass.french-horn</musicXMLid>
+    <clef>G</clef>
+    <barlineSpan>1</barlineSpan>
+    <aPitchRange>41-69</aPitchRange>
+    <pPitchRange>31-77</pPitchRange>
+    <transposeDiatonic>-4</transposeDiatonic>
+    <transposeChromatic>-7</transposeChromatic>
+    <Channel name="open">
+      <program value="60" />
+    </Channel>
+    <Channel name="mute">
+      <program value="59" />
+    </Channel>
+    <genre>common</genre>
+    <genre>orchestra</genre>
+    <genre>concertband</genre>
+    <genre>marching</genre>
+  </Instrument>
+  <Instrument id="trombone">
+    <family>trombones</family>
+    <trackName>Trombone</trackName>
+    <longName>Trombone</longName>
+    <shortName>Tbn.</shortName>
+    <description>Orchestral trombone (either tenor or bass; this is often not explicitly specified in scores).</description>
+    <musicXMLid>brass.trombone</musicXMLid>
+    <clef>F</clef>
+    <barlineSpan>1</barlineSpan>
+    <aPitchRange>40-71</aPitchRange>
+    <pPitchRange>36-74</pPitchRange>
+    <glissandoStyle>portamento</glissandoStyle>
+    <Channel name="open">
+      <program value="57" />
+    </Channel>
+    <Channel name="mute">
+      <program value="59" />
+    </Channel>
+    <genre>common</genre>
+    <genre>popular</genre>
+    <genre>jazz</genre>
+    <genre>orchestra</genre>
+    <genre>concertband</genre>
+    <genre>marching</genre>
+  </Instrument>
+  <Instrument id="harp">
+    <family>harps</family>
+    <trackName>Harp</trackName>
+    <longName>Harp</longName>
+    <shortName>Hrp.</shortName>
+    <description>Harp.</description>
+    <musicXMLid>pluck.harp</musicXMLid>
+    <staves>2</staves>
+    <clef>G</clef>
+    <bracket>1</bracket>
+    <bracketSpan>2</bracketSpan>
+    <barlineSpan>2</barlineSpan>
+    <clef staff="2">F</clef>
+    <aPitchRange>23-104</aPitchRange>
+    <pPitchRange>23-104</pPitchRange>
+    <singleNoteDynamics>0</singleNoteDynamics>
+    <glissandoStyle>diatonic</glissandoStyle>
+    <Channel>
+      <program value="46" />
+    </Channel>
+    <Channel name="staccato">
+      <program value="45" />
+    </Channel>
+    <Channel name="flageoletti">
+      <program value="11" />
+    </Channel>
+    <genre>common</genre>
+    <genre>orchestra</genre>
+  </Instrument>
+  <Instrument id="piano">
+    <family>keyboards</family>
+    <trackName>Piano</trackName>
+    <longName>Piano</longName>
+    <shortName>Pno.</shortName>
+    <description>Upright or grand pianoforte. Strikes strings with a hammer, enabling a large dynamic range. Notes can be sustained via a pedal.</description>
+    <musicXMLid>keyboard.piano</musicXMLid>
+    <staves>2</staves>
+    <clef>G</clef>
+    <bracket>1</bracket>
+    <bracketSpan>2</bracketSpan>
+    <barlineSpan>2</barlineSpan>
+    <clef staff="2">F</clef>
+    <aPitchRange>21-108</aPitchRange>
+    <pPitchRange>21-108</pPitchRange>
+    <singleNoteDynamics>0</singleNoteDynamics>
+    <Channel>
+      <program value="0" />
+    </Channel>
+    <Articulation>
+      <velocity>100</velocity>
+      <gateTime>95</gateTime>
+    </Articulation>
+    <genre>common</genre>
+    <genre>popular</genre>
+    <genre>jazz</genre>
+    <genre>choral</genre>
+    <genre>orchestra</genre>
+    <genre>classroom</genre>
+  </Instrument>
+  <Instrument id="bass-clarinet">
+    <trackName>Bass Clarinet</trackName>
+    <longName>Bass Clarinet</longName>
+    <shortName>B. Cl.</shortName>
+    <transposeDiatonic>-8</transposeDiatonic>
+    <transposeChromatic>-14</transposeChromatic>
+    <musicXMLid>wind.reed.clarinet.bass</musicXMLid>
+    <clef>G</clef>
+    <Channel>
+      <program value="71" />
+    </Channel>
+  </Instrument>
+  <Instrument id="english-horn">
+    <trackName>English Horn</trackName>
+    <longName>English Horn</longName>
+    <shortName>E. Hn.</shortName>
+    <transposeDiatonic>-4</transposeDiatonic>
+    <transposeChromatic>-7</transposeChromatic>
+    <musicXMLid>wind.reed.english-horn</musicXMLid>
+    <clef>G</clef>
+    <Channel>
+      <program value="69" />
+    </Channel>
+  </Instrument>
+  <Instrument id="tambourine">
+    <family>drums</family>
+    <trackName>Tambourine</trackName>
+    <longName>Tambourine</longName>
+    <shortName>Tamb.</shortName>
+    <description>Project tambourine definition; General MIDI percussion note 54.</description>
+    <musicXMLid>drum.tambourine</musicXMLid>
+    <clef>PERC</clef>
+    <stafftype staffTypePreset="perc1Line">percussion</stafftype>
+    <barlineSpan>1</barlineSpan>
+    <drumset>1</drumset>
+    <singleNoteDynamics>0</singleNoteDynamics>
+    <Drum pitch="54">
+      <head>normal</head>
+      <line>0</line>
+      <voice>0</voice>
+      <name>Tambourine</name>
+      <stem>1</stem>
+      <shortcut>A</shortcut>
+      <panelRow>0</panelRow>
+      <panelColumn>0</panelColumn>
+    </Drum>
+    <Channel>
+      <controller ctrl="0" value="1" />
+      <program value="48" />
+    </Channel>
+    <genre>common</genre>
+    <genre>orchestra</genre>
+    <genre>concertband</genre>
+    <genre>marching</genre>
+    <genre>classroom</genre>
+  </Instrument>
+</museScore>

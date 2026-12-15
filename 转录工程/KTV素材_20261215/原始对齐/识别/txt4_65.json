@@ -1,0 +1,129 @@
+{
+
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 4
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "ggml-large-v3-turbo.bin",
+		"language": "ja",
+		"translate": false
+	},
+	"result": {
+		"language": "ja"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,020"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4020
+			},
+			"text": "It's to me",
+			"tokens": [
+				{
+					"text": "[_BEG_]",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:00,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 0
+					},
+					"id": 50365,
+					"p": 0.969951,
+					"t_dtw": -1
+				},
+				{
+					"text": "It",
+					"timestamps": {
+						"from": "00:00:00,000",
+						"to": "00:00:01,000"
+					},
+					"offsets": {
+						"from": 0,
+						"to": 1000
+					},
+					"id": 3522,
+					"p": 0.109265,
+					"t_dtw": 30
+				},
+				{
+					"text": "'s",
+					"timestamps": {
+						"from": "00:00:01,000",
+						"to": "00:00:02,000"
+					},
+					"offsets": {
+						"from": 1000,
+						"to": 2000
+					},
+					"id": 311,
+					"p": 0.929666,
+					"t_dtw": 44
+				},
+				{
+					"text": " to",
+					"timestamps": {
+						"from": "00:00:02,000",
+						"to": "00:00:03,000"
+					},
+					"offsets": {
+						"from": 2000,
+						"to": 3000
+					},
+					"id": 281,
+					"p": 0.12377,
+					"t_dtw": 88
+				},
+				{
+					"text": " me",
+					"timestamps": {
+						"from": "00:00:03,000",
+						"to": "00:00:04,000"
+					},
+					"offsets": {
+						"from": 3000,
+						"to": 4000
+					},
+					"id": 385,
+					"p": 0.717963,
+					"t_dtw": 110
+				},
+				{
+					"text": "[_TT_201]",
+					"timestamps": {
+						"from": "00:00:04,020",
+						"to": "00:00:04,020"
+					},
+					"offsets": {
+						"from": 4020,
+						"to": 4020
+					},
+					"id": 50566,
+					"p": 0.743936,
+					"t_dtw": -1
+				}
+			]
+		}
+	]
+}

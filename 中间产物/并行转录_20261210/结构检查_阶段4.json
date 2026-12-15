@@ -1,0 +1,205 @@
+[
+  {
+    "file": "05_第1至263小节_并行转录预览.musicxml",
+    "parts": 32,
+    "measures": 263,
+    "all_parts_same_length": true,
+    "pitched_noteheads": 11683,
+    "playback_only_notes": 0,
+    "source_pitched_noteheads": 11683,
+    "rest_events": 7380,
+    "forward_spans": 16,
+    "structure_issues": [],
+    "tie_audit_flags": [
+      [
+        "cl1",
+        263,
+        "1",
+        "A0/4",
+        "start without stop"
+      ],
+      [
+        "cl2",
+        263,
+        "1",
+        "A0/4",
+        "start without stop"
+      ],
+      [
+        "hn12",
+        263,
+        "1",
+        "D0/5",
+        "start without stop"
+      ],
+      [
+        "hn34",
+        263,
+        "1",
+        "D0/5",
+        "start without stop"
+      ],
+      [
+        "v1",
+        263,
+        "1",
+        "C0/6",
+        "start without stop"
+      ],
+      [
+        "v2",
+        263,
+        "1",
+        "C0/6",
+        "start without stop"
+      ],
+      [
+        "va",
+        263,
+        "1",
+        "G0/4",
+        "start without stop"
+      ],
+      [
+        "vc",
+        263,
+        "1",
+        "G0/4",
+        "start without stop"
+      ]
+    ]
+  },
+  {
+    "file": "06_SSS_full_m155_preview.musicxml",
+    "parts": 27,
+    "measures": 155,
+    "all_parts_same_length": true,
+    "pitched_noteheads": 8289,
+    "playback_only_notes": 0,
+    "source_pitched_noteheads": 8289,
+    "rest_events": 3651,
+    "forward_spans": 17,
+    "structure_issues": [],
+    "tie_audit_flags": [
+      [
+        "pic",
+        155,
+        "1",
+        "G0/5",
+        "start without stop"
+      ],
+      [
+        "fl",
+        155,
+        "1",
+        "G0/6",
+        "start without stop"
+      ],
+      [
+        "ob",
+        155,
+        "1",
+        "G0/5",
+        "start without stop"
+      ],
+      [
+        "cl",
+        155,
+        "1",
+        "A0/5",
+        "start without stop"
+      ],
+      [
+        "tr1",
+        155,
+        "1",
+        "A0/5",
+        "start without stop"
+      ],
+      [
+        "tr23",
+        155,
+        "1",
+        "C0/5",
+        "start without stop"
+      ],
+      [
+        "tr23",
+        155,
+        "1",
+        "D1/5",
+        "start without stop"
+      ],
+      [
+        "tb",
+        155,
+        "1",
+        "D0/4",
+        "start without stop"
+      ],
+      [
+        "tb",
+        155,
+        "1",
+        "G0/4",
+        "start without stop"
+      ],
+      [
+        "bt",
+        155,
+        "1",
+        "G0/2",
+        "start without stop"
+      ],
+      [
+        "tu",
+        155,
+        "1",
+        "G0/1",
+        "start without stop"
+      ],
+      [
+        "gt",
+        155,
+        "1",
+        "B0/4",
+        "start without stop"
+      ],
+      [
+        "vo2",
+        155,
+        "1",
+        "B0/4",
+        "start without stop"
+      ],
+      [
+        "v1",
+        155,
+        "1",
+        "G0/6",
+        "start without stop"
+      ],
+      [
+        "v2",
+        155,
+        "1",
+        "B0/5",
+        "start without stop"
+      ],
+      [
+        "va",
+        155,
+        "1",
+        "G0/5",
+        "start without stop"
+      ],
+      [
+        "cb",
+        155,
+        "1",
+        "G0/2",
+        "start without stop"
+      ]
+    ]
+  }
+]

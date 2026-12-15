@@ -1,0 +1,85 @@
+[
+ {
+  "id": 1,
+  "audio_file": "wi(l)d-screen baroque.mp3",
+  "volume": "劇場版 少女☆歌劇 レヴュースタァライト 劇中歌アルバムVol.2",
+  "audio_duration_s": 260.813375,
+  "audio_sha256": "033fdaec98ed8eee452705b750e26a286dee867dea465e7ec7a5a48b7b756344",
+  "original_hash_field": "033fdaec98ed8eee452705b750e26a286dee867dea465e7ec7a5a48b7b756344",
+  "score_file": "01_wild-screen-baroque.mscz",
+  "score_sha256": "6fa0dd11f61c6fddd3a58fc89c322dd9e9cec4a3a26b7b8d8ce413aced4b4c1e",
+  "tracks": {
+   "23": "Vocal（大場 なな）"
+  }
+ },
+ {
+  "id": 2,
+  "audio_file": "わがままハイウェイ.mp3",
+  "volume": "劇場版 少女☆歌劇 レヴュースタァライト 劇中歌アルバムVol.1",
+  "audio_duration_s": 486.2,
+  "audio_sha256": "00ac7bf19a5e6cf10735e55ae4d9137a1e0ee824a25110802977cc10ef1bd6e3",
+  "original_hash_field": "00ac7bf19a5e6cf10735e55ae4d9137a1e0ee824a25110802977cc10ef1bd6e3",
+  "score_file": "02_wagamama-highway.mscz",
+  "score_sha256": "fd4e656323207edc0c1a239ff228594fee8a2169a416f25fdcc1b46848f5725c",
+  "tracks": {
+   "23": "Vocal 1（花柳 香子）",
+   "24": "Vocal 2（石動 双葉）"
+  }
+ },
+ {
+  "id": 3,
+  "audio_file": "MEDAL SUZDAL PANIC◎○●.mp3",
+  "volume": "劇場版 少女☆歌劇 レヴュースタァライト 劇中歌アルバムVol.1",
+  "audio_duration_s": 510.2,
+  "audio_sha256": "553195cb06353e8397c6b394a56ac7178dd673e980de5ba8d140f609e2ed6c49",
+  "original_hash_field": "553195cb06353e8397c6b394a56ac7178dd673e980de5ba8d140f609e2ed6c49",
+  "score_file": "03_medal-suzdal-panic.mscz",
+  "score_sha256": "de3dacdf80697a17774479ee4342d0e2924b5ca39c4b12299a11b281dcb62efe",
+  "tracks": {
+   "22": "露崎まひる",
+   "23": "神楽ひかり"
+  }
+ },
+ {
+  "id": 4,
+  "audio_file": "ペン_力_刀.mp3",
+  "volume": "劇場版 少女☆歌劇 レヴュースタァライト 劇中歌アルバムVol.2",
+  "audio_duration_s": 596.7466875,
+  "audio_sha256": "88351054bdafef218f72c58958d632f72f06383d1614e5f232b17d9e90b80d93",
+  "original_hash_field": "88351054bdafef218f72c58958d632f72f06383d1614e5f232b17d9e90b80d93",
+  "score_file": "04_pen-chikara-katana.mscz",
+  "score_sha256": "7c3c6344c6fcdd031eda034f74f982fb4891dd409781e9f129f4e0c899ac38f1",
+  "tracks": {
+   "22": "Vocal 1（星見純那）",
+   "23": "Vocal 2（大場なな）"
+  }
+ },
+ {
+  "id": 5,
+  "audio_file": "美しき人 或いは其れは.mp3",
+  "volume": "劇場版 少女☆歌劇 レヴュースタァライト 劇中歌アルバムVol.1",
+  "audio_duration_s": 651.773375,
+  "audio_sha256": "535cf69917d2f23a22f7addeeafc531772d967cae1d2c71a562e42cda5f2cd09",
+  "original_hash_field": "535cf69917d2f23a22f7addeeafc531772d967cae1d2c71a562e42cda5f2cd09",
+  "score_file": "05_utsukushiki-hito.mscz",
+  "score_sha256": "72fc5c298a2dcedcb7869e63b68dae3a0aa6f37f77d4f524b6d6ef21b1cf81eb",
+  "tracks": {
+   "28": "Vocal 1（天堂真矢）",
+   "29": "Vocal 2（西條クロディーヌ）"
+  }
+ },
+ {
+  "id": 6,
+  "audio_file": "スーパー スタァ スペクタクル.mp3",
+  "volume": "劇場版 少女☆歌劇 レヴュースタァライト 劇中歌アルバムVol.2",
+  "audio_duration_s": 531.16,
+  "audio_sha256": "0c98232bc09c407b633774e097074075c10ad99fc6440dfedb4317be0dacd6d8",
+  "original_hash_field": "0c98232bc09c407b633774e097074075c10ad99fc6440dfedb4317be0dacd6d8",
+  "score_file": "06_super-star-spectacle.mscz",
+  "score_sha256": "d776349f98a2dc93cc1bc536222ff49ecbebb11502bf806bad992b99261a6dc2",
+  "tracks": {
+   "23": "愛城華恋",
+   "24": "神楽ひかり"
+  }
+ }
+]

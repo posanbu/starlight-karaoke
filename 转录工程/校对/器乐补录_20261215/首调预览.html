@@ -1,0 +1,141 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SSS · MEDAL 首调交接对照</title><style>
+body{margin:0;background:#e1e9ee}iframe{display:block;margin:auto;width:min(100%,375px);height:max(830px,100dvh);border:0;background:#eff3f6}
+</style><iframe title="首调窄屏对照" srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;zh-CN&quot;&gt;
+&lt;head&gt;&lt;base href=&quot;../../../docs/&quot;&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;
+&lt;title&gt;Starlight Karaoke · 少歌整曲跟唱&lt;/title&gt;
+&lt;meta name=&quot;description&quot; content=&quot;劇場版 少女☆歌劇 レヴュースタァライト 六首插曲。跟随角色分唱，查看首调、音高曲线与器乐缩谱。&quot;&gt;
+&lt;link rel=&quot;stylesheet&quot; href=&quot;./assets/player.css&quot;&gt;
+&lt;style&gt;
+body{background:#eff3f6}
+main{padding-top:8px;padding-bottom:6px}
+.compare{color:#1b3448;font:13px system-ui;display:grid;gap:9px;margin-top:12px}
+.compare&gt;div{display:flex;gap:6px;align-items:center}
+.compare button{background:#fff;border:1px solid #cad7df;justify-content:center;font:inherit;flex:1;padding:7px 1px;line-height:1.15;border-radius:7px;color:#1c3746}
+.compare b{min-width:49px;font-size:12px}
+.compare [aria-pressed=true]{background:#174e52;color:white;border-color:#174e52}
+.compare small{font-size:12px;color:#3f5668;line-height:1.4}
+body.static #lyrics{--old-y:0%!important;--new-y:100%!important}
+body.static #lyrics.switched{--old-y:100%!important;--new-y:0%!important}
+/* 单音对照只在交界前的最后一个音保留双标，其他音只显示本调。 */
+body.single #lyrics .cell:not(.sample):not(.futureKey) .incoming,
+body.single #lyrics .cell.futureKey .prior{visibility:hidden}
+body.single #lyrics .cell:not(.sample):not(.futureKey) .prior{transform:translateY(0);font-size:1em}
+body.single #lyrics .cell.futureKey .incoming{transform:translateY(0);font-size:1em}
+&lt;/style&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;main&gt;
+&lt;header&gt;
+ &lt;h1&gt;&lt;button id=&quot;picker&quot; aria-haspopup=&quot;dialog&quot; aria-controls=&quot;library&quot;&gt;&lt;span class=&quot;titleRow&quot;&gt;&lt;span id=&quot;title&quot; lang=&quot;ja&quot;&gt;&lt;/span&gt;&lt;svg class=&quot;icon down&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M5 8.5l7 7 7-7&quot;/&gt;&lt;/svg&gt;&lt;/span&gt;&lt;span class=&quot;cast&quot; id=&quot;cast&quot;&gt;&lt;/span&gt;&lt;/button&gt;&lt;/h1&gt;
+ &lt;button id=&quot;settings&quot; aria-label=&quot;显示设置&quot; aria-haspopup=&quot;dialog&quot; aria-controls=&quot;views&quot;&gt;&lt;svg class=&quot;icon&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M3 6h3m4 0h11M3 12h11m4 0h3M3 18h6m4 0h8&quot;/&gt;&lt;circle cx=&quot;8&quot; cy=&quot;6&quot; r=&quot;2&quot;/&gt;&lt;circle cx=&quot;16&quot; cy=&quot;12&quot; r=&quot;2&quot;/&gt;&lt;circle cx=&quot;11&quot; cy=&quot;18&quot; r=&quot;2&quot;/&gt;&lt;/svg&gt;&lt;span&gt;显示设置&lt;/span&gt;&lt;/button&gt;
+&lt;/header&gt;
+&lt;div class=&quot;player&quot;&gt;
+&lt;section class=&quot;stage&quot; lang=&quot;ja&quot; aria-label=&quot;歌詞と楽譜&quot;&gt;
+&lt;div class=&quot;times&quot;&gt;&lt;span id=&quot;measure&quot;&gt;&lt;/span&gt;&lt;span id=&quot;key&quot;&gt;&lt;span id=&quot;centerName&quot;&gt;&lt;/span&gt;&lt;span id=&quot;tonicName&quot;&gt;&lt;/span&gt;&lt;/span&gt;&lt;span id=&quot;pivot&quot; hidden&gt;&lt;/span&gt;&lt;/div&gt;
+&lt;div id=&quot;viewport&quot;&gt;&lt;div id=&quot;paper&quot; aria-hidden=&quot;true&quot;&gt;&lt;/div&gt;&lt;div class=&quot;lyrics&quot; id=&quot;lyrics&quot;&gt;&lt;/div&gt;
+&lt;div id=&quot;pitch&quot; hidden&gt;&lt;div id=&quot;relation&quot;&gt;&lt;/div&gt;&lt;canvas id=&quot;roll&quot; aria-label=&quot;縦線は現在の拍、右側は続くメロディー&quot;&gt;&lt;/canvas&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;after&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;lineMeter&quot;&gt;
+  &lt;span id=&quot;left&quot;&gt;00:00&lt;/span&gt;
+  &lt;div id=&quot;rail&quot;&gt;
+   &lt;div id=&quot;bands&quot; role=&quot;group&quot; aria-label=&quot;再生する区間を選択&quot;&gt;&lt;/div&gt;
+   &lt;div class=&quot;progress&quot;&gt;&lt;/div&gt;&lt;div id=&quot;needle&quot;&gt;&lt;/div&gt;
+   &lt;input type=&quot;range&quot; value=&quot;0&quot; min=&quot;0&quot; step=&quot;5&quot; id=&quot;seek&quot; aria-label=&quot;再生位置&quot;&gt;
+   &lt;div id=&quot;preview&quot; hidden&gt;&lt;b id=&quot;peekTime&quot;&gt;&lt;/b&gt;&lt;span id=&quot;peekText&quot;&gt;&lt;/span&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;span id=&quot;right&quot;&gt;&lt;/span&gt;
+ &lt;/div&gt;
+&lt;/section&gt;
+&lt;section class=&quot;deck&quot; aria-label=&quot;播放控制&quot;&gt;
+ &lt;div id=&quot;notice&quot; role=&quot;status&quot; hidden&gt;&lt;/div&gt;
+ &lt;div class=&quot;bar&quot;&gt;
+  &lt;div class=&quot;transport&quot;&gt;
+   &lt;button id=&quot;back&quot; aria-label=&quot;回到起点&quot; title=&quot;回到起点&quot;&gt;&lt;svg class=&quot;icon back&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M5 5h2v14H5zM18 5Q20 4 20 6v12q0 2-2 1l-9-6q-1.5-1 0-2z&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;
+   &lt;button id=&quot;go&quot; aria-label=&quot;播放&quot; title=&quot;播放 · 空格&quot;&gt;&lt;svg class=&quot;icon play&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M6 4.5q0-2.4 2.1-1.2l12.1 7.4q2.1 1.3 0 2.6L8.1 20.7Q6 22 6 19.5Z&quot;/&gt;&lt;/svg&gt; &lt;svg class=&quot;icon pause&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M5 5Q5 4 6 4H9Q10 4 10 5V19Q10 20 9 20H6Q5 20 5 19ZM14 5Q14 4 15 4H18Q19 4 19 5V19Q19 20 18 20H15Q14 20 14 19Z&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;
+   &lt;button id=&quot;next&quot; aria-label=&quot;下一句&quot; title=&quot;下一句&quot;&gt;&lt;svg class=&quot;icon next&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M17 5h2v14h-2zM6 5Q4 4 4 6v12q0 2 2 1l9-6q1.5-1 0-2z&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;label id=&quot;repeat&quot; title=&quot;循环选段&quot;&gt;&lt;input type=&quot;checkbox&quot; id=&quot;loop&quot; aria-label=&quot;循环选段&quot;&gt;&lt;svg class=&quot;icon loop&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M17 2l4 4-4 4M21 6H7a4 4 0 0 0-4 4v2m4 10l-4-4 4-4m-4 4h14a4 4 0 0 0 4-4v-2&quot;/&gt;&lt;/svg&gt; &lt;span&gt;循环&lt;/span&gt;&lt;/label&gt;
+  &lt;label class=&quot;select&quot; id=&quot;speed&quot;&gt;&lt;span id=&quot;speedText&quot;&gt;1×&lt;/span&gt;&lt;svg class=&quot;icon down&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M6 9l6 6 6-6&quot;/&gt;&lt;/svg&gt;&lt;select aria-label=&quot;速度&quot; id=&quot;rate&quot;&gt;
+   &lt;option value=&quot;1&quot;&gt;原速&lt;/option&gt;&lt;option value=&quot;.85&quot;&gt;0.85 ×&lt;/option&gt;&lt;option value=&quot;.76&quot;&gt;0.76 ×&lt;/option&gt;&lt;option value=&quot;.6&quot;&gt;0.6 ×&lt;/option&gt;
+  &lt;/select&gt;&lt;/label&gt;
+  &lt;label class=&quot;select&quot; id=&quot;guidecolor&quot;&gt;&lt;svg class=&quot;icon mic&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M8 6a4 4 0 1 1 8 0v5a4 4 0 0 1-8 0zM4 10v1a8 8 0 0 0 16 0v-1M12 19v3M9 22h6&quot;/&gt;&lt;/svg&gt; &lt;span id=&quot;guideText&quot;&gt;导唱&lt;/span&gt;&lt;svg class=&quot;icon down&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M6 9l6 6 6-6&quot;/&gt;&lt;/svg&gt;&lt;select id=&quot;hint&quot; aria-label=&quot;导唱声部&quot;&gt;&lt;/select&gt;&lt;/label&gt;
+ &lt;/div&gt;
+&lt;/section&gt;
+&lt;/div&gt;
+&lt;audio id=&quot;audio&quot; preload=&quot;auto&quot;&gt;&lt;/audio&gt;
+&lt;section class=&quot;compare&quot;&gt;
+&lt;div id=&quot;modes&quot;&gt;&lt;button data-mode=&quot;single&quot;&gt;单音升降&lt;/button&gt;&lt;button data-mode=&quot;static&quot;&gt;整组静态&lt;/button&gt;&lt;button data-mode=&quot;group&quot; aria-pressed=&quot;true&quot;&gt;整组升降&lt;/button&gt;&lt;/div&gt;
+&lt;div&gt;&lt;b&gt;SSS&lt;/b&gt;&lt;button id=&quot;play6&quot;&gt;回放&lt;/button&gt;&lt;button id=&quot;before&quot;&gt;预告&lt;/button&gt;&lt;button id=&quot;moment&quot;&gt;交接&lt;/button&gt;&lt;button id=&quot;afterward&quot;&gt;新调&lt;/button&gt;&lt;/div&gt;
+&lt;div&gt;&lt;b&gt;连唱&lt;/b&gt;&lt;button id=&quot;link&quot;&gt;回放&lt;/button&gt;&lt;button id=&quot;f4&quot;&gt;F4&lt;/button&gt;&lt;button id=&quot;swap&quot;&gt;交接&lt;/button&gt;&lt;button id=&quot;gb4&quot;&gt;G♭4&lt;/button&gt;&lt;/div&gt;
+&lt;div&gt;&lt;b&gt;MEDAL&lt;/b&gt;&lt;button id=&quot;play3&quot;&gt;回放&lt;/button&gt;&lt;button id=&quot;ref1&quot;&gt;前导&lt;/button&gt;&lt;button id=&quot;ref2&quot;&gt;低音&lt;/button&gt;&lt;button id=&quot;enter&quot;&gt;入唱&lt;/button&gt;&lt;/div&gt;
+&lt;div&gt;&lt;button id=&quot;plain&quot;&gt;SSS 同调入唱&lt;/button&gt;&lt;button id=&quot;curve&quot;&gt;隐藏曲线&lt;/button&gt;&lt;/div&gt;
+&lt;small id=&quot;explain&quot; aria-live=&quot;polite&quot;&gt;&lt;/small&gt;&lt;/section&gt;&lt;/main&gt;
+&lt;dialog id=&quot;library&quot; aria-label=&quot;选曲&quot;&gt;
+ &lt;div id=&quot;song&quot; class=&quot;choices&quot;&gt;&lt;/div&gt;
+&lt;/dialog&gt;
+&lt;dialog id=&quot;views&quot; aria-labelledby=&quot;viewTitle&quot;&gt;
+ &lt;div class=&quot;cap&quot;&gt;&lt;h2 id=&quot;viewTitle&quot;&gt;显示设置&lt;/h2&gt;&lt;button aria-label=&quot;关闭&quot;&gt;&lt;svg class=&quot;icon close&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M6 6l12 12M6 18L18 6&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;&lt;/div&gt;
+ &lt;div id=&quot;options&quot;&gt;
+  &lt;div class=&quot;pair&quot;&gt;
+   &lt;label&gt;歌词&lt;input type=&quot;checkbox&quot; name=&quot;lyrics&quot;&gt;&lt;/label&gt;
+   &lt;label&gt;首调简谱&lt;input type=&quot;checkbox&quot; name=&quot;numbers&quot;&gt;&lt;/label&gt;
+   &lt;label&gt;下一句&lt;input type=&quot;checkbox&quot; name=&quot;next&quot;&gt;&lt;/label&gt;
+   &lt;label&gt;当前调性&lt;input type=&quot;checkbox&quot; name=&quot;key&quot;&gt;&lt;/label&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;pair&quot;&gt;
+   &lt;label&gt;器乐五线谱&lt;input type=&quot;checkbox&quot; name=&quot;staff&quot;&gt;&lt;/label&gt;
+   &lt;label&gt;唱段背景谱&lt;input type=&quot;checkbox&quot; name=&quot;backing&quot;&gt;&lt;/label&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;pair&quot;&gt;
+   &lt;label&gt;音高曲线&lt;input type=&quot;checkbox&quot; name=&quot;curve&quot;&gt;&lt;/label&gt;
+   &lt;label&gt;曲线首调&lt;input type=&quot;checkbox&quot; name=&quot;degrees&quot;&gt;&lt;/label&gt;
+   &lt;label&gt;音名&lt;input type=&quot;checkbox&quot; name=&quot;names&quot;&gt;&lt;/label&gt;
+   &lt;label&gt;和声音程&lt;input type=&quot;checkbox&quot; name=&quot;intervals&quot;&gt;&lt;/label&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;pair&quot;&gt;
+   &lt;label&gt;转调提示&lt;input type=&quot;checkbox&quot; name=&quot;changes&quot;&gt;&lt;/label&gt;
+   &lt;button id=&quot;defaults&quot;&gt;恢复默认&lt;/button&gt;
+  &lt;/div&gt;
+ &lt;/div&gt;
+&lt;/dialog&gt;
+&lt;script src=&quot;./assets/vendor/vexflow-bravura.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;./assets/songs.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;./assets/score.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;./assets/player.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+applyPreferences(defaults)
+function example(id,ms,run=false){
+ stop()
+ if(d.id!==id)choose(id)
+ jump(ms)
+ if(run)play()
+}
+function markSample(){
+ const q=bridge?.change
+ if(!q)return
+ for(const row of document.querySelectorAll(&#x27;.dual .aligned&#x27;)){
+  const last=Array.from(row.querySelectorAll(&#x27;.cell:not(.futureKey)&#x27;)).at(-1)
+  last?.classList.add(&#x27;sample&#x27;)
+ }
+}
+new MutationObserver(markSample).observe($(&#x27;lyrics&#x27;),{childList:true})
+function variant(mode){
+ document.body.className=mode
+ for(const b of $(&#x27;modes&#x27;).children)b.setAttribute(&#x27;aria-pressed&#x27;,b.dataset.mode===mode)
+ $(&#x27;explain&#x27;).textContent=mode===&#x27;single&#x27;?&#x27;每人只在转调前最后一音显示两套级数。&#x27;:
+ mode===&#x27;static&#x27;||quiet.matches?&#x27;同一列是同一实音。切换时整组直接交换上下行。&#x27;+(quiet.matches?&#x27;系统已开启减少动态效果。&#x27;:&#x27;&#x27;):
+ &#x27;同一列是同一实音。切换时新调升到主行，旧调退到副行。&#x27;
+}
+for(const b of $(&#x27;modes&#x27;).children)b.onclick=()=&gt;variant(b.dataset.mode)
+for(const [id,i,t,run] of [[&#x27;play6&#x27;,6,231440,true],[&#x27;before&#x27;,6,233450],[&#x27;moment&#x27;,6,234058],[&#x27;afterward&#x27;,6,235130],
+ [&#x27;link&#x27;,3,285350,true],[&#x27;f4&#x27;,3,287300],[&#x27;swap&#x27;,3,287717],[&#x27;gb4&#x27;,3,288160],[&#x27;play3&#x27;,3,376900,true],[&#x27;ref1&#x27;,3,377650],[&#x27;ref2&#x27;,3,380400],[&#x27;enter&#x27;,3,381340],[&#x27;plain&#x27;,6,62410]])$(id).onclick=()=&gt;example(i,t,run)
+$(&#x27;curve&#x27;).onclick=()=&gt;{applyPreferences({curve:!prefs.curve});$(&#x27;curve&#x27;).textContent=prefs.curve?&#x27;隐藏曲线&#x27;:&#x27;显示曲线&#x27;}
+variant(&#x27;group&#x27;)
+example(6,233450)
+&lt;/script&gt;&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></html>

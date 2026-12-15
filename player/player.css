@@ -225,8 +225,8 @@ html{scrollbar-gutter:stable}
 #paper .ensemble-voice.main .score-note:not(.sounding,.recent,.upcoming,.played){opacity:.46}
 #paper .oct-label{fill:#dbe6ee;font:italic bold 18px Georgia,serif}
 #paper .ottava{fill:none;stroke:#bed3de;stroke-width:1.45}
-#paper .snare-hit{opacity:.44}
-#paper .snare-hit.upcoming{opacity:.26}
+#paper :is(.snare-hit,.kit-hit){opacity:.44}
+#paper :is(.snare-hit,.kit-hit).upcoming{opacity:.26}
 #paper .ensemble-voice.answer{opacity:calc(var(--reveal,1) * .72)}
 #paper .sheet .ensemble-voice .played{opacity:.16;transition-duration:.065s}
 #paper .sheet .ensemble-voice.solo .played{opacity:.17}

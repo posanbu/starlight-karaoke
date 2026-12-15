@@ -1,0 +1,215 @@
+{
+  "before": {
+    "中间产物/MusicXML/03_medal-suzdal-panic.musicxml": "2ca6afbeacc38ccee1a77ae54440fa563c62cd8299776376b96cb629eedd4d7f",
+    "中间产物/MusicXML/声乐分谱/03_medal-suzdal-panic_双人声.musicxml": "e2ee681aa72fde26b6653b231a88dcdc7601776ee529b7ddffc40e36905ddf1a",
+    "成品/03_medal-suzdal-panic.mscz": "4b2b9449d35575125c790d6719d0673541bd9fea258f3acc35be7d509ad771bc",
+    "成品/03_medal-suzdal-panic.mxl": "86d42e751f8b04337bd57f49dbd13213863b5ef6c2b63f857fbd607fd7973a7a",
+    "成品/声乐分谱/03_medal-suzdal-panic_双人声.mscz": "318605f0ac9811aacbc2d8bbc7f5c3fe8d2b413cb7212686ae8f429f30c528d5",
+    "成品/03_medal-suzdal-panic.pdf": "c15e90b75e84b198fc515222abd071499d3cb37d74c98423af742726758ac91c",
+    "中间产物/MusicXML/05_utsukushiki-hito_管弦总谱.musicxml": "a2712d4c933f0f37608903294151f7215449790e438151ad446ec2b08f1c6cc2",
+    "成品/05_utsukushiki-hito.mscz": "cbf115891cb127e52488922121aa64f90b6695d530e0fcbef97d54c397f429d3",
+    "成品/05_utsukushiki-hito.mxl": "ed652144156975dc44d98ce008dd3634bfe191202e7189c971548270cd0f7835",
+    "成品/05_utsukushiki-hito.pdf": "c4538c6ca3336df2c7305e3b6c52b56176d1b424865bb7628171496e0e9ce210",
+    "中间产物/MusicXML/06_super-star-spectacle_双人声.musicxml": "77bd3991a449dba129384689247c98981c3893dc649607cf62817d724cfff739",
+    "中间产物/MusicXML/06_super-star-spectacle_管弦总谱.musicxml": "6fd895996583668558c704b99b4b680e7e80d41d84c635500e868d11b7f6d648",
+    "成品/06_super-star-spectacle.mscz": "20265c48a543b90b5393fc61c3ce96a72b7e8229b652d7d669e63400fbbd367f",
+    "README.md": "2f5df35fe2a83c24e2a48760118fe06a984fe9200dbbe507224d2f661130bada",
+    "转录工程/校对/分声部复核_20261215/复核记录.md": "75a0c3cbf4ba5ebaa20a91292adf9b9760199f47a644728ac2024f563c6fbbc4",
+    "转录工程/校对/分声部复核_20261215/分声部试听.html": "77275e58cd8a8871053dc9a8c2d01fdb35fa540008944e4512a39cba23850012"
+  },
+  "after": {
+    "中间产物/MusicXML/03_medal-suzdal-panic.musicxml": "5f30869dff8636ced15bdf2ec94b53d20beb997985b5121e57d9609848ab6ee8",
+    "中间产物/MusicXML/声乐分谱/03_medal-suzdal-panic_双人声.musicxml": "a1eb7cf972b12986eb5254d10c44a5cc387e95b170aa10729aad9f6e261b3616",
+    "成品/03_medal-suzdal-panic.mscz": "492aa5f7a09c1c322c217641e9593c99dc1eddbe92088b4ef8a6ed5f91c39a6a",
+    "成品/03_medal-suzdal-panic.mxl": "bbc879094b5413689b455feebff93ad991e351ddd4b86f5b250207642b64d0c1",
+    "成品/声乐分谱/03_medal-suzdal-panic_双人声.mscz": "ca088b55059ef1907bb38ec75e41919de4fadadbb7ecf956336a6604406ef8d1",
+    "成品/03_medal-suzdal-panic.pdf": "935e2ed1874d796c50dd670ecaf024a15d03e1fd89653228cf0ac3ea84c4a16a",
+    "中间产物/MusicXML/05_utsukushiki-hito_管弦总谱.musicxml": "bb70ee881c0669bd18f53fc4afe7ff2f09fefe07efd4574c94bfc0fc8bc3b91f",
+    "成品/05_utsukushiki-hito.mscz": "4d6c20424e1401a4fdac7e747674411e33446aef9b691b120ff1b5b6882cfde5",
+    "成品/05_utsukushiki-hito.mxl": "1cc4c07ab38834bad61a8561ded8f25c13b194d2752379f9212bf933ae0809c6",
+    "成品/05_utsukushiki-hito.pdf": "c9c31bf7f42122646da1f1a86061c0376a2ad33269b11f0b9478144f0ee7267c",
+    "中间产物/MusicXML/06_super-star-spectacle_双人声.musicxml": "ae938cbc1b80d61aa4b3922509b50293b9dad3e3610f1da583c190bb972ffc69",
+    "中间产物/MusicXML/06_super-star-spectacle_管弦总谱.musicxml": "805bb91fe5a32d428b83dd05f8a3a66010c413d59897d3c384e5b3f8c0e8c309",
+    "成品/06_super-star-spectacle.mscz": "309db7905977b2711400f63d4a648d90125684df5aba6feea5c7bc5160eedcc8",
+    "README.md": "a2694b5dff8e0ba4b7c9eb0f2750e60463a2c50e68867691a1d76f30fb4280b5",
+    "转录工程/校对/分声部复核_20261215/复核记录.md": "ad910de136d4dfa8692e4fae8b981ad3fb8e48994e29f0f156b18fe52ab8917b",
+    "转录工程/校对/分声部复核_20261215/分声部试听.html": "878f06709606a63c12422aa646f0db6ab8db2b39845c77edb11158ddb5b0b20e"
+  },
+  "review": {
+    "3": {
+      "files": {
+        "中间产物/MusicXML/03_medal-suzdal-panic.musicxml": {
+          "vocal_match": true,
+          "marks": [
+            96
+          ],
+          "import_rhythm_dynamics_vs_previous": true
+        },
+        "中间产物/MusicXML/声乐分谱/03_medal-suzdal-panic_双人声.musicxml": {
+          "vocal_match": true,
+          "marks": [
+            96
+          ]
+        },
+        "成品/03_medal-suzdal-panic.mscz": {
+          "vocal_match": true,
+          "marks": [
+            96
+          ],
+          "changed_pitches": [
+            [
+              22,
+              96,
+              1,
+              65,
+              66
+            ]
+          ],
+          "unchanged_dynamics_hairpins_links": true,
+          "unchanged_durations": true
+        },
+        "成品/03_medal-suzdal-panic.mxl": {
+          "vocal_match": true,
+          "marks": [
+            96
+          ],
+          "import_rhythm_dynamics_vs_previous": true
+        },
+        "成品/声乐分谱/03_medal-suzdal-panic_双人声.mscz": {
+          "vocal_match": true,
+          "marks": [
+            96
+          ],
+          "changed_pitches": [
+            [
+              1,
+              96,
+              1,
+              65,
+              66
+            ]
+          ],
+          "unchanged_dynamics_hairpins_links": true,
+          "unchanged_durations": true
+        }
+      },
+      "native_wedges_dynamics_links": [
+        158,
+        353,
+        131
+      ],
+      "vocal_heads": [
+        496,
+        136
+      ],
+      "pages": 90,
+      "parts": 26
+    },
+    "5": {
+      "files": {
+        "中间产物/MusicXML/05_utsukushiki-hito_管弦总谱.musicxml": {
+          "vocal_match": true,
+          "marks": [
+            127
+          ],
+          "import_rhythm_dynamics_vs_previous": true
+        },
+        "成品/05_utsukushiki-hito.mscz": {
+          "vocal_match": true,
+          "marks": [
+            127
+          ],
+          "changed_pitches": [
+            [
+              28,
+              127,
+              3,
+              63,
+              62
+            ]
+          ],
+          "unchanged_dynamics_hairpins_links": true,
+          "unchanged_durations": true
+        },
+        "成品/05_utsukushiki-hito.mxl": {
+          "vocal_match": true,
+          "marks": [
+            127
+          ],
+          "import_rhythm_dynamics_vs_previous": true
+        }
+      },
+      "native_wedges_dynamics_links": [
+        630,
+        1306,
+        640
+      ],
+      "vocal_heads": [
+        217,
+        209
+      ],
+      "pages": 149,
+      "parts": 32
+    },
+    "6": {
+      "files": {
+        "中间产物/MusicXML/06_super-star-spectacle_双人声.musicxml": {
+          "vocal_match": true,
+          "marks": [
+            29,
+            35,
+            118,
+            119
+          ],
+          "import_vocal_durations_onsets_rests_match": true
+        },
+        "中间产物/MusicXML/06_super-star-spectacle_管弦总谱.musicxml": {
+          "vocal_match": true,
+          "marks": [
+            29,
+            35,
+            118,
+            119
+          ],
+          "import_vocal_durations_onsets_rests_match": true
+        },
+        "成品/06_super-star-spectacle.mscz": {
+          "vocal_match": true,
+          "marks": [
+            29,
+            35,
+            118,
+            119
+          ],
+          "changed_pitches": [],
+          "unchanged_dynamics_hairpins_links": true,
+          "unchanged_durations": true,
+          "import_vocal_durations_onsets_rests_match": true
+        }
+      },
+      "native_wedges_dynamics_links": [
+        176,
+        797,
+        233
+      ],
+      "vocal_heads": [
+        316,
+        310
+      ]
+    }
+  },
+  "audition": {
+    "cues": 39,
+    "in_browser": true,
+    "album_loop": true,
+    "official_text_toggle": true
+  },
+  "native_sources": {
+    "成品/01_wild-screen-baroque.mscz": "2b0d79c4225c307f74fd4c8fcf92e665f947d3eec21435fb02a79bd7e78eb9ef",
+    "成品/02_wagamama-highway.mscz": "cb3340b76e3c503a88506616743a0173593efd3276ea9b980456195420379ea2",
+    "成品/03_medal-suzdal-panic.mscz": "492aa5f7a09c1c322c217641e9593c99dc1eddbe92088b4ef8a6ed5f91c39a6a",
+    "成品/04_pen-chikara-katana.mscz": "9e023624c168791410549587843c78d7373984c465ac44076237f4f013b2a602",
+    "成品/05_utsukushiki-hito.mscz": "4d6c20424e1401a4fdac7e747674411e33446aef9b691b120ff1b5b6882cfde5",
+    "成品/06_super-star-spectacle.mscz": "309db7905977b2711400f63d4a648d90125684df5aba6feea5c7bc5160eedcc8"
+  }
+}

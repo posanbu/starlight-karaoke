@@ -1,0 +1,35 @@
+{
+  "before_sha256": "54bebbe48e97526b2bd2f9841ef1132297e0c46bdc8671ebb2993fcde68604b8",
+  "after_sha256": "8323f6babba3861e6985ec206bf8e94929fae87496cc26857772a41dd6ecedbf",
+  "changes": [
+    {
+      "measure": 80,
+      "onset_whole": "1/4",
+      "old_stored": 45,
+      "new_stored": 57,
+      "sounding": 57
+    },
+    {
+      "measure": 80,
+      "onset_whole": "1/4",
+      "old_stored": 48,
+      "new_stored": 60,
+      "sounding": 60
+    },
+    {
+      "measure": 80,
+      "onset_whole": "1/4",
+      "old_stored": 52,
+      "new_stored": 64,
+      "sounding": 64
+    },
+    {
+      "measure": 80,
+      "onset_whole": "1/4",
+      "old_stored": 57,
+      "new_stored": 69,
+      "sounding": 69
+    }
+  ],
+  "note": "m80 accompaniment remains visually on upper staff via staffMove=-1, attached to lower staff internally to avoid melody 8va affecting either its displayed octave or playback. No sounding pitch changed."
+}

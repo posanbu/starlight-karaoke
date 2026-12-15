@@ -3,7 +3,7 @@ Thumbs.db
 *.log
 *.zip
 
-# Source materials and review exports stay off Pages and out of Git.
+# Keep private inputs and local exports outside Git.
 private/
 build/
 __pycache__/
@@ -28,3 +28,30 @@ __pycache__/
 *.mov
 *.mp4
 node_modules/
+
+# Curated project sources and editions. Never add raw scans or editor caches.
+原始资料/
+.mscbackup/
+*.mscz~
+*.heic
+!成品/*.mscz
+!成品/*.pdf
+!成品/声乐分谱/*.mscz
+!成品/声乐分谱/*.pdf
+!阶段谱/**/*.mscz
+!中间产物/MusicXML/**/*.musicxml
+!中间产物/MXL/*.mxl
+!中间产物/录入中/*.musicxml
+!中间产物/并行转录_20261210/*.musicxml
+!中间产物/并行转录_20261210/图像快校/*.mscz
+!转录工程/校对/器乐补录_20261215/*.mscz
+!转录工程/校对/器乐补录_20261215/*.pdf
+!转录工程/校对/06_SSS_全曲音高校验/*.mscz
+!转录工程/校对/06_SSS_全曲音高校验/*.pdf
+!转录工程/校对/06_SSS_全曲音高校验/*.musicxml
+!转录工程/KTV素材_20261215/原始对齐/DTW/*.npz
+!成品/器乐分谱/*.mscz
+!转录工程/校对/唱段低音_20261215/*.mscz
+!转录工程/校对/唱段低音_20261215/*.pdf
+!转录工程/校对/绝交配器_20261215/*.mscz
+!转录工程/校对/绝交配器_20261215/*.pdf

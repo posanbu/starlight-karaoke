@@ -1,0 +1,128 @@
+{
+ "1": {
+  "file": "01_wild-screen-baroque.mscz",
+  "xml_before": "bb35aa69ec3bbe3cd68494c5820df6479fd4892ee688659f726509ad587654c0",
+  "xml_after": "66ea32a6c80b23098750bbd680d21f6272ec4754cb5aefffac819b4db1a94015",
+  "mscz_before": "edc37d196e27ff6bb56c3d4fe1ee3ff3f001acec6d1c7e43ad05654d52003f6d",
+  "mscz_after": "9678aa47ed4e02b0122630fbf80f8378fe4cd6efb29bb3b465283be36f2444e2",
+  "vocal_xml_sha256": {
+   "vo": "cf4da851d1798458d5c3d3a4b3cd29681a1054bd830eef1c6b29b547220fb56e"
+  },
+  "audio_sha256": "76d357fdb1d1ba9d89b2444c0481e331acb56c0aa0364157a9e5d35fef58cd22",
+  "verified_trill_spans": 4,
+  "changed_main_pitches": 28,
+  "pitch_changes_by_measure": {
+   "86": 16,
+   "128": 4,
+   "130": 4,
+   "132": 4
+  }
+ },
+ "2": {
+  "file": "02_wagamama-highway.mscz",
+  "xml_before": "a35c6911b4e60741cb09c929c3a268ccdf3d6491b391740c362f3229aac62892",
+  "xml_after": "40b800c5118fa4c5bb40936abeb1bc309a3c07bb0c4002b4d3726f2dbfc31c39",
+  "mscz_before": "07350fa6d248b2e8d7f22b69794ab205c1eb3d2248ab469a3acfdf17e2b3a9ff",
+  "mscz_after": "b8032d759667ad4b55c9b65dd9bd29fa798c67bafe91eebc52c6f20bc2efdbee",
+  "vocal_xml_sha256": {
+   "vo1": "08db2989052f6b3233ff2cb4909c44c744428ab522e2b1b12d9a11cd7caaa81e",
+   "vo2": "c74033bb7b7a736812796a8533976600bcc20cf1546bc74b6e7c90440d2bbef9"
+  },
+  "audio_sha256": "f54fa01c84c30cc27cf7ec2822ce78ed443f2ddb0abeb8eed161641604f6ee90",
+  "verified_trill_spans": 10,
+  "changed_main_pitches": 60,
+  "pitch_changes_by_measure": {
+   "165": 14,
+   "166": 14,
+   "167": 14,
+   "168": 14,
+   "169": 2,
+   "170": 2
+  }
+ },
+ "3": {
+  "file": "03_medal-suzdal-panic.mscz",
+  "xml_before": "8cdeaa4ab31eb1db1f7b560d7253b2b33b1fdc5e63bd415f0affff0f5f9b232b",
+  "xml_after": "a6672d1cb8421b4acbe4bc323d455e3be794d9e52ca1d0fb74940178310b541e",
+  "mscz_before": "e0e4f62b0e59ffb44352e177f6de0e9bc5e9a1d827041fbbe5926933b2db7c13",
+  "mscz_after": "dd3c9d1b56592a868df8bf11fb92828de08b5d5ffd3065a5180fe31cae9e8d02",
+  "vocal_xml_sha256": {
+   "vo": "ec23f49894164158b825074aa7bfc8f536169bd7d9e13e505668e13ef43fa2d2"
+  },
+  "audio_sha256": "a4131b4bbb3b2b520f14a7f9f0f8acf0c131c7d1c3bff382b731bd8b5e69b819",
+  "verified_trill_spans": 9,
+  "changed_main_pitches": 14,
+  "pitch_changes_by_measure": {
+   "313": 1,
+   "86": 8,
+   "257": 1,
+   "283": 1,
+   "284": 3
+  }
+ },
+ "4": {
+  "file": "04_pen-chikara-katana.mscz",
+  "xml_before": "a6f27b2420766c9adbc22bb8d53da8e7e2f074dbfa1cc1de048ef0ad97f24cb1",
+  "xml_after": "70a38bfc2dc40ee2c328b25a06fa54035b1a9b22b062b2c0831c9e0675939453",
+  "mscz_before": "6b20370ebba5d7b7f1c21cbfdbede9e74250b023257fd3ef858a96b3c093fd2c",
+  "mscz_after": "36fe8dfd9b740676a8e8ed83ff776d384559b02e3872af582c04ed64015909e0",
+  "vocal_xml_sha256": {
+   "vo1": "48102b2cafa45af06efc7ad780a9696e1dbf10d49bfda9ab8896908379078c5b",
+   "vo2": "6c4405b4732cade387f27209951f15cb104f8f684d3ac9ddc126e0b6aaf448b9"
+  },
+  "audio_sha256": "a71537fc033067390f78bcbc5ae020c407e75abfd7670c52261e631cfa5693c1",
+  "verified_trill_spans": 12,
+  "changed_main_pitches": 7,
+  "pitch_changes_by_measure": {
+   "93": 3,
+   "94": 2,
+   "220": 2
+  }
+ },
+ "5": {
+  "file": "05_utsukushiki-hito_管弦总谱.mscz",
+  "xml_before": "b23077f8c9c4a22b832bd71859d0f2a5230e3cadb5db8548eea9add5d407dd07",
+  "xml_after": "33265de6214027b9d1cbecee3e5bf2834811014c10fde54891f10c85e4b709f6",
+  "mscz_before": "2286b087f9c3027297aeae78d25eeaace08584621d52f303a3c3d5dbc952a7a3",
+  "mscz_after": "9ff7a7d6c0fb1bde89260c1e000936e5b02a94d1c66ac4e2f2d171e3562c9428",
+  "vocal_xml_sha256": {
+   "vo1": "02cdaa410906870ca3949ccf46684125175a0a51a6113f1839d8833b3c412da3",
+   "vo2": "3d862bba55875679bb8970676d3d2a0c85d685c681ae69966bc7aff65a851392"
+  },
+  "audio_sha256": "9decca843ed73177b97ebded9df17f39e5625a6af422ed2a3009784c2d57fddf",
+  "verified_trill_spans": 26,
+  "changed_main_pitches": 65,
+  "pitch_changes_by_measure": {
+   "9": 2,
+   "10": 2,
+   "11": 9,
+   "12": 6,
+   "158": 4,
+   "155": 2,
+   "157": 6,
+   "72": 8,
+   "73": 9,
+   "74": 6,
+   "75": 1,
+   "81": 2,
+   "82": 2,
+   "83": 2,
+   "13": 4
+  }
+ },
+ "6": {
+  "file": "06_super-star-spectacle_管弦总谱.mscz",
+  "xml_before": "1d86879969156cd54206845f3d366dac74d51179f8722e0fbdcd7a3de3ce3af9",
+  "xml_after": "1d86879969156cd54206845f3d366dac74d51179f8722e0fbdcd7a3de3ce3af9",
+  "mscz_before": "e7a5cede2a39c8eeec479fab99662e229649e043a7f4d9649d1e828992c55650",
+  "mscz_after": "e7a5cede2a39c8eeec479fab99662e229649e043a7f4d9649d1e828992c55650",
+  "vocal_xml_sha256": {
+   "vo1": "a7edb5c9c31ec9fe764ffc21c6b8e70e3ff8ae88d906285fbb84ced6415bf3ae",
+   "vo2": "dbb2175f27f8380ae0a7ece985ef7ba05ecbe348c2730fbb493545434b7c52ea"
+  },
+  "audio_sha256": "b2a61a669fab1465f4b733e194f8194c525669f63784dbe356a77e0c8f85069b",
+  "verified_trill_spans": 52,
+  "changed_main_pitches": 0,
+  "pitch_changes_by_measure": {}
+ }
+}

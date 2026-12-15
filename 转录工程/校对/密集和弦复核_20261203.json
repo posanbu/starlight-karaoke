@@ -1,0 +1,564 @@
+{
+  "date": "2026-12-03",
+  "scope": "前四首密集和弦重点视觉复查；以用户最新 MSCZ 为基准，所有 vocal 保持原样",
+  "sources": [
+    "原始资料/少女歌剧剧场版总谱-插入歌.pdf",
+    "原始资料/p102.heic"
+  ],
+  "manual_changes_synced": [
+    {
+      "file": "01_wild-screen-baroque.mscz",
+      "changes": []
+    },
+    {
+      "file": "02_wagamama-highway.mscz",
+      "changes": [
+        {
+          "part": "vo2",
+          "staff": 1,
+          "measure": 135,
+          "old_notes": 7,
+          "new_notes": 8,
+          "pitch_changes": [
+            {
+              "eid": "S0xVM8Q74xF_XtsdpyElgVM",
+              "old": [
+                "63",
+                "11",
+                null,
+                null,
+                null,
+                null
+              ],
+              "new": [
+                "65",
+                "13",
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ],
+          "note_ids_added": [
+            "B2rsJkVvWmO_/O1bg7ojy0D"
+          ],
+          "note_ids_removed": [],
+          "lyrics_changed": false,
+          "events_changed": true
+        }
+      ]
+    },
+    {
+      "file": "03_medal-suzdal-panic.mscz",
+      "changes": []
+    },
+    {
+      "file": "04_pen-chikara-katana.mscz",
+      "changes": [
+        {
+          "part": "pf",
+          "staff": 1,
+          "measure": 235,
+          "old_notes": 6,
+          "new_notes": 6,
+          "pitch_changes": [
+            {
+              "eid": "E2Ca7qxwLO_etvxzJMWnPP",
+              "old": [
+                "75",
+                "11",
+                null,
+                null,
+                null,
+                null
+              ],
+              "new": [
+                "72",
+                "14",
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "eid": "RSmfJerHgQF_AN5vJ+V2y9",
+              "old": [
+                "75",
+                "11",
+                null,
+                null,
+                null,
+                null
+              ],
+              "new": [
+                "72",
+                "14",
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ],
+          "note_ids_added": [],
+          "note_ids_removed": [],
+          "lyrics_changed": false,
+          "events_changed": true
+        },
+        {
+          "part": "vo1",
+          "staff": 1,
+          "measure": 169,
+          "old_notes": 1,
+          "new_notes": 1,
+          "pitch_changes": [
+            {
+              "eid": "DXd0/CzVZXN_45BhpsJ6XeJ",
+              "old": [
+                "71",
+                "19",
+                null,
+                null,
+                null,
+                null
+              ],
+              "new": [
+                "69",
+                "17",
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ],
+          "note_ids_added": [],
+          "note_ids_removed": [],
+          "lyrics_changed": false,
+          "events_changed": true
+        },
+        {
+          "part": "vo1",
+          "staff": 1,
+          "measure": 187,
+          "old_notes": 4,
+          "new_notes": 4,
+          "pitch_changes": [
+            {
+              "eid": "rb1uDOi+PkG_MC24u76WpIK",
+              "old": [
+                "72",
+                "14",
+                null,
+                null,
+                null,
+                null
+              ],
+              "new": [
+                "70",
+                "12",
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ],
+          "note_ids_added": [],
+          "note_ids_removed": [],
+          "lyrics_changed": false,
+          "events_changed": true
+        },
+        {
+          "part": "vo1",
+          "staff": 1,
+          "measure": 193,
+          "old_notes": 3,
+          "new_notes": 3,
+          "pitch_changes": [
+            {
+              "eid": "9Vhy2vu+xQC_AssEcC0SjbK",
+              "old": [
+                "58",
+                "12",
+                null,
+                null,
+                null,
+                null
+              ],
+              "new": [
+                "60",
+                "14",
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ],
+          "note_ids_added": [],
+          "note_ids_removed": [],
+          "lyrics_changed": false,
+          "events_changed": true
+        },
+        {
+          "part": "vo1",
+          "staff": 1,
+          "measure": 194,
+          "old_notes": 4,
+          "new_notes": 4,
+          "pitch_changes": [
+            {
+              "eid": "0AZmq0ocbkM_7u48nsiiPNO",
+              "old": [
+                "58",
+                "12",
+                null,
+                null,
+                null,
+                null
+              ],
+              "new": [
+                "60",
+                "14",
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          ],
+          "note_ids_added": [],
+          "note_ids_removed": [],
+          "lyrics_changed": false,
+          "events_changed": true
+        }
+      ]
+    }
+  ],
+  "reviewed_dense_chords": [
+    {
+      "file": "01_wild-screen-baroque.musicxml",
+      "part": "pf",
+      "measures": [
+        71,
+        72,
+        73,
+        74,
+        93,
+        94,
+        95,
+        96,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        142,
+        143,
+        144,
+        145,
+        148
+      ],
+      "distinct_voicings_before_patch": 18
+    },
+    {
+      "file": "02_wagamama-highway.musicxml",
+      "part": "xy",
+      "measures": [
+        86,
+        87
+      ],
+      "distinct_voicings_before_patch": 2
+    },
+    {
+      "file": "02_wagamama-highway.musicxml",
+      "part": "pf",
+      "measures": [
+        178,
+        180,
+        182,
+        184,
+        186,
+        188,
+        190,
+        192,
+        194
+      ],
+      "distinct_voicings_before_patch": 2
+    },
+    {
+      "file": "03_medal-suzdal-panic.musicxml",
+      "part": "pf",
+      "measures": [
+        14,
+        15,
+        16,
+        17,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        318,
+        319,
+        320,
+        321,
+        322
+      ],
+      "distinct_voicings_before_patch": 13
+    },
+    {
+      "file": "04_pen-chikara-katana.musicxml",
+      "part": "pf",
+      "measures": [
+        67,
+        68,
+        69,
+        70,
+        72,
+        74,
+        75,
+        92,
+        93,
+        95,
+        96,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        113,
+        114,
+        115,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        200,
+        201,
+        202,
+        203,
+        208,
+        209,
+        210,
+        211,
+        213,
+        214,
+        215,
+        216,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        230,
+        233,
+        235,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247
+      ],
+      "distinct_voicings_before_patch": 122
+    }
+  ],
+  "new_corrections": [
+    {
+      "file": "04_pen-chikara-katana.mscz",
+      "part": "pf",
+      "staff": 1,
+      "measure": 208,
+      "source_pdf_page": 108,
+      "source_printed_page": 107,
+      "before": "C4+Eb4+G4",
+      "after": "Bb3+D4+Eb4+G4",
+      "occurrences": 2,
+      "existing_pitch_changes": 2,
+      "added_noteheads": 2,
+      "added_ties": 1,
+      "reason": "放大原谱确认四音和弦，低音为 Bb3，内声部 D4 漏录；两次和弦由延音线连接"
+    }
+  ],
+  "preservation": [
+    {
+      "file": "01_wild-screen-baroque.mscz",
+      "sha256_before": "eedff722519ea169bcab5dbd0c272987f99cae09ff7cdf6f5f6418e7091b46e8",
+      "sha256_after": "eedff722519ea169bcab5dbd0c272987f99cae09ff7cdf6f5f6418e7091b46e8",
+      "vocal_staffs_sha256": "39d7f512b7f695f28a583ffeaeaa602924ff7a6080cd0a4321ca5f5fa60a68fa",
+      "vocal_staffs_unchanged": true,
+      "changed_native_measures": [],
+      "existing_note_ids_preserved": true,
+      "non_score_archive_members_byte_identical": true,
+      "musicxml_parts_equal_builder_output": true,
+      "native_notes": 12249
+    },
+    {
+      "file": "02_wagamama-highway.mscz",
+      "sha256_before": "fb3f92d3f3cc0d4958430ae2d981a2a3f48350115806d41851e3491ce252506d",
+      "sha256_after": "fb3f92d3f3cc0d4958430ae2d981a2a3f48350115806d41851e3491ce252506d",
+      "vocal_staffs_sha256": "4b2308995871ff54a7d89fb0d592f354934883a130cb2d685636ad25552a9ffe",
+      "vocal_staffs_unchanged": true,
+      "changed_native_measures": [],
+      "existing_note_ids_preserved": true,
+      "non_score_archive_members_byte_identical": true,
+      "musicxml_parts_equal_builder_output": true,
+      "native_notes": 8744
+    },
+    {
+      "file": "03_medal-suzdal-panic.mscz",
+      "sha256_before": "f27840abd7d1a108b58dbb5c652bd913b7c3d60308b3feb9ebdf42a77ca69127",
+      "sha256_after": "f27840abd7d1a108b58dbb5c652bd913b7c3d60308b3feb9ebdf42a77ca69127",
+      "vocal_staffs_sha256": "54bf4bc210c2944dc808b0a1b369f136cb48fae7a6fcd86970d57f21eade984b",
+      "vocal_staffs_unchanged": true,
+      "changed_native_measures": [],
+      "existing_note_ids_preserved": true,
+      "non_score_archive_members_byte_identical": true,
+      "musicxml_parts_equal_builder_output": true,
+      "native_notes": 7435
+    },
+    {
+      "file": "04_pen-chikara-katana.mscz",
+      "sha256_before": "ed22cbbec7e99b7bc3602c0f4d3ee5855fa43a01ecf845f03ce875e085a7b071",
+      "sha256_after": "f4e0c28bde2c3792746aeb581b5f3414ef4e2a3fb443a1af7f03ceb5748a9179",
+      "vocal_staffs_sha256": "1807cc43c33c41abcb26ff9c780856c3f228b3c331aef90a4f7f0dd4b22de97a",
+      "vocal_staffs_unchanged": true,
+      "changed_native_measures": [
+        {
+          "part": "pf",
+          "staff": 1,
+          "measure": 208
+        }
+      ],
+      "existing_note_ids_preserved": true,
+      "non_score_archive_members_byte_identical": true,
+      "musicxml_parts_equal_builder_output": true,
+      "native_notes": 10258
+    }
+  ],
+  "checks": {
+    "all_vocal_staffs_unchanged": true,
+    "existing_manual_edits_preserved": true,
+    "only_fourth_piano_m208_native_changed": true,
+    "m208_four_pitches_and_spelling_verified": true,
+    "m208_all_four_ties_reciprocal": true,
+    "source_xml_parts_equal": true,
+    "musicxml_structure_and_ties": "pass",
+    "native_xml_note_counts_and_staff_pitch_sets": "pass",
+    "external_sound_files_registered_and_present": "pass"
+  },
+  "limitations": [
+    "本轮针对密集和弦复查，不等同于重新逐音验收全部声部。",
+    "未进行实际播放试听或 MuseScore 最终排版验收。",
+    "原有自由滑奏与音源近似限制仍见校对状态.md。"
+  ]
+}

@@ -1,0 +1,978 @@
+{
+  "baseline_mscz": "8323f6babba3861e6985ec206bf8e94929fae87496cc26857772a41dd6ecedbf",
+  "baseline_xml": "b104474bc44232e4ff31e0e8feea4018529991c2861840a1e665f36adccbaf52",
+  "page_reviewed": [
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149
+  ],
+  "scope": "有固定音高的非人声声部；不按原谱覆盖用户人声；自由滑奏核对起点",
+  "findings": [
+    {
+      "part": "v1",
+      "bar": 17,
+      "note_index": 8,
+      "before": "A#4",
+      "after": "A4",
+      "source_page": 114,
+      "reason": "最后音前为还原号；不是升号。与下一小节延音。",
+      "applied": true
+    },
+    {
+      "part": "v1",
+      "bar": 18,
+      "note_index": 0,
+      "before": "A#4",
+      "after": "A4",
+      "source_page": 114,
+      "reason": "承接m17末音延音。",
+      "applied": true
+    },
+    {
+      "part": "va",
+      "bar": 45,
+      "note_index": 0,
+      "before": "C4",
+      "after": "B3",
+      "source_page": 117,
+      "reason": "中音谱表中央C线下方一间，明确还原号。",
+      "applied": true
+    },
+    {
+      "part": "va",
+      "bar": 45,
+      "note_index": 1,
+      "before": "A3",
+      "after": "G3",
+      "source_page": 117,
+      "reason": "中音谱表最下方间。",
+      "applied": true
+    },
+    {
+      "part": "va",
+      "bar": 45,
+      "note_index": 2,
+      "before": "Eb4",
+      "after": "D4",
+      "source_page": 117,
+      "reason": "中音谱表中央C线上方一间。",
+      "applied": true
+    },
+    {
+      "part": "v1",
+      "bar": 57,
+      "note_index": 1,
+      "before": "Eb6",
+      "after": "D6",
+      "source_page": 119,
+      "reason": "按加线重新数符头；六连音中的B、A为还原号。",
+      "applied": true
+    },
+    {
+      "part": "v1",
+      "bar": 57,
+      "note_index": 2,
+      "before": "Eb6",
+      "after": "D6",
+      "source_page": 119,
+      "reason": "按加线重新数符头；六连音中的B、A为还原号。",
+      "applied": true
+    },
+    {
+      "part": "v1",
+      "bar": 57,
+      "note_index": 3,
+      "before": "D6",
+      "after": "C6",
+      "source_page": 119,
+      "reason": "按加线重新数符头；六连音中的B、A为还原号。",
+      "applied": true
+    },
+    {
+      "part": "v1",
+      "bar": 57,
+      "note_index": 4,
+      "before": "C6",
+      "after": "B5",
+      "source_page": 119,
+      "reason": "按加线重新数符头；六连音中的B、A为还原号。",
+      "applied": true
+    },
+    {
+      "part": "v1",
+      "bar": 57,
+      "note_index": 5,
+      "before": "B5",
+      "after": "A5",
+      "source_page": 119,
+      "reason": "按加线重新数符头；六连音中的B、A为还原号。",
+      "applied": true
+    },
+    {
+      "part": "v1",
+      "bar": 57,
+      "note_index": 6,
+      "before": "A5",
+      "after": "G5",
+      "source_page": 119,
+      "reason": "按加线重新数符头；六连音中的B、A为还原号。",
+      "applied": true
+    },
+    {
+      "part": "va",
+      "bar": 57,
+      "note_index": 0,
+      "before": "G4",
+      "after": "F4",
+      "source_page": 119,
+      "reason": "符头位于中音谱表最上方间；首音为还原F，后续同音。",
+      "explicit_accidental": "natural",
+      "applied": true
+    },
+    {
+      "part": "va",
+      "bar": 57,
+      "note_index": 1,
+      "before": "G4",
+      "after": "F4",
+      "source_page": 119,
+      "reason": "符头位于中音谱表最上方间；首音为还原F，后续同音。",
+      "applied": true
+    },
+    {
+      "part": "va",
+      "bar": 57,
+      "note_index": 2,
+      "before": "G4",
+      "after": "F4",
+      "source_page": 119,
+      "reason": "符头位于中音谱表最上方间；首音为还原F，后续同音。",
+      "applied": true
+    },
+    {
+      "part": "va",
+      "bar": 57,
+      "note_index": 3,
+      "before": "G4",
+      "after": "F4",
+      "source_page": 119,
+      "reason": "符头位于中音谱表最上方间；首音为还原F，后续同音。",
+      "applied": true
+    },
+    {
+      "part": "va",
+      "bar": 57,
+      "note_index": 4,
+      "before": "G4",
+      "after": "F4",
+      "source_page": 119,
+      "reason": "符头位于中音谱表最上方间；首音为还原F，后续同音。",
+      "applied": true
+    },
+    {
+      "part": "va",
+      "bar": 57,
+      "note_index": 5,
+      "before": "G4",
+      "after": "F4",
+      "source_page": 119,
+      "reason": "符头位于中音谱表最上方间；首音为还原F，后续同音。",
+      "applied": true
+    },
+    {
+      "part": "va",
+      "bar": 57,
+      "note_index": 6,
+      "before": "G4",
+      "after": "F4",
+      "source_page": 119,
+      "reason": "符头位于中音谱表最上方间；首音为还原F，后续同音。",
+      "applied": true
+    },
+    {
+      "part": "va",
+      "bar": 57,
+      "note_index": 7,
+      "before": "G4",
+      "after": "F4",
+      "source_page": 119,
+      "reason": "符头位于中音谱表最上方间；首音为还原F，后续同音。",
+      "applied": true
+    },
+    {
+      "part": "va",
+      "bar": 57,
+      "note_index": 8,
+      "before": "G4",
+      "after": "F4",
+      "source_page": 119,
+      "reason": "符头位于中音谱表最上方间；首音为还原F，后续同音。",
+      "applied": true
+    },
+    {
+      "part": "va",
+      "bar": 57,
+      "note_index": 9,
+      "before": "G4",
+      "after": "F4",
+      "source_page": 119,
+      "reason": "符头位于中音谱表最上方间；首音为还原F，后续同音。",
+      "applied": true
+    },
+    {
+      "part": "hn12",
+      "bar": 59,
+      "note_index": 0,
+      "before": "B4",
+      "after": "Bb4",
+      "source_page": 119,
+      "reason": "两降记谱调号；首和弦上音为C升号，B沿用调号降号，第二和弦B亦降。",
+      "applied": true
+    },
+    {
+      "part": "hn12",
+      "bar": 59,
+      "note_index": 1,
+      "before": "C5",
+      "after": "C#5",
+      "source_page": 119,
+      "reason": "两降记谱调号；首和弦上音为C升号，B沿用调号降号，第二和弦B亦降。",
+      "applied": true
+    },
+    {
+      "part": "hn12",
+      "bar": 59,
+      "note_index": 3,
+      "before": "B4",
+      "after": "Bb4",
+      "source_page": 119,
+      "reason": "两降记谱调号；首和弦上音为C升号，B沿用调号降号，第二和弦B亦降。",
+      "applied": true
+    },
+    {
+      "part": "hn34",
+      "bar": 59,
+      "note_index": 0,
+      "before": "B4",
+      "after": "Bb4",
+      "source_page": 119,
+      "reason": "两降记谱调号；首和弦上音为C升号，B沿用调号降号，第二和弦B亦降。",
+      "applied": true
+    },
+    {
+      "part": "hn34",
+      "bar": 59,
+      "note_index": 1,
+      "before": "C5",
+      "after": "C#5",
+      "source_page": 119,
+      "reason": "两降记谱调号；首和弦上音为C升号，B沿用调号降号，第二和弦B亦降。",
+      "applied": true
+    },
+    {
+      "part": "hn34",
+      "bar": 59,
+      "note_index": 3,
+      "before": "B4",
+      "after": "Bb4",
+      "source_page": 119,
+      "reason": "两降记谱调号；首和弦上音为C升号，B沿用调号降号，第二和弦B亦降。",
+      "applied": true
+    },
+    {
+      "part": "ob2",
+      "bar": 79,
+      "note_index": 0,
+      "before": "D5",
+      "after": "C5",
+      "source_page": 121,
+      "reason": "符头在高音谱表B线和D线之间。",
+      "applied": true
+    },
+    {
+      "part": "tr2",
+      "bar": 77,
+      "note_index": 0,
+      "before": "D5",
+      "after": "C#5",
+      "source_page": 121,
+      "reason": "符头在B线和D线之间，C沿用两升记谱调号。",
+      "applied": true
+    },
+    {
+      "part": "ob1",
+      "bar": 92,
+      "note_index": 6,
+      "before": "G5",
+      "after": "G#5",
+      "source_page": 123,
+      "reason": "同一小节此前的G升号继续生效；未见还原号。",
+      "applied": true
+    },
+    {
+      "part": "ob2",
+      "bar": 92,
+      "note_index": 6,
+      "before": "G5",
+      "after": "G#5",
+      "source_page": 123,
+      "reason": "同一小节此前的G升号继续生效；未见还原号。",
+      "applied": true
+    },
+    {
+      "part": "hn12",
+      "bar": 89,
+      "note_index": 3,
+      "before": "F#5",
+      "after": "F5",
+      "source_page": 123,
+      "reason": "第二和弦上音F前为还原号。",
+      "applied": true
+    },
+    {
+      "part": "hn12",
+      "bar": 90,
+      "note_index": 3,
+      "before": "F#5",
+      "after": "F5",
+      "source_page": 123,
+      "reason": "第二和弦上音F前为还原号。",
+      "applied": true
+    },
+    {
+      "part": "hn34",
+      "bar": 89,
+      "note_index": 3,
+      "before": "F#5",
+      "after": "F5",
+      "source_page": 123,
+      "reason": "第二和弦上音F前为还原号。",
+      "applied": true
+    },
+    {
+      "part": "hn34",
+      "bar": 90,
+      "note_index": 3,
+      "before": "F#5",
+      "after": "F5",
+      "source_page": 123,
+      "reason": "第二和弦上音F前为还原号。",
+      "applied": true
+    },
+    {
+      "part": "tb1",
+      "bar": 100,
+      "note_index": 0,
+      "before": "G3",
+      "after": "G#3",
+      "source_page": 125,
+      "reason": "首音前明确升号。",
+      "applied": true
+    },
+    {
+      "part": "v2",
+      "bar": 117,
+      "note_index": 0,
+      "before": "E4",
+      "after": "Eb4",
+      "source_page": 127,
+      "reason": "沿用三降调号中的降E，谱面无还原号。",
+      "applied": true
+    },
+    {
+      "part": "v2",
+      "bar": 117,
+      "note_index": 4,
+      "before": "E4",
+      "after": "Eb4",
+      "source_page": 127,
+      "reason": "沿用三降调号中的降E，谱面无还原号。",
+      "applied": true
+    },
+    {
+      "part": "v2",
+      "bar": 117,
+      "note_index": 7,
+      "before": "E4",
+      "after": "Eb4",
+      "source_page": 127,
+      "reason": "沿用三降调号中的降E，谱面无还原号。",
+      "applied": true
+    },
+    {
+      "part": "v2",
+      "bar": 118,
+      "note_index": 0,
+      "before": "E4",
+      "after": "Eb4",
+      "source_page": 127,
+      "reason": "沿用三降调号中的降E，谱面无还原号。",
+      "applied": true
+    },
+    {
+      "part": "v2",
+      "bar": 118,
+      "note_index": 4,
+      "before": "E4",
+      "after": "Eb4",
+      "source_page": 127,
+      "reason": "沿用三降调号中的降E，谱面无还原号。",
+      "applied": true
+    },
+    {
+      "part": "v2",
+      "bar": 118,
+      "note_index": 7,
+      "before": "E4",
+      "after": "Eb4",
+      "source_page": 127,
+      "reason": "沿用三降调号中的降E，谱面无还原号。",
+      "applied": true
+    },
+    {
+      "part": "cl1",
+      "bar": 128,
+      "note_index": 1,
+      "before": "C5",
+      "after": "C#5",
+      "source_page": 129,
+      "reason": "原谱单簧管调号含 F#、C#；这些 C5 未有还原号，须按调号升 C。",
+      "applied": true
+    },
+    {
+      "part": "cl1",
+      "bar": 128,
+      "note_index": 4,
+      "before": "C5",
+      "after": "C#5",
+      "source_page": 129,
+      "reason": "原谱单簧管调号含 F#、C#；这些 C5 未有还原号，须按调号升 C。",
+      "applied": true
+    },
+    {
+      "part": "cl1",
+      "bar": 129,
+      "note_index": 1,
+      "before": "C5",
+      "after": "C#5",
+      "source_page": 129,
+      "reason": "原谱单簧管调号含 F#、C#；这些 C5 未有还原号，须按调号升 C。",
+      "applied": true
+    },
+    {
+      "part": "cl1",
+      "bar": 130,
+      "note_index": 1,
+      "before": "C5",
+      "after": "C#5",
+      "source_page": 129,
+      "reason": "原谱单簧管调号含 F#、C#；这些 C5 未有还原号，须按调号升 C。",
+      "applied": true
+    },
+    {
+      "part": "cl2",
+      "bar": 128,
+      "note_index": 1,
+      "before": "C5",
+      "after": "C#5",
+      "source_page": 129,
+      "reason": "原谱单簧管调号含 F#、C#；这些 C5 未有还原号，须按调号升 C。",
+      "applied": true
+    },
+    {
+      "part": "cl2",
+      "bar": 128,
+      "note_index": 4,
+      "before": "C5",
+      "after": "C#5",
+      "source_page": 129,
+      "reason": "原谱单簧管调号含 F#、C#；这些 C5 未有还原号，须按调号升 C。",
+      "applied": true
+    },
+    {
+      "part": "cl2",
+      "bar": 129,
+      "note_index": 1,
+      "before": "C5",
+      "after": "C#5",
+      "source_page": 129,
+      "reason": "原谱单簧管调号含 F#、C#；这些 C5 未有还原号，须按调号升 C。",
+      "applied": true
+    },
+    {
+      "part": "cl2",
+      "bar": 130,
+      "note_index": 1,
+      "before": "C5",
+      "after": "C#5",
+      "source_page": 129,
+      "reason": "原谱单簧管调号含 F#、C#；这些 C5 未有还原号，须按调号升 C。",
+      "applied": true
+    },
+    {
+      "part": "bt",
+      "bar": 137,
+      "note_index": 0,
+      "before": "A3",
+      "after": "G3",
+      "source_page": 130,
+      "reason": "低音谱表原谱符头依次为 G3、A2、G2、G2，原转录全部高一个自然音级。",
+      "applied": true
+    },
+    {
+      "part": "bt",
+      "bar": 137,
+      "note_index": 1,
+      "before": "B2",
+      "after": "A2",
+      "source_page": 130,
+      "reason": "低音谱表原谱符头依次为 G3、A2、G2、G2，原转录全部高一个自然音级。",
+      "applied": true
+    },
+    {
+      "part": "bt",
+      "bar": 137,
+      "note_index": 2,
+      "before": "A2",
+      "after": "G2",
+      "source_page": 130,
+      "reason": "低音谱表原谱符头依次为 G3、A2、G2、G2，原转录全部高一个自然音级。",
+      "applied": true
+    },
+    {
+      "part": "bt",
+      "bar": 137,
+      "note_index": 3,
+      "before": "A2",
+      "after": "G2",
+      "source_page": 130,
+      "reason": "低音谱表原谱符头依次为 G3、A2、G2、G2，原转录全部高一个自然音级。",
+      "applied": true
+    },
+    {
+      "part": "ob1",
+      "bar": 159,
+      "note_index": 0,
+      "before": "E5",
+      "after": "Eb5",
+      "source_page": 132,
+      "reason": "此段三个降号，原谱该音无还原号；应沿用调号的降 E / 降 A。",
+      "applied": true
+    },
+    {
+      "part": "ob1",
+      "bar": 159,
+      "note_index": 4,
+      "before": "E5",
+      "after": "Eb5",
+      "source_page": 132,
+      "reason": "此段三个降号，原谱该音无还原号；应沿用调号的降 E / 降 A。",
+      "applied": true
+    },
+    {
+      "part": "ob1",
+      "bar": 159,
+      "note_index": 5,
+      "before": "A4",
+      "after": "Ab4",
+      "source_page": 132,
+      "reason": "此段三个降号，原谱该音无还原号；应沿用调号的降 E / 降 A。",
+      "applied": true
+    },
+    {
+      "part": "ob1",
+      "bar": 160,
+      "note_index": 2,
+      "before": "E5",
+      "after": "Eb5",
+      "source_page": 132,
+      "reason": "此段三个降号，原谱该音无还原号；应沿用调号的降 E / 降 A。",
+      "applied": true
+    },
+    {
+      "part": "bs1",
+      "bar": 160,
+      "note_index": 0,
+      "before": "A3",
+      "after": "Ab3",
+      "source_page": 132,
+      "reason": "此段三个降号，原谱该音无还原号；应沿用调号的降 E / 降 A。",
+      "applied": true
+    },
+    {
+      "part": "tb1",
+      "bar": 159,
+      "note_index": 0,
+      "before": "A3",
+      "after": "Ab3",
+      "source_page": 132,
+      "reason": "此段三个降号，原谱该音无还原号；应沿用调号的降 E / 降 A。",
+      "applied": true
+    },
+    {
+      "part": "tb1",
+      "bar": 159,
+      "note_index": 1,
+      "before": "A3",
+      "after": "Ab3",
+      "source_page": 132,
+      "reason": "此段三个降号，原谱该音无还原号；应沿用调号的降 E / 降 A。",
+      "applied": true
+    },
+    {
+      "part": "tb1",
+      "bar": 159,
+      "note_index": 3,
+      "before": "A3",
+      "after": "Ab3",
+      "source_page": 132,
+      "reason": "此段三个降号，原谱该音无还原号；应沿用调号的降 E / 降 A。",
+      "applied": true
+    },
+    {
+      "part": "tb1",
+      "bar": 159,
+      "note_index": 4,
+      "before": "A3",
+      "after": "Ab3",
+      "source_page": 132,
+      "reason": "此段三个降号，原谱该音无还原号；应沿用调号的降 E / 降 A。",
+      "applied": true
+    },
+    {
+      "part": "tb1",
+      "bar": 160,
+      "note_index": 0,
+      "before": "A3",
+      "after": "Ab3",
+      "source_page": 132,
+      "reason": "此段三个降号，原谱该音无还原号；应沿用调号的降 E / 降 A。",
+      "applied": true
+    },
+    {
+      "part": "tb2",
+      "bar": 160,
+      "note_index": 1,
+      "before": "A3",
+      "after": "Ab3",
+      "source_page": 132,
+      "reason": "此段三个降号，原谱该音无还原号；应沿用调号的降 E / 降 A。",
+      "applied": true
+    },
+    {
+      "part": "ob2",
+      "bar": 167,
+      "note_index": 1,
+      "before": "C5",
+      "after": "Eb5",
+      "source_page": 133,
+      "reason": "第二双簧管附点二分音符在高音谱表最上一间，为降 E5；调号含降 E。",
+      "applied": true
+    },
+    {
+      "part": "tb2",
+      "bar": 169,
+      "note_index": 0,
+      "before": "G3",
+      "after": "Eb3",
+      "source_page": 134,
+      "reason": "第二长号附点二分音符位于低音谱表第三间，为降 E3。",
+      "applied": true
+    },
+    {
+      "part": "v2",
+      "bar": 198,
+      "note_index": 0,
+      "before": "B#4",
+      "after": "C#5",
+      "source_page": 137,
+      "reason": "第二小提琴二音和弦下方符头位于高音谱表第三间 C5，原谱升号作用于 C；不是第三线 B。",
+      "applied": true
+    },
+    {
+      "part": "tr1",
+      "bar": 200,
+      "note_index": 0,
+      "before": "G5",
+      "after": "G#5",
+      "source_page": 138,
+      "reason": "原谱此音无还原号，须沿用本声部调号的升 G / 升 F。",
+      "applied": true
+    },
+    {
+      "part": "bt",
+      "bar": 200,
+      "note_index": 0,
+      "before": "F2",
+      "after": "F#2",
+      "source_page": 138,
+      "reason": "原谱此音无还原号，须沿用本声部调号的升 G / 升 F。",
+      "applied": true
+    },
+    {
+      "part": "gt",
+      "bar": 263,
+      "note_index": 5,
+      "before": "A4",
+      "after": "Ab4",
+      "source_page": 142,
+      "reason": "电吉他第263小节末音 A4 前有明确降号。",
+      "applied": true
+    },
+    {
+      "part": "vc",
+      "bar": 282,
+      "note_index": 0,
+      "before": "E4",
+      "after": "D4",
+      "source_page": 144,
+      "reason": "按低音谱表上加线计数，和弦为 D4、G4。",
+      "applied": true
+    },
+    {
+      "part": "vc",
+      "bar": 282,
+      "note_index": 1,
+      "before": "A4",
+      "after": "G4",
+      "source_page": 144,
+      "reason": "按低音谱表上加线计数，和弦为 D4、G4。",
+      "applied": true
+    },
+    {
+      "part": "vc",
+      "bar": 289,
+      "note_index": 0,
+      "before": "F2",
+      "after": "Eb2",
+      "source_page": 145,
+      "reason": "首音在低音谱表下加一线 E2；末音在 E3 间，均沿用调号降 E。",
+      "applied": true
+    },
+    {
+      "part": "vc",
+      "bar": 289,
+      "note_index": 2,
+      "before": "E3",
+      "after": "Eb3",
+      "source_page": 145,
+      "reason": "首音在低音谱表下加一线 E2；末音在 E3 间，均沿用调号降 E。",
+      "applied": true
+    },
+    {
+      "part": "gt",
+      "bar": 293,
+      "note_index": 1,
+      "before": "E5",
+      "after": "Eb5",
+      "source_page": 145,
+      "reason": "高音谱表第四间 E5 无还原号，沿用调号降 E。",
+      "applied": true
+    },
+    {
+      "part": "hn12",
+      "bar": 300,
+      "note_index": 0,
+      "before": "C5",
+      "after": "C#5",
+      "source_page": 146,
+      "reason": "第三间 C5 前有明确升号。",
+      "applied": true
+    },
+    {
+      "part": "hn34",
+      "bar": 300,
+      "note_index": 0,
+      "before": "C5",
+      "after": "C#5",
+      "source_page": 146,
+      "reason": "第三间 C5 前有明确升号。",
+      "applied": true
+    },
+    {
+      "part": "v2",
+      "bar": 299,
+      "note_index": 4,
+      "before": "Bb4",
+      "after": "B4",
+      "source_page": 146,
+      "reason": "本小节第二音的还原 B 对末尾同八度 B 仍有效。",
+      "applied": true
+    },
+    {
+      "part": "v1",
+      "bar": 301,
+      "note_index": 2,
+      "before": "E6",
+      "after": "Eb6",
+      "source_page": 146,
+      "reason": "上加线 E6 前有明确降号。",
+      "applied": true
+    },
+    {
+      "part": "v2",
+      "bar": 301,
+      "note_index": 2,
+      "before": "E5",
+      "after": "Eb5",
+      "source_page": 146,
+      "reason": "第四间 E5 前有明确降号。",
+      "applied": true
+    },
+    {
+      "part": "vc",
+      "bar": 297,
+      "note_index": 0,
+      "before": "D4",
+      "after": "C4",
+      "source_page": 146,
+      "reason": "符头中心在低音谱表上加一线 C4。",
+      "applied": true
+    },
+    {
+      "part": "vc",
+      "bar": 297,
+      "note_index": 2,
+      "before": "D4",
+      "after": "C4",
+      "source_page": 146,
+      "reason": "符头中心在低音谱表上加一线 C4。",
+      "applied": true
+    },
+    {
+      "part": "gt",
+      "bar": 312,
+      "note_index": 0,
+      "before": "B4",
+      "after": "C#5",
+      "source_page": 148,
+      "reason": "五个符头均在第三间 C5；首音升号作用于全小节。",
+      "applied": true
+    },
+    {
+      "part": "gt",
+      "bar": 312,
+      "note_index": 1,
+      "before": "B4",
+      "after": "C#5",
+      "source_page": 148,
+      "reason": "五个符头均在第三间 C5；首音升号作用于全小节。",
+      "applied": true
+    },
+    {
+      "part": "gt",
+      "bar": 312,
+      "note_index": 2,
+      "before": "B4",
+      "after": "C#5",
+      "source_page": 148,
+      "reason": "五个符头均在第三间 C5；首音升号作用于全小节。",
+      "applied": true
+    },
+    {
+      "part": "gt",
+      "bar": 312,
+      "note_index": 3,
+      "before": "B4",
+      "after": "C#5",
+      "source_page": 148,
+      "reason": "五个符头均在第三间 C5；首音升号作用于全小节。",
+      "applied": true
+    },
+    {
+      "part": "gt",
+      "bar": 312,
+      "note_index": 4,
+      "before": "B4",
+      "after": "C#5",
+      "source_page": 148,
+      "reason": "五个符头均在第三间 C5；首音升号作用于全小节。",
+      "applied": true
+    }
+  ],
+  "rest_fixes": [
+    {
+      "part": "fl1",
+      "bar": 234,
+      "note_element_index": 1,
+      "after": "E6",
+      "source_page": 139,
+      "reason": "原谱第一长笛第二拍为 E6 二分音符，被转录为二分休止符。",
+      "applied": true
+    }
+  ],
+  "chord_fixes": [
+    {
+      "part": "gt",
+      "bar": 267,
+      "kind": "add_chord_note",
+      "before": [
+        "B4"
+      ],
+      "after": [
+        "B4",
+        "E5"
+      ],
+      "source_page": 143,
+      "reason": "第一拍原谱为 B4、E5 二音和弦，漏录上方 E5。",
+      "applied": true
+    },
+    {
+      "part": "pf",
+      "bar": 270,
+      "kind": "replace_chord",
+      "before": [
+        "A4",
+        "C#5",
+        "D5",
+        "A5"
+      ],
+      "after": [
+        "A4",
+        "D#5",
+        "A5"
+      ],
+      "source_page": 143,
+      "reason": "原谱只有 A4、D#5、A5 三个符头；误把 D5 前的升号拆为额外 C#5。",
+      "applied": true
+    }
+  ],
+  "bars_reviewed": [
+    1,
+    328
+  ]
+}

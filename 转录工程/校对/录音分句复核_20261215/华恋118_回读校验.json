@@ -1,0 +1,53 @@
+{
+  "before": {
+    "中间产物/MusicXML/06_super-star-spectacle_双人声.musicxml": "ae938cbc1b80d61aa4b3922509b50293b9dad3e3610f1da583c190bb972ffc69",
+    "中间产物/MusicXML/06_super-star-spectacle_管弦总谱.musicxml": "805bb91fe5a32d428b83dd05f8a3a66010c413d59897d3c384e5b3f8c0e8c309",
+    "成品/06_super-star-spectacle.mscz": "309db7905977b2711400f63d4a648d90125684df5aba6feea5c7bc5160eedcc8",
+    "转录工程/校对/分声部复核_20261215/分声部试听.html": "878f06709606a63c12422aa646f0db6ab8db2b39845c77edb11158ddb5b0b20e",
+    "转录工程/校对/录音分句复核_20261215/分句与疑点.md": "658623bcae08d48e37fb0d29b3419cef7edfa8c8dc905bf991cacb1e6da55c61",
+    "README.md": "a2694b5dff8e0ba4b7c9eb0f2750e60463a2c50e68867691a1d76f30fb4280b5"
+  },
+  "after": {
+    "中间产物/MusicXML/06_super-star-spectacle_双人声.musicxml": "20e3437a138efc95e1d6432ebf8389751a518ec2489ec23eb922bf646e4a710a",
+    "中间产物/MusicXML/06_super-star-spectacle_管弦总谱.musicxml": "d95019c7682f47a85795e2020756bffb87f648aa87df8e648012b7ea732d0190",
+    "成品/06_super-star-spectacle.mscz": "db7ba9971d4e18bf4198b01da6922a248c689a57e75cfefa5219cc5a592f6e10",
+    "转录工程/校对/录音分句复核_20261215/分句与疑点.md": "17ca697a61a987cf2059e5bb7b237c9e7c7f4e9007daf35082e7c0c9f7ca962a",
+    "README.md": "67cf82af94585d8493e256e9f80e0d1be774f4c158c4f14a6c1f24d080a21319",
+    "转录工程/校对/分声部复核_20261215/分声部试听.html": "39d29b96e6d2e317a2b219ccd7ad1586d07d240ca3d109120f0ff8f9c468443c"
+  },
+  "mscore": {
+    "vocal_118": {
+      "中间产物/MusicXML/06_super-star-spectacle_双人声.musicxml": [
+        "ほし",
+        "",
+        "と",
+        "ほ",
+        "し",
+        "に"
+      ],
+      "中间产物/MusicXML/06_super-star-spectacle_管弦总谱.musicxml": [
+        "ほし",
+        "",
+        "と",
+        "ほ",
+        "し",
+        "に"
+      ],
+      "成品/06_super-star-spectacle.mscz": [
+        "ほし",
+        "",
+        "と",
+        "ほ",
+        "し",
+        "に"
+      ]
+    },
+    "unchanged_rhythm_ties_pitches": true,
+    "native_dynamics_wedges_links": [
+      176,
+      797,
+      233
+    ]
+  },
+  "album_and_harmony_test": true
+}

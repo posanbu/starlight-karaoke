@@ -1,0 +1,365 @@
+{
+  "status": "visual_reproof_and_file_validation_passed",
+  "visual_coverage_pdf_pages": [
+    59,
+    81
+  ],
+  "visual_coverage_measures": [
+    1,
+    322
+  ],
+  "native_start_sha256": "8dec491df1b53428555c9d170c85b43a0df883b262ea6bb48ac16e89bb6bc74b",
+  "native_after_sha256": "7db32f455fb59ed4b6b41b9acd0dcaf2bbcfe537cb5cc9370288b40fef5e699e",
+  "native_pitch_changes": 8,
+  "native_changes": [
+    {
+      "part": "tr1",
+      "measure": 211,
+      "staff": 1,
+      "eid": "w+NMZamcosB_IKEsiqM2c5O",
+      "old_pitch": 78,
+      "new_pitch": 79,
+      "new_written": "A5"
+    },
+    {
+      "part": "tr1",
+      "measure": 211,
+      "staff": 1,
+      "eid": "vp2fIN8x/KM_ip/jlVGyREP",
+      "old_pitch": 78,
+      "new_pitch": 79,
+      "new_written": "A5"
+    },
+    {
+      "part": "tr1",
+      "measure": 211,
+      "staff": 1,
+      "eid": "5yGmgdnaTLO_zFFJmDpk/JN",
+      "old_pitch": 78,
+      "new_pitch": 79,
+      "new_written": "A5"
+    },
+    {
+      "part": "tr1",
+      "measure": 211,
+      "staff": 1,
+      "eid": "r2OF9mE2BNE_q4XwlOBTuRJ",
+      "old_pitch": 78,
+      "new_pitch": 79,
+      "new_written": "A5"
+    },
+    {
+      "part": "tr1",
+      "measure": 211,
+      "staff": 1,
+      "eid": "vTdOWF5EV3O_vSHlDQwN36J",
+      "old_pitch": 78,
+      "new_pitch": 79,
+      "new_written": "A5"
+    },
+    {
+      "part": "tr1",
+      "measure": 211,
+      "staff": 1,
+      "eid": "NfSBgUI9tT_ti8cWEojnBE",
+      "old_pitch": 78,
+      "new_pitch": 79,
+      "new_written": "A5"
+    },
+    {
+      "part": "hn12",
+      "measure": 308,
+      "staff": 1,
+      "eid": "nU0dLhdN3nD_qqyFQTz405",
+      "old_pitch": 60,
+      "new_pitch": 59,
+      "new_written": "Gb4"
+    },
+    {
+      "part": "hn34",
+      "measure": 308,
+      "staff": 1,
+      "eid": "BmJ2JDZFt6P_eU2TDtHwofJ",
+      "old_pitch": 60,
+      "new_pitch": 59,
+      "new_written": "Gb4"
+    }
+  ],
+  "rhythm_bar_changes": [
+    {
+      "part": "gt",
+      "measure": 152,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 4
+    },
+    {
+      "part": "gt",
+      "measure": 153,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 4
+    },
+    {
+      "part": "gt",
+      "measure": 154,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 4
+    },
+    {
+      "part": "gt",
+      "measure": 155,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 4
+    },
+    {
+      "part": "gt",
+      "measure": 156,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 4
+    },
+    {
+      "part": "gt",
+      "measure": 157,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 4
+    },
+    {
+      "part": "gt",
+      "measure": 158,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 4
+    },
+    {
+      "part": "gt",
+      "measure": 159,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 4
+    },
+    {
+      "part": "gt",
+      "measure": 160,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 4
+    },
+    {
+      "part": "gt",
+      "measure": 161,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 4
+    },
+    {
+      "part": "gt",
+      "measure": 162,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 4
+    },
+    {
+      "part": "gt",
+      "measure": 163,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 4
+    },
+    {
+      "part": "gt",
+      "measure": 164,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 4
+    },
+    {
+      "part": "gt",
+      "measure": 165,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 4
+    },
+    {
+      "part": "gt",
+      "measure": 166,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 4
+    },
+    {
+      "part": "gt",
+      "measure": 167,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 4
+    },
+    {
+      "part": "gt",
+      "measure": 168,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 4
+    },
+    {
+      "part": "gt",
+      "measure": 169,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 4
+    },
+    {
+      "part": "gt",
+      "measure": 170,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 4
+    },
+    {
+      "part": "gt",
+      "measure": 171,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 4
+    },
+    {
+      "part": "gt",
+      "measure": 172,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 0
+    },
+    {
+      "part": "gt",
+      "measure": 173,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 0
+    },
+    {
+      "part": "gt",
+      "measure": 174,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 0
+    },
+    {
+      "part": "gt",
+      "measure": 175,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 0
+    },
+    {
+      "part": "pf",
+      "measure": 262,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 0
+    },
+    {
+      "part": "pf",
+      "measure": 263,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 0
+    },
+    {
+      "part": "pf",
+      "measure": 264,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 0
+    },
+    {
+      "part": "pf",
+      "measure": 265,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 0
+    },
+    {
+      "part": "pf",
+      "measure": 266,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 0
+    },
+    {
+      "part": "pf",
+      "measure": 267,
+      "previous_noteheads": 4,
+      "new_noteheads": 1,
+      "new_duration": "whole",
+      "removed_pitched_notes": 0
+    }
+  ],
+  "native_note_count_before": 7525,
+  "native_note_count_after": 7435,
+  "preserved_audio_settings": true,
+  "preserved_unaffected_measures": true,
+  "preserved_user_layout_style": true,
+  "glissando_corrections": [
+    "竖琴m11、15：末A5至同小节第3拍G3，补实际跨谱表滑奏；之后自由上行无终点，保留文字。",
+    "竖琴m77末G4至m78首Bb5，补跨小节、跨谱表滑奏。"
+  ],
+  "evidence": [
+    "PDF74：小号1 m211六个A5均无降号；小号一降调号不降低A。",
+    "PDF80：两组圆号m308中间G4无还原号，按五降调号为Gb4。",
+    "PDF71–72：吉他m152–175为整小节伴奏斜杠；m136–151仍保留原印刷的两个高音符头。",
+    "PDF76：钢琴m262–267为整小节伴奏斜杠，m268恢复四个四分斜杠。"
+  ],
+  "confirmed_unchanged": [
+    "竖琴m11、15末音A5还原。",
+    "小号m46、50末A有还原号；弦乐m95上行A还原保留。",
+    "小提琴II m159–171 B5自然音与延音；钢琴m172–175可见音符配置保留。",
+    "m265、273、281、289、305重降号及m290 Dbbmaj7均按原谱保留。",
+    "m217巴松、大提琴末C#2的八度跳进保留。",
+    "第三首m24–26闷弦36个隐藏播放音符、m140–171钢琴左右手修复保留。"
+  ],
+  "live_playback_verified": false,
+  "final_native_layout_verified": false,
+  "validation": {
+    "musicxml_structure": "pass",
+    "ties": "pass",
+    "native_pitch_staff_counts": "pass",
+    "native_notes": 7435,
+    "pitched_notes_compared": 6190,
+    "musesounds_tracks": 31,
+    "source_association": "pass",
+    "corrected_glissando_bidirectional_endpoints": "pass"
+  }
+}

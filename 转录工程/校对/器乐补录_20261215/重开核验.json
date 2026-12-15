@@ -1,0 +1,187 @@
+{
+  "01_wild-screen-baroque.mscz": {
+    "sha256": "6fa0dd11f61c6fddd3a58fc89c322dd9e9cec4a3a26b7b8d8ce413aced4b4c1e"
+  },
+  "02_wagamama-highway.mscz": {
+    "sha256": "fd4e656323207edc0c1a239ff228594fee8a2169a416f25fdcc1b46848f5725c"
+  },
+  "03_medal-suzdal-panic.mscz": {
+    "sha256": "de3dacdf80697a17774479ee4342d0e2924b5ca39c4b12299a11b281dcb62efe"
+  },
+  "04_pen-chikara-katana.mscz": {
+    "sha256": "7c3c6344c6fcdd031eda034f74f982fb4891dd409781e9f129f4e0c899ac38f1"
+  },
+  "05_utsukushiki-hito.mscz": {
+    "sha256": "72fc5c298a2dcedcb7869e63b68dae3a0aa6f37f77d4f524b6d6ef21b1cf81eb"
+  },
+  "06_super-star-spectacle.mscz": {
+    "sha256": "d776349f98a2dc93cc1bc536222ff49ecbebb11502bf806bad992b99261a6dc2"
+  },
+  "02_wagamama-highway_据原录音补录.mscz": {
+    "sha256": "9041196f4fa9c78c0e2d4a80e86047d43332ed6bb530c4ee0ef123827610f7ef",
+    "bars": 223,
+    "existingStaffEdits": [
+      [
+        20,
+        94
+      ],
+      [
+        20,
+        95
+      ]
+    ],
+    "addedStaffs": 0,
+    "verifiedBars": [
+      [
+        20,
+        94,
+        4,
+        3
+      ],
+      [
+        20,
+        95,
+        4,
+        6
+      ]
+    ],
+    "sourceText": [
+      "据原录音补录 · わがままハイウェイ\n"
+    ],
+    "museScore": "MuseScore Studio 4.7.8"
+  },
+  "03_medal-suzdal-panic_据原录音补录.mscz": {
+    "sha256": "8375bb233a1a190130db6a7cef931e32ca1f9f0e9362cdbcc1cfe4e0fadc78cd",
+    "bars": 322,
+    "existingStaffEdits": [
+      [
+        19,
+        239
+      ],
+      [
+        19,
+        240
+      ],
+      [
+        19,
+        241
+      ],
+      [
+        19,
+        242
+      ],
+      [
+        19,
+        243
+      ],
+      [
+        19,
+        244
+      ]
+    ],
+    "addedStaffs": 1,
+    "verifiedBars": [
+      [
+        19,
+        239,
+        4,
+        3
+      ],
+      [
+        19,
+        240,
+        4,
+        3
+      ],
+      [
+        19,
+        241,
+        4,
+        6
+      ],
+      [
+        19,
+        242,
+        4,
+        4
+      ],
+      [
+        19,
+        243,
+        4,
+        3
+      ],
+      [
+        19,
+        244,
+        4,
+        3
+      ],
+      [
+        29,
+        252,
+        4,
+        1
+      ],
+      [
+        29,
+        253,
+        4,
+        2
+      ],
+      [
+        29,
+        254,
+        4,
+        4
+      ],
+      [
+        29,
+        255,
+        4,
+        2
+      ],
+      [
+        29,
+        256,
+        4,
+        1
+      ],
+      [
+        29,
+        257,
+        4,
+        3
+      ],
+      [
+        29,
+        258,
+        4,
+        4
+      ],
+      [
+        29,
+        259,
+        4,
+        4
+      ],
+      [
+        29,
+        260,
+        4,
+        1
+      ],
+      [
+        29,
+        261,
+        4,
+        2
+      ]
+    ],
+    "sourceText": [
+      "据原录音补录 · MEDAL SUZDAL PANIC ◎○●\n",
+      "据原录音补录 · MEDAL SUZDAL PANIC ◎○●\n"
+    ],
+    "museScore": "MuseScore Studio 4.7.8"
+  }
+}
