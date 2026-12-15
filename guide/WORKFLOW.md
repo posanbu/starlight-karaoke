@@ -2,12 +2,15 @@
 
 克隆 main 后即可打开全部 MSCZ 并改谱，不再需要另取换机包。[资料索引](资料说明.md)列出各阶段、截图、PDF 和未入库材料。六份原生谱保留当时的配器和手工修订，新补录单独存放。
 
+[原始资料目录](../原始资料/)可按小节检索原书谱页。需要对照原书时，从本人有权使用的备份恢复[清单](../原始资料/原件清单.csv)中的两件文件至仓库根目录的 `原始资料/`，保留原名，然后运行 `python3 -B tools/check_originals.py --files`。只查询页码可直接运行 `python3 -B tools/check_originals.py --bar 4 180`。克隆、编辑、构建和试听不依赖这些本地文件。
+
 ## 首次打开
 
 ```sh
 git clone --branch main https://github.com/posanbu/starlight-karaoke.git
 cd starlight-karaoke
 python3 -B tools/check_materials.py
+python3 -B tools/check_originals.py
 python3 -B tools/build.py --check
 python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 ```

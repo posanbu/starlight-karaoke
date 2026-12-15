@@ -30,7 +30,14 @@ __pycache__/
 node_modules/
 
 # Curated project sources and editions. Never add raw scans or editor caches.
-原始资料/
+/原始资料/*
+!/原始资料/README.md
+!/原始资料/原件清单.csv
+!/原始资料/校对图清单.csv
+!/原始资料/小节页码.csv
+/中间产物/临时裁剪/
+/转录工程/校对/05-06_音高校对_20261210/原谱证据/
+/中间产物/并行转录_20261210/图像快校/SSS_m96_颤音对照.jpg
 .mscbackup/
 *.mscz~
 *.heic
